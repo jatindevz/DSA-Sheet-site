@@ -18,7 +18,12 @@ delete schema.$schema;
 const validator = new Ajv({ strict: false, allErrors: true });
 addFormats(validator);
 assert(validator.validate(schema, project), validator.errorsText());
-assert.equal(project.framework, "services");
+// The dashboard selects Services. Vercel rejects ambiguous project-wide
+// build options even when the published JSON schema accepts them.
+for (const key of ["framework", "buildCommand", "installCommand", "devCommand",
+  "ignoreCommand", "outputDirectory", "functions"]) {
+  assert(!Object.hasOwn(project, key), `Configure ${key} on the relevant service`);
+}
 assert.deepEqual(project.rewrites, [{ source: "/(.*)", destination: { service: "web" } }]);
 assert.deepEqual(project.services.web.bindings, [
   { type: "service", service: "gateway", format: "url", env: "REVISIT_GATEWAY_URL" }
