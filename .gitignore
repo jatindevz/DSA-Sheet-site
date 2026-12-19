@@ -54,3 +54,9 @@ prompt
 server.log
 # Skills directory
 /skills/
+
+# Reference-only checkout. Revisit deploys from practice/.
+/codejeet/
+/practice/.local/
+**/.env.*
+**/supabase/.temp/

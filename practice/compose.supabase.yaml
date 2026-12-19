@@ -1,0 +1,18 @@
+services:
+  database:
+    image: supabase/postgres:17.6.1.136
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run make db first}
+      PGPASSWORD: ${POSTGRES_PASSWORD:?Run make db first}
+      POSTGRES_DB: postgres
+    ports:
+      - "127.0.0.1:55439:5432"
+    volumes:
+      - revisit-supabase:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d postgres"]
+      timeout: 5s
+      interval: 3s
+      retries: 45
+volumes:
+  revisit-supabase:

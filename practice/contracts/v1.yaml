@@ -1,0 +1,370 @@
+openapi: 3.0.3
+info:
+  title: Revisit practice
+  version: 1.0.0
+paths:
+  /v1/me/sheets:
+    get:
+      security: [{}, { session: [] }, { guest: [] }]
+      parameters:
+        - { name: sheet, in: query, schema: { type: string } }
+      responses:
+        '200':
+          description: Personal sheet progress
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Sheets' }
+        default:
+          description: Request failed
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+  /v1/me/agenda:
+    get:
+      security: [{}, { session: [] }, { guest: [] }]
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Agenda' }
+        default:
+          description: Request failed
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+  /v1/me/plan:
+    put:
+      security: [{ session: [] }, { guest: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/Plan' }
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Plan' }
+        default:
+          description: Request failed
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+  /v1/me/attempts:
+    post:
+      security: [{ session: [] }, { guest: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/Result' }
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Receipt' }
+        default:
+          description: Request failed
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+  /v1/me/reviews:
+    get:
+      security: [{}, { session: [] }, { guest: [] }]
+      parameters:
+        - { name: page, in: query, schema: { type: integer } }
+      responses:
+        '200':
+          description: Ordered queue
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Reviews' }
+        default:
+          description: Request failed
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+    post:
+      security: [{ session: [] }, { guest: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/Result' }
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Receipt' }
+        default:
+          description: Request failed
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+  /v1/me/notes/{id}:
+    put:
+      security: [{ session: [] }, { guest: [] }]
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/Note' }
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Saved' }
+        default:
+          description: Request failed
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+  /v1/me/history:
+    get:
+      security: [{}, { session: [] }, { guest: [] }]
+      parameters:
+        - { name: page, in: query, schema: { type: integer } }
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/History' }
+        default:
+          description: Request failed
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+  /v1/exercises:
+    get:
+      security: [{}, { session: [] }, { guest: [] }]
+      parameters:
+        - { name: q, in: query, schema: { type: string } }
+        - { name: topic, in: query, schema: { type: string } }
+        - { name: kind, in: query, schema: { type: string } }
+        - { name: difficulty, in: query, schema: { type: string } }
+        - { name: company, in: query, schema: { type: string } }
+        - { name: page, in: query, schema: { type: integer } }
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Catalog' }
+        default:
+          description: Request failed
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+  /v1/exercises/{id}:
+    get:
+      security: [{}, { session: [] }, { guest: [] }]
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string, format: uuid } }
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Detail' }
+        default:
+          description: Request failed
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+  /v1/facets:
+    get:
+      responses:
+        '200':
+          description: Success
+          content:
+            application/json:
+              schema: { $ref: '#/components/schemas/Facets' }
+        default:
+          description: Request failed
+          content:
+            application/problem+json:
+              schema: { $ref: '#/components/schemas/Problem' }
+  /v1/figures/{digest}:
+    get:
+      parameters:
+        - { name: digest, in: path, required: true, schema: { type: string } }
+      responses:
+        '200':
+          description: Chapter figure
+          content:
+            image/png:
+              schema: { type: string, format: binary }
+components:
+  securitySchemes:
+    session: { type: http, scheme: bearer }
+    guest: { type: apiKey, in: header, name: Authorization, description: "Guest followed by an opaque browser-session token" }
+  schemas:
+    Plan:
+      type: object
+      required: [track, topic, difficulty, daily, zone, sheet]
+      properties:
+        sheet: { type: string }
+        track: { type: string, enum: [mixed, coding, design] }
+        topic: { type: string }
+        difficulty: { type: string }
+        daily: { type: integer }
+        zone: { type: string }
+    Item:
+      type: object
+      required: [id, title, kind, difficulty, topics, chapter, due, solved]
+      properties:
+        id: { type: string }
+        title: { type: string }
+        kind: { type: string, enum: [coding, design] }
+        difficulty: { type: string }
+        topics: { type: array, items: { type: string } }
+        chapter: { type: integer }
+        due: { type: string }
+        solved: { type: boolean }
+    Progress:
+      type: object
+      required: [version, solved, streak, due, last]
+      properties:
+        version: { type: integer }
+        solved: { type: boolean }
+        streak: { type: integer }
+        due: { type: string }
+        last: { type: string }
+    Event:
+      type: object
+      required: [id, title, kind, day, outcome, due]
+      properties:
+        id: { type: string }
+        title: { type: string }
+        kind: { type: string }
+        day: { type: string }
+        outcome: { type: string }
+        due: { type: string }
+    Agenda:
+      type: object
+      required: [plan, today, done, due, items, next, active]
+      properties:
+        plan: { $ref: '#/components/schemas/Plan' }
+        today: { type: string }
+        done: { type: integer }
+        due: { type: integer }
+        items: { type: array, items: { $ref: '#/components/schemas/Item' } }
+        next: { type: string }
+        active: { type: array, items: { type: string } }
+    Catalog:
+      type: object
+      required: [total, items]
+      properties:
+        total: { type: integer }
+        items: { type: array, items: { $ref: '#/components/schemas/Item' } }
+    History:
+      type: object
+      required: [events, solved, reviews, unaided, total]
+      properties:
+        events: { type: array, items: { $ref: '#/components/schemas/Event' } }
+        solved: { type: integer }
+        reviews: { type: integer }
+        unaided: { type: integer }
+        total: { type: integer }
+    Detail:
+      type: object
+      required: [item, recommendations, body, url, progress, note, importedNotes, noteVersion, today]
+      properties:
+        item: { $ref: '#/components/schemas/Item' }
+        recommendations: { type: array, maxItems: 3, items: { $ref: '#/components/schemas/Item' } }
+        body: { type: string }
+        url: { type: string }
+        progress: { $ref: '#/components/schemas/Progress' }
+        note: { type: string }
+        importedNotes: { type: array, items: { type: string, maxLength: 8000 } }
+        noteVersion: { type: integer }
+        today: { type: string }
+    Facets:
+      type: object
+      required: [topics, companies]
+      properties:
+        topics: { type: array, items: { type: string } }
+        companies: { type: array, items: { type: string } }
+    Note:
+      type: object
+      required: [version, body]
+      properties:
+        version: { type: integer }
+        body: { type: string }
+    Saved:
+      type: object
+      required: [version]
+      properties:
+        version: { type: integer }
+    Result:
+      type: object
+      required: [id, request, version, outcome]
+      properties:
+        id: { type: string }
+        request: { type: string }
+        version: { type: integer }
+        outcome: { type: string }
+    Receipt:
+      type: object
+      required: [receipt, due]
+      properties:
+        receipt: { type: string }
+        due: { type: string }
+    Problem:
+      type: object
+      required: [type, title, status, detail, requestId]
+      properties:
+        type: { type: string }
+        title: { type: string }
+        status: { type: integer }
+        detail: { type: string }
+        requestId: { type: string }
+    Sheet:
+      type: object
+      required: [code, name, total, solved, due, sections]
+      properties:
+        code: { type: string }
+        name: { type: string }
+        total: { type: integer }
+        solved: { type: integer }
+        due: { type: integer }
+        sections: { type: array, items: { type: string } }
+    Placement:
+      type: object
+      required: [id, title, section, position, difficulty, solved, due, version, note, shared]
+      properties:
+        id: { type: string }
+        title: { type: string }
+        section: { type: string }
+        position: { type: integer }
+        difficulty: { type: string }
+        solved: { type: boolean }
+        due: { type: string }
+        version: { type: integer }
+        note: { type: boolean }
+        shared: { type: array, items: { type: string } }
+    Sheets:
+      type: object
+      required: [today, plan, sheets, code, entries]
+      properties:
+        today: { type: string }
+        plan: { $ref: '#/components/schemas/Plan' }
+        sheets: { type: array, items: { $ref: '#/components/schemas/Sheet' } }
+        code: { type: string }
+        entries: { type: array, items: { $ref: '#/components/schemas/Placement' } }
+    Reviews:
+      type: object
+      required: [today, total, due, items]
+      properties:
+        today: { type: string }
+        total: { type: integer }
+        due: { type: integer }
+        items: { type: array, items: { $ref: '#/components/schemas/Item' } }

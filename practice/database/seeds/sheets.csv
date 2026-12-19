@@ -1,0 +1,1062 @@
+sheet,section,position,label,exercise,level,link
+revision,Arrays,1,Two Sum,leetcode:two-sum,Easy,https://leetcode.com/problems/two-sum
+revision,Arrays,2,Best Time to Buy and Sell Stock,leetcode:best-time-to-buy-and-sell-stock,Easy,https://leetcode.com/problems/best-time-to-buy-and-sell-stock
+revision,Arrays,3,Maximum Subarray,leetcode:maximum-subarray,Medium,https://leetcode.com/problems/maximum-subarray
+revision,Arrays,4,Product of Array Except Self,leetcode:product-of-array-except-self,Medium,https://leetcode.com/problems/product-of-array-except-self
+revision,Arrays,5,Merge Intervals,leetcode:merge-intervals,Medium,https://leetcode.com/problems/merge-intervals
+revision,Strings,6,Valid Anagram,leetcode:valid-anagram,Easy,https://leetcode.com/problems/valid-anagram
+revision,Strings,7,Longest Substring Without Repeating Characters,leetcode:longest-substring-without-repeating-characters,Medium,https://leetcode.com/problems/longest-substring-without-repeating-characters
+revision,Strings,8,Group Anagrams,leetcode:group-anagrams,Medium,https://leetcode.com/problems/group-anagrams
+revision,Strings,9,Minimum Window Substring,leetcode:minimum-window-substring,Hard,https://leetcode.com/problems/minimum-window-substring
+revision,Strings,10,Longest Palindromic Substring,leetcode:longest-palindromic-substring,Medium,https://leetcode.com/problems/longest-palindromic-substring
+revision,Linked List,11,Reverse Linked List,leetcode:reverse-linked-list,Easy,https://leetcode.com/problems/reverse-linked-list
+revision,Linked List,12,Linked List Cycle,leetcode:linked-list-cycle,Easy,https://leetcode.com/problems/linked-list-cycle
+revision,Linked List,13,Remove Nth Node From End of List,leetcode:remove-nth-node-from-end-of-list,Medium,https://leetcode.com/problems/remove-nth-node-from-end-of-list
+revision,Linked List,14,Add Two Numbers,leetcode:add-two-numbers,Medium,https://leetcode.com/problems/add-two-numbers
+revision,Linked List,15,Merge K Sorted Lists,leetcode:merge-k-sorted-lists,Hard,https://leetcode.com/problems/merge-k-sorted-lists
+revision,Stack,16,Valid Parentheses,leetcode:valid-parentheses,Easy,https://leetcode.com/problems/valid-parentheses
+revision,Stack,17,Min Stack,leetcode:min-stack,Medium,https://leetcode.com/problems/min-stack
+revision,Stack,18,Daily Temperatures,leetcode:daily-temperatures,Medium,https://leetcode.com/problems/daily-temperatures
+revision,Stack,19,Largest Rectangle in Histogram,leetcode:largest-rectangle-in-histogram,Hard,https://leetcode.com/problems/largest-rectangle-in-histogram
+revision,Queue,20,Sliding Window Maximum,leetcode:sliding-window-maximum,Hard,https://leetcode.com/problems/sliding-window-maximum
+revision,Binary Search,21,Binary Search,leetcode:binary-search,Easy,https://leetcode.com/problems/binary-search
+revision,Binary Search,22,Search in Rotated Sorted Array,leetcode:search-in-rotated-sorted-array,Medium,https://leetcode.com/problems/search-in-rotated-sorted-array
+revision,Binary Search,23,Koko Eating Bananas,leetcode:koko-eating-bananas,Medium,https://leetcode.com/problems/koko-eating-bananas
+revision,Binary Search,24,Find Minimum in Rotated Sorted Array,leetcode:find-minimum-in-rotated-sorted-array,Medium,https://leetcode.com/problems/find-minimum-in-rotated-sorted-array
+revision,Trees,25,Binary Tree Level Order Traversal,leetcode:binary-tree-level-order-traversal,Medium,https://leetcode.com/problems/binary-tree-level-order-traversal
+revision,Trees,26,Maximum Depth of Binary Tree,leetcode:maximum-depth-of-binary-tree,Easy,https://leetcode.com/problems/maximum-depth-of-binary-tree
+revision,Trees,27,Diameter of Binary Tree,leetcode:diameter-of-binary-tree,Easy,https://leetcode.com/problems/diameter-of-binary-tree
+revision,Trees,28,Lowest Common Ancestor of Binary Tree,leetcode:lowest-common-ancestor-of-a-binary-tree,Medium,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree
+revision,BST,29,Validate Binary Search Tree,leetcode:validate-binary-search-tree,Medium,https://leetcode.com/problems/validate-binary-search-tree
+revision,BST,30,Kth Smallest Element in a BST,leetcode:kth-smallest-element-in-a-bst,Medium,https://leetcode.com/problems/kth-smallest-element-in-a-bst
+revision,Heap,31,Kth Largest Element in an Array,leetcode:kth-largest-element-in-an-array,Medium,https://leetcode.com/problems/kth-largest-element-in-an-array
+revision,Heap,32,Top K Frequent Elements,leetcode:top-k-frequent-elements,Medium,https://leetcode.com/problems/top-k-frequent-elements
+revision,Heap,33,Find Median from Data Stream,leetcode:find-median-from-data-stream,Hard,https://leetcode.com/problems/find-median-from-data-stream
+revision,Graphs,34,Number of Islands,leetcode:number-of-islands,Medium,https://leetcode.com/problems/number-of-islands
+revision,Graphs,35,Clone Graph,leetcode:clone-graph,Medium,https://leetcode.com/problems/clone-graph
+revision,Graphs,36,Course Schedule,leetcode:course-schedule,Medium,https://leetcode.com/problems/course-schedule
+revision,Graphs,37,Rotting Oranges,leetcode:rotting-oranges,Medium,https://leetcode.com/problems/rotting-oranges
+revision,Graphs,38,Network Delay Time,leetcode:network-delay-time,Medium,https://leetcode.com/problems/network-delay-time
+revision,Backtracking,39,Subsets,leetcode:subsets,Medium,https://leetcode.com/problems/subsets
+revision,Backtracking,40,Combination Sum,leetcode:combination-sum,Medium,https://leetcode.com/problems/combination-sum
+revision,Backtracking,41,Permutations,leetcode:permutations,Medium,https://leetcode.com/problems/permutations
+revision,Backtracking,42,N-Queens,leetcode:n-queens,Hard,https://leetcode.com/problems/n-queens
+revision,Greedy,43,Jump Game,leetcode:jump-game,Medium,https://leetcode.com/problems/jump-game
+revision,Greedy,44,Gas Station,leetcode:gas-station,Medium,https://leetcode.com/problems/gas-station
+revision,Dynamic Programming,45,Climbing Stairs,leetcode:climbing-stairs,Easy,https://leetcode.com/problems/climbing-stairs
+revision,Dynamic Programming,46,House Robber,leetcode:house-robber,Medium,https://leetcode.com/problems/house-robber
+revision,Dynamic Programming,47,Coin Change,leetcode:coin-change,Medium,https://leetcode.com/problems/coin-change
+revision,Dynamic Programming,48,Longest Common Subsequence,leetcode:longest-common-subsequence,Medium,https://leetcode.com/problems/longest-common-subsequence
+revision,Trie,49,Implement Trie (Prefix Tree),leetcode:implement-trie-prefix-tree,Medium,https://leetcode.com/problems/implement-trie-prefix-tree
+revision,Union Find,50,Number of Provinces,leetcode:number-of-provinces,Medium,https://leetcode.com/problems/number-of-provinces
+striver,Arrays,1,Largest Element in an Array,source:c4c41204d3a17ef7e04d57f9,Unrated,https://www.geeksforgeeks.org/?s=Largest%20Element%20in%20an%20Array
+striver,Arrays,2,Second Largest Element,source:b9542ed21b33d792ebdce842,Unrated,https://www.geeksforgeeks.org/?s=Second%20Largest%20Element
+striver,Arrays,3,Check if Array is Sorted,source:7ccde58532497880084c23ab,Unrated,https://www.geeksforgeeks.org/?s=Check%20if%20Array%20is%20Sorted
+striver,Arrays,4,Remove Duplicates from Sorted Array,leetcode:remove-duplicates-from-sorted-array,Unrated,https://leetcode.com/problems/remove-duplicates-from-sorted-array
+striver,Arrays,5,Left Rotate an Array by One,source:4a60415b2db21b888b5e119f,Unrated,https://www.geeksforgeeks.org/?s=Left%20Rotate%20an%20Array%20by%20One
+striver,Arrays,6,Left Rotate an Array by D Places,source:f18ebfd102240413ec1c75fa,Unrated,https://www.geeksforgeeks.org/?s=Left%20Rotate%20an%20Array%20by%20D%20Places
+striver,Arrays,7,Move Zeroes to End,leetcode:move-zeroes,Unrated,https://leetcode.com/problems/move-zeroes
+striver,Arrays,8,Linear Search,source:b454811dc44842b79c0308d2,Unrated,https://www.geeksforgeeks.org/problems/search-an-element-in-an-array-1587115621/1
+striver,Arrays,9,Union of Two Sorted Arrays,source:c3d9bf8bc4cc8c0dbb2bcff5,Unrated,https://www.geeksforgeeks.org/problems/union-of-two-arrays3538/1
+striver,Arrays,10,Intersection of Two Sorted Arrays,source:2b2ea44b69594eeb1715fcae,Unrated,https://www.geeksforgeeks.org/?s=Intersection%20of%20Two%20Sorted%20Arrays
+striver,Arrays,11,Find Missing Number in Array,leetcode:missing-number,Unrated,https://leetcode.com/problems/missing-number
+striver,Arrays,12,Maximum Consecutive Ones,leetcode:max-consecutive-ones,Unrated,https://leetcode.com/problems/max-consecutive-ones
+striver,Arrays,13,Find the Number that Appears Once (Single Number),leetcode:single-number,Unrated,https://leetcode.com/problems/single-number
+striver,Arrays,14,Longest Subarray with Sum K (Positives),exercise:bc1297caa74fb87bf850dd4b,Unrated,https://www.geeksforgeeks.org/problems/longest-sub-array-with-sum-k0809/1
+striver,Arrays,15,Longest Subarray with Sum K (Positives + Negatives),exercise:179b669aa9e407fa81ffcb40,Unrated,https://www.geeksforgeeks.org/?s=Longest%20Subarray%20with%20Sum%20K%20%28Positives%20%2B%20Negatives%29
+striver,Arrays,16,2Sum Problem,leetcode:two-sum,Unrated,https://leetcode.com/problems/two-sum
+striver,Arrays,17,Sort an Array of 0s 1s and 2s,leetcode:sort-colors,Unrated,https://leetcode.com/problems/sort-colors
+striver,Arrays,18,Majority Element (>n/2 times),leetcode:majority-element,Unrated,https://leetcode.com/problems/majority-element
+striver,Arrays,19,Majority Element II (>n/3 times),leetcode:majority-element-ii,Unrated,https://leetcode.com/problems/majority-element-ii
+striver,Arrays,20,Maximum Subarray Sum (Kadane's Algo),leetcode:maximum-subarray,Unrated,https://leetcode.com/problems/maximum-subarray
+striver,Arrays,21,Best Time to Buy and Sell Stock,leetcode:best-time-to-buy-and-sell-stock,Unrated,https://leetcode.com/problems/best-time-to-buy-and-sell-stock
+striver,Arrays,22,Rearrange Array Elements by Sign,leetcode:rearrange-array-elements-by-sign,Unrated,https://leetcode.com/problems/rearrange-array-elements-by-sign
+striver,Arrays,23,Next Permutation,leetcode:next-permutation,Unrated,https://leetcode.com/problems/next-permutation
+striver,Arrays,24,Leaders in an Array,source:2ce8623d1c3301b2f60b07b0,Unrated,https://www.geeksforgeeks.org/problems/leaders-in-an-array-1587115620/1
+striver,Arrays,25,Longest Consecutive Sequence,leetcode:longest-consecutive-sequence,Unrated,https://leetcode.com/problems/longest-consecutive-sequence
+striver,Arrays,26,Set Matrix Zeroes,leetcode:set-matrix-zeroes,Unrated,https://leetcode.com/problems/set-matrix-zeroes
+striver,Arrays,27,Rotate Matrix by 90 Degrees,leetcode:rotate-image,Unrated,https://leetcode.com/problems/rotate-image
+striver,Arrays,28,Spiral Matrix,leetcode:spiral-matrix,Unrated,https://leetcode.com/problems/spiral-matrix
+striver,Arrays,29,Count Subarrays with Given Sum,leetcode:subarray-sum-equals-k,Unrated,https://leetcode.com/problems/subarray-sum-equals-k
+striver,Arrays,30,Pascal's Triangle,leetcode:pascals-triangle,Unrated,https://leetcode.com/problems/pascals-triangle
+striver,Arrays,31,Majority Element (N/3),source:8d4c0efde0813ec4398f303d,Unrated,https://www.geeksforgeeks.org/problems/majority-element-ii/1
+striver,Arrays,32,3Sum Problem,leetcode:3sum,Unrated,https://leetcode.com/problems/3sum
+striver,Arrays,33,4Sum Problem,leetcode:4sum,Unrated,https://leetcode.com/problems/4sum
+striver,Arrays,34,Subarray with 0 sum,source:3e3f19d3f90f14692e49fa7c,Unrated,https://www.geeksforgeeks.org/problems/subarray-with-0-sum-1587115621/1
+striver,Arrays,35,Merge Overlapping Intervals,leetcode:merge-intervals,Unrated,https://leetcode.com/problems/merge-intervals
+striver,Arrays,36,Count Inversions,source:5a60b1060a2c55a4b1fa6148,Unrated,https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1
+striver,Arrays,37,Reverse Pairs,leetcode:reverse-pairs,Unrated,https://leetcode.com/problems/reverse-pairs
+striver,Arrays,38,Maximum Product Subarray,leetcode:maximum-product-subarray,Unrated,https://leetcode.com/problems/maximum-product-subarray
+striver,Binary Search,39,Binary Search on 1D Array,leetcode:binary-search,Unrated,https://leetcode.com/problems/binary-search
+striver,Binary Search,40,Floor and Ceil in Sorted Array,source:8ba2af780594d741430f5ba0,Unrated,https://www.geeksforgeeks.org/problems/floor-in-a-sorted-array-1587115620/1
+striver,Binary Search,41,First and Last Position of Element,leetcode:find-first-and-last-position-of-element-in-sorted-array,Unrated,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array
+striver,Binary Search,42,Search in Rotated Sorted Array I,leetcode:search-in-rotated-sorted-array,Unrated,https://leetcode.com/problems/search-in-rotated-sorted-array
+striver,Binary Search,43,Search in Rotated Sorted Array II,leetcode:search-in-rotated-sorted-array-ii,Unrated,https://leetcode.com/problems/search-in-rotated-sorted-array-ii
+striver,Binary Search,44,Find Minimum in Rotated Sorted Array,leetcode:find-minimum-in-rotated-sorted-array,Unrated,https://leetcode.com/problems/find-minimum-in-rotated-sorted-array
+striver,Binary Search,45,Find Peak Element,leetcode:find-peak-element,Unrated,https://leetcode.com/problems/find-peak-element
+striver,Binary Search,46,Square Root of a Number,leetcode:sqrtx,Unrated,https://leetcode.com/problems/sqrtx
+striver,Binary Search,47,Koko Eating Bananas,leetcode:koko-eating-bananas,Unrated,https://leetcode.com/problems/koko-eating-bananas
+striver,Binary Search,48,Minimum Number of Days to Make m Bouquets,leetcode:minimum-number-of-days-to-make-m-bouquets,Unrated,https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets
+striver,Binary Search,49,Find the Smallest Divisor Given a Threshold,leetcode:find-the-smallest-divisor-given-a-threshold,Unrated,https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold
+striver,Binary Search,50,Capacity to Ship Packages within D Days,leetcode:capacity-to-ship-packages-within-d-days,Unrated,https://leetcode.com/problems/capacity-to-ship-packages-within-d-days
+striver,Binary Search,51,Kth Missing Positive Number,leetcode:kth-missing-positive-number,Unrated,https://leetcode.com/problems/kth-missing-positive-number
+striver,Binary Search,52,Aggressive Cows,source:5b35023514f3b3d428bb5c31,Unrated,https://www.geeksforgeeks.org/problems/aggressive-cows/1
+striver,Binary Search,53,Allocate Books,source:cfa65b637888b9faf8d1a08a,Unrated,https://www.geeksforgeeks.org/problems/allocate-minimum-number-of-pages0937/1
+striver,Binary Search,54,Split Array Largest Sum,leetcode:split-array-largest-sum,Unrated,https://leetcode.com/problems/split-array-largest-sum
+striver,Binary Search,55,Median of Two Sorted Arrays,leetcode:median-of-two-sorted-arrays,Unrated,https://leetcode.com/problems/median-of-two-sorted-arrays
+striver,Binary Search,56,K-th Element of Two Sorted Arrays,source:6ec9a333c647d3ba8e34afaa,Unrated,https://www.geeksforgeeks.org/problems/k-th-element-of-two-sorted-array1317/1
+striver,Binary Search,57,Row with Maximum 1s,source:0a570df020335593b74f9978,Unrated,https://www.geeksforgeeks.org/problems/row-with-max-1s0023/1
+striver,Binary Search,58,Search in a 2D Matrix I,leetcode:search-a-2d-matrix,Unrated,https://leetcode.com/problems/search-a-2d-matrix
+striver,Binary Search,59,Search in a 2D Matrix II,leetcode:search-a-2d-matrix-ii,Unrated,https://leetcode.com/problems/search-a-2d-matrix-ii
+striver,Binary Search,60,Find Peak Element II,leetcode:find-a-peak-element-ii,Unrated,https://leetcode.com/problems/find-a-peak-element-ii
+striver,Binary Search,61,Median in a Row-wise Sorted Matrix,source:ab91c8704b72b683c5a4ffdb,Unrated,https://www.geeksforgeeks.org/problems/median-in-a-row-wise-sorted-matrix1527/1
+striver,Strings,62,Remove Outermost Parentheses,leetcode:remove-outermost-parentheses,Unrated,https://leetcode.com/problems/remove-outermost-parentheses
+striver,Strings,63,Reverse Words in a String,leetcode:reverse-words-in-a-string,Unrated,https://leetcode.com/problems/reverse-words-in-a-string
+striver,Strings,64,Largest Odd Number in String,leetcode:largest-odd-number-in-string,Unrated,https://leetcode.com/problems/largest-odd-number-in-string
+striver,Strings,65,Longest Common Prefix,leetcode:longest-common-prefix,Unrated,https://leetcode.com/problems/longest-common-prefix
+striver,Strings,66,Isomorphic Strings,leetcode:isomorphic-strings,Unrated,https://leetcode.com/problems/isomorphic-strings
+striver,Strings,67,Rotate String,leetcode:rotate-string,Unrated,https://leetcode.com/problems/rotate-string
+striver,Strings,68,Valid Anagram,leetcode:valid-anagram,Unrated,https://leetcode.com/problems/valid-anagram
+striver,Strings,69,Sort Characters by Frequency,leetcode:sort-characters-by-frequency,Unrated,https://leetcode.com/problems/sort-characters-by-frequency
+striver,Strings,70,Maximum Nesting Depth of Parentheses,leetcode:maximum-nesting-depth-of-the-parentheses,Unrated,https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses
+striver,Strings,71,Roman to Integer,leetcode:roman-to-integer,Unrated,https://leetcode.com/problems/roman-to-integer
+striver,Strings,72,String to Integer (atoi),leetcode:string-to-integer-atoi,Unrated,https://leetcode.com/problems/string-to-integer-atoi
+striver,Strings,73,Count With K Different Characters,source:9e101b8783b22344f750aa17,Unrated,https://www.geeksforgeeks.org/?s=Count%20With%20K%20Different%20Characters
+striver,Strings,74,Longest Substring Without Repeating Characters,leetcode:longest-substring-without-repeating-characters,Unrated,https://leetcode.com/problems/longest-substring-without-repeating-characters
+striver,Strings,75,Longest Palindromic Substring,leetcode:longest-palindromic-substring,Unrated,https://leetcode.com/problems/longest-palindromic-substring
+striver,Strings,76,Sum of Beauty of All Substrings,leetcode:sum-of-beauty-of-all-substrings,Unrated,https://leetcode.com/problems/sum-of-beauty-of-all-substrings
+striver,Strings,77,Minimum Add to Make Parentheses Valid,leetcode:minimum-add-to-make-parentheses-valid,Unrated,https://leetcode.com/problems/minimum-add-to-make-parentheses-valid
+striver,Strings,78,Count and Say,leetcode:count-and-say,Unrated,https://leetcode.com/problems/count-and-say
+striver,Strings,79,Compare Version Numbers,leetcode:compare-version-numbers,Unrated,https://leetcode.com/problems/compare-version-numbers
+striver,Strings,80,Shortest Palindrome (KMP),leetcode:shortest-palindrome,Unrated,https://leetcode.com/problems/shortest-palindrome
+striver,Strings,81,Longest Happy Prefix,leetcode:longest-happy-prefix,Unrated,https://leetcode.com/problems/longest-happy-prefix
+striver,Strings,82,Repeated String Match (Rabin-Karp),leetcode:repeated-string-match,Unrated,https://leetcode.com/problems/repeated-string-match
+striver,Strings,83,Find the Index of First Occurrence in a String,leetcode:find-the-index-of-the-first-occurrence-in-a-string,Unrated,https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string
+striver,Strings,84,Valid Palindrome II,leetcode:valid-palindrome-ii,Unrated,https://leetcode.com/problems/valid-palindrome-ii
+striver,Strings,85,Minimum Characters for Palindrome,source:314a5cc50c92c69028783778,Unrated,https://www.geeksforgeeks.org/problems/minimum-characters-to-be-added-at-front-to-make-string-palindrome4547/1
+striver,Strings,86,Z-Function,source:f0c13e93993419c094fbf6b1,Unrated,https://www.geeksforgeeks.org/problems/z-function/1
+striver,LinkedList,87,Introduction to Linked List,source:87df0cda2da7a05cd4bbf40e,Unrated,https://www.geeksforgeeks.org/?s=Introduction%20to%20Linked%20List
+striver,LinkedList,88,Insertion and Deletion in LL,source:cb3ca248fe02db780ff0e0c7,Unrated,https://www.geeksforgeeks.org/?s=Insertion%20and%20Deletion%20in%20LL
+striver,LinkedList,89,Find Length of Loop,source:ce9c50cbe5e2b4a1d7f7b66e,Unrated,https://www.geeksforgeeks.org/problems/find-length-of-loop/1
+striver,LinkedList,90,Middle of Linked List,leetcode:middle-of-the-linked-list,Unrated,https://leetcode.com/problems/middle-of-the-linked-list
+striver,LinkedList,91,Reverse a Linked List,leetcode:reverse-linked-list,Unrated,https://leetcode.com/problems/reverse-linked-list
+striver,LinkedList,92,Detect a Loop in LL,leetcode:linked-list-cycle,Unrated,https://leetcode.com/problems/linked-list-cycle
+striver,LinkedList,93,Start of Loop in LL,leetcode:linked-list-cycle-ii,Unrated,https://leetcode.com/problems/linked-list-cycle-ii
+striver,LinkedList,94,Palindrome Linked List,leetcode:palindrome-linked-list,Unrated,https://leetcode.com/problems/palindrome-linked-list
+striver,LinkedList,95,Odd Even Linked List,leetcode:odd-even-linked-list,Unrated,https://leetcode.com/problems/odd-even-linked-list
+striver,LinkedList,96,Delete Middle of LL,leetcode:delete-the-middle-node-of-a-linked-list,Unrated,https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list
+striver,LinkedList,97,Sort LL,leetcode:sort-list,Unrated,https://leetcode.com/problems/sort-list
+striver,LinkedList,98,Remove N-th Node from Back,leetcode:remove-nth-node-from-end-of-list,Unrated,https://leetcode.com/problems/remove-nth-node-from-end-of-list
+striver,LinkedList,99,Delete Node without Head,leetcode:delete-node-in-a-linked-list,Unrated,https://leetcode.com/problems/delete-node-in-a-linked-list
+striver,LinkedList,100,Intersection of Two Linked Lists,leetcode:intersection-of-two-linked-lists,Unrated,https://leetcode.com/problems/intersection-of-two-linked-lists
+striver,LinkedList,101,Add Two Numbers in LL,leetcode:add-two-numbers,Unrated,https://leetcode.com/problems/add-two-numbers
+striver,LinkedList,102,Add 1 to a Number Represented as LL,source:89d7f6820f71f7e127fb44e4,Unrated,https://www.geeksforgeeks.org/problems/add-1-to-a-number-represented-as-linked-list/1
+striver,LinkedList,103,Reverse Nodes in k-Group,leetcode:reverse-nodes-in-k-group,Unrated,https://leetcode.com/problems/reverse-nodes-in-k-group
+striver,LinkedList,104,Rotate a LL,leetcode:rotate-list,Unrated,https://leetcode.com/problems/rotate-list
+striver,LinkedList,105,Flattening a LL,source:e105a78807090e442dbef771,Unrated,https://www.geeksforgeeks.org/problems/flattening-a-linked-list/1
+striver,LinkedList,106,Clone a LL with Random Pointers,leetcode:copy-list-with-random-pointer,Unrated,https://leetcode.com/problems/copy-list-with-random-pointer
+striver,LinkedList,107,LRU Cache,leetcode:lru-cache,Unrated,https://leetcode.com/problems/lru-cache
+striver,LinkedList,108,LFU Cache,leetcode:lfu-cache,Unrated,https://leetcode.com/problems/lfu-cache
+striver,Prefix Sum / Hashing,109,Count All Subarrays with Given Sum,source:80c19e526f7e7565d67f617e,Unrated,https://www.geeksforgeeks.org/problems/subarray-range-with-given-sum2804/1
+striver,Prefix Sum / Hashing,110,Number of Submatrices that Sum to Target,leetcode:number-of-submatrices-that-sum-to-target,Unrated,https://leetcode.com/problems/number-of-submatrices-that-sum-to-target
+striver,Prefix Sum / Hashing,111,Longest Subarray with Sum Divisible by K,source:e3f4734edff1be2f214e2292,Unrated,https://www.geeksforgeeks.org/problems/longest-subarray-with-sum-divisible-by-k1259/1
+striver,Prefix Sum / Hashing,112,Subarray Sum Divisible by K,leetcode:subarray-sums-divisible-by-k,Unrated,https://leetcode.com/problems/subarray-sums-divisible-by-k
+striver,Prefix Sum / Hashing,113,Longest Subarray with Sum K (Pos + Neg),source:4094f962e35aa3402aa6c7bc,Unrated,https://www.geeksforgeeks.org/?s=Longest%20Subarray%20with%20Sum%20K%20%28Pos%20%2B%20Neg%29
+striver,Two Pointers / Sliding Window,114,Fruit Into Baskets,leetcode:fruit-into-baskets,Unrated,https://leetcode.com/problems/fruit-into-baskets
+striver,Two Pointers / Sliding Window,115,Longest Repeating Character Replacement,leetcode:longest-repeating-character-replacement,Unrated,https://leetcode.com/problems/longest-repeating-character-replacement
+striver,Two Pointers / Sliding Window,116,Binary Subarrays With Sum,leetcode:binary-subarrays-with-sum,Unrated,https://leetcode.com/problems/binary-subarrays-with-sum
+striver,Two Pointers / Sliding Window,117,Count Number of Nice Subarrays,leetcode:count-number-of-nice-subarrays,Unrated,https://leetcode.com/problems/count-number-of-nice-subarrays
+striver,Two Pointers / Sliding Window,118,Number of Substrings Containing All Three Characters,leetcode:number-of-substrings-containing-all-three-characters,Unrated,https://leetcode.com/problems/number-of-substrings-containing-all-three-characters
+striver,Two Pointers / Sliding Window,119,Max Consecutive Ones III,leetcode:max-consecutive-ones-iii,Unrated,https://leetcode.com/problems/max-consecutive-ones-iii
+striver,Two Pointers / Sliding Window,120,Longest Substring with At Most K Distinct Characters,source:815bb9a4c4c60afa6faf0633,Unrated,https://www.geeksforgeeks.org/?s=Longest%20Substring%20with%20At%20Most%20K%20Distinct%20Characters
+striver,Two Pointers / Sliding Window,121,Minimum Window Substring,leetcode:minimum-window-substring,Unrated,https://leetcode.com/problems/minimum-window-substring
+striver,Two Pointers / Sliding Window,122,Minimum Window Subsequence,leetcode:minimum-window-subsequence,Unrated,https://leetcode.com/problems/minimum-window-subsequence
+striver,Two Pointers / Sliding Window,123,Subarrays with exactly K different integers,leetcode:subarrays-with-k-different-integers,Unrated,https://leetcode.com/problems/subarrays-with-k-different-integers
+striver,Two Pointers / Sliding Window,124,4Sum,leetcode:4sum,Unrated,https://leetcode.com/problems/4sum
+striver,Math,125,Number of Subarrays with GCD equals K,source:a92000e4f0bcada745e90717,Unrated,https://www.geeksforgeeks.org/problems/number-of-subarrays-with-gcd-equal-to-k/1
+striver,Math,126,All Divisors of a Number,source:effb77eecc3b1ec9273fc164,Unrated,https://www.geeksforgeeks.org/problems/all-divisors-of-a-number/1
+striver,Math,127,Check Prime,source:576f5836569c67de11bb8cdd,Unrated,https://www.geeksforgeeks.org/?s=Check%20Prime
+striver,Math,128,Sieve of Eratosthenes,source:1897b6e1c1b0b08f8acb8921,Unrated,https://www.geeksforgeeks.org/problems/sieve-of-eratosthenes5242/1
+striver,Math,129,Prime Factorisation,source:a83c2b438036b9a93330bc1b,Unrated,https://www.geeksforgeeks.org/?s=Prime%20Factorisation
+striver,Math,130,Count Primes,leetcode:count-primes,Unrated,https://leetcode.com/problems/count-primes
+striver,Math,131,GCD / LCM,source:c19738bc50be465e492b986b,Unrated,https://www.geeksforgeeks.org/problems/lcm-and-gcd4516/1
+striver,Math,132,Armstrong Numbers,source:b173cf1c96659fa2daf070e5,Unrated,https://www.geeksforgeeks.org/problems/armstrong-numbers2727/1
+striver,Math,133,Palindrome Number,leetcode:palindrome-number,Unrated,https://leetcode.com/problems/palindrome-number
+striver,Math,134,Reverse Integer,leetcode:reverse-integer,Unrated,https://leetcode.com/problems/reverse-integer
+striver,Math,135,Count Digits,source:d0510e7aca6eca4508544dbb,Unrated,https://www.geeksforgeeks.org/problems/count-digits5716/1
+striver,Math,136,"Pow(x,n)",leetcode:powx-n,Unrated,https://leetcode.com/problems/powx-n
+striver,Stack and Queue,137,Implement Stack using Arrays,source:e5d44dc0a643f811f32eca09,Unrated,https://www.geeksforgeeks.org/?s=Implement%20Stack%20using%20Arrays
+striver,Stack and Queue,138,Implement Queue using Arrays,source:bcd8f06607db95860eabda76,Unrated,https://www.geeksforgeeks.org/?s=Implement%20Queue%20using%20Arrays
+striver,Stack and Queue,139,Implement Stack using Queue,leetcode:implement-stack-using-queues,Unrated,https://leetcode.com/problems/implement-stack-using-queues
+striver,Stack and Queue,140,Implement Queue using Stack,leetcode:implement-queue-using-stacks,Unrated,https://leetcode.com/problems/implement-queue-using-stacks
+striver,Stack and Queue,141,Valid Parentheses,leetcode:valid-parentheses,Unrated,https://leetcode.com/problems/valid-parentheses
+striver,Stack and Queue,142,Min Stack,leetcode:min-stack,Unrated,https://leetcode.com/problems/min-stack
+striver,Stack and Queue,143,Next Greater Element I,leetcode:next-greater-element-i,Unrated,https://leetcode.com/problems/next-greater-element-i
+striver,Stack and Queue,144,Next Greater Element II,leetcode:next-greater-element-ii,Unrated,https://leetcode.com/problems/next-greater-element-ii
+striver,Stack and Queue,145,Previous Smaller Element,source:5bd1619d6574644aaf1c07d4,Unrated,https://www.geeksforgeeks.org/problems/smallest-number-on-left3403/1
+striver,Stack and Queue,146,Trapping Rain Water,leetcode:trapping-rain-water,Unrated,https://leetcode.com/problems/trapping-rain-water
+striver,Stack and Queue,147,Sum of Subarray Minimums,leetcode:sum-of-subarray-minimums,Unrated,https://leetcode.com/problems/sum-of-subarray-minimums
+striver,Stack and Queue,148,Asteroid Collision,leetcode:asteroid-collision,Unrated,https://leetcode.com/problems/asteroid-collision
+striver,Stack and Queue,149,Remove K Digits,leetcode:remove-k-digits,Unrated,https://leetcode.com/problems/remove-k-digits
+striver,Stack and Queue,150,Largest Rectangle in Histogram,leetcode:largest-rectangle-in-histogram,Unrated,https://leetcode.com/problems/largest-rectangle-in-histogram
+striver,Stack and Queue,151,Maximal Rectangle,leetcode:maximal-rectangle,Unrated,https://leetcode.com/problems/maximal-rectangle
+striver,Stack and Queue,152,Sliding Window Maximum,leetcode:sliding-window-maximum,Unrated,https://leetcode.com/problems/sliding-window-maximum
+striver,Stack and Queue,153,Stock Span Problem,source:62f1b1ab16003c9e61b2b699,Unrated,https://www.geeksforgeeks.org/problems/stock-span-problem-1587115621/1
+striver,Stack and Queue,154,Celebrity Problem,source:04408282ecb4a325f26ed7f3,Unrated,https://www.geeksforgeeks.org/problems/the-celebrity-problem/1
+striver,Stack and Queue,155,LRU Cache Implementation,leetcode:lru-cache,Unrated,https://leetcode.com/problems/lru-cache
+striver,Stack and Queue,156,LFU Cache Implementation,leetcode:lfu-cache,Unrated,https://leetcode.com/problems/lfu-cache
+striver,Greedy,157,Gas Station,leetcode:gas-station,Unrated,https://leetcode.com/problems/gas-station
+striver,Greedy,158,Jump Game I,leetcode:jump-game,Unrated,https://leetcode.com/problems/jump-game
+striver,Greedy,159,Jump Game II,leetcode:jump-game-ii,Unrated,https://leetcode.com/problems/jump-game-ii
+striver,Greedy,160,Min Platforms,source:5b6b5c007c87b5183e29db9e,Unrated,https://www.geeksforgeeks.org/problems/minimum-platforms-1587115620/1
+striver,Greedy,161,N Meetings in One Room,exercise:5666cc6913822b7abd87b41a,Unrated,https://www.geeksforgeeks.org/problems/n-meetings-in-one-room-1587115620/1
+striver,Greedy,162,Job Sequencing Problem,source:d27a0b2fb711e2069ef6927f,Unrated,https://www.geeksforgeeks.org/problems/job-sequencing-problem-1587115620/1
+striver,Greedy,163,Fractional Knapsack,source:ad9d1b194c1935ffa18384a0,Unrated,https://www.geeksforgeeks.org/problems/fractional-knapsack-1587115620/1
+striver,Greedy,164,Assign Cookies,leetcode:assign-cookies,Unrated,https://leetcode.com/problems/assign-cookies
+striver,Greedy,165,Lemonade Change,leetcode:lemonade-change,Unrated,https://leetcode.com/problems/lemonade-change
+striver,Greedy,166,Shortest Job First (SJF),source:e2fc680271ee42ef787f92cc,Unrated,https://www.geeksforgeeks.org/problems/shortest-job-first/1
+striver,Greedy,167,Insert Interval,leetcode:insert-interval,Unrated,https://leetcode.com/problems/insert-interval
+striver,Greedy,168,Merge Intervals,leetcode:merge-intervals,Unrated,https://leetcode.com/problems/merge-intervals
+striver,Greedy,169,Non-overlapping Intervals,leetcode:non-overlapping-intervals,Unrated,https://leetcode.com/problems/non-overlapping-intervals
+striver,Greedy,170,Candy,leetcode:candy,Unrated,https://leetcode.com/problems/candy
+striver,Heaps,171,Kth Largest Element in an Array,leetcode:kth-largest-element-in-an-array,Unrated,https://leetcode.com/problems/kth-largest-element-in-an-array
+striver,Heaps,172,Kth Smallest Element in a Sorted Matrix,leetcode:kth-smallest-element-in-a-sorted-matrix,Unrated,https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix
+striver,Heaps,173,Top K Frequent Elements,leetcode:top-k-frequent-elements,Unrated,https://leetcode.com/problems/top-k-frequent-elements
+striver,Heaps,174,Find Median from Data Stream,leetcode:find-median-from-data-stream,Unrated,https://leetcode.com/problems/find-median-from-data-stream
+striver,Heaps,175,Merge K Sorted Arrays,exercise:merge-k-arrays,Unrated,https://www.geeksforgeeks.org/problems/merge-k-sorted-arrays/1
+striver,Heaps,176,Replace Elements by Rank,source:e2a633ed14e72add155bc5ae,Unrated,https://www.geeksforgeeks.org/?s=Replace%20Elements%20by%20Rank
+striver,Heaps,177,Task Scheduler,leetcode:task-scheduler,Unrated,https://leetcode.com/problems/task-scheduler
+striver,Heaps,178,Hand of Straights,leetcode:hand-of-straights,Unrated,https://leetcode.com/problems/hand-of-straights
+striver,Heaps,179,Design Twitter,leetcode:design-twitter,Unrated,https://leetcode.com/problems/design-twitter
+striver,Heaps,180,Connect N Ropes with Minimum Cost,source:487e209b50105540ffd3cb46,Unrated,https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1
+striver,Heaps,181,K Most Frequent Elements in Data Stream,source:915a0bf97ea9586cecde90c9,Unrated,https://www.geeksforgeeks.org/problems/top-k-frequent-elements-in-array/1
+striver,Heaps,182,Maximum Sum Combinations,source:77cfb83511fac0e916cd2953,Unrated,https://www.geeksforgeeks.org/?s=Maximum%20Sum%20Combinations
+striver,Heaps,183,Convert Min Heap to Max Heap,source:944e40fe590477fa4536cf51,Unrated,https://www.geeksforgeeks.org/problems/convert-min-heap-to-max-heap-1666385109/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+striver,Heaps,184,Sort a K Sorted Array,source:b59ed30009968cac42ac0918,Unrated,https://www.geeksforgeeks.org/problems/nearly-sorted-1587115620/1
+striver,Binary Trees,185,All Root to Leaf Paths in Binary Tree,source:65a5b5342f88e42cdc12101f,Unrated,https://www.geeksforgeeks.org/problems/root-to-leaf-paths/1
+striver,Binary Trees,186,Height of Binary Tree,leetcode:maximum-depth-of-binary-tree,Unrated,https://leetcode.com/problems/maximum-depth-of-binary-tree
+striver,Binary Trees,187,Balanced Binary Tree,leetcode:balanced-binary-tree,Unrated,https://leetcode.com/problems/balanced-binary-tree
+striver,Binary Trees,188,Diameter of Binary Tree,leetcode:diameter-of-binary-tree,Unrated,https://leetcode.com/problems/diameter-of-binary-tree
+striver,Binary Trees,189,Maximum Path Sum,leetcode:binary-tree-maximum-path-sum,Unrated,https://leetcode.com/problems/binary-tree-maximum-path-sum
+striver,Binary Trees,190,Identical Trees,source:75f7d32f9242883f761a18d6,Unrated,https://www.geeksforgeeks.org/problems/determine-if-two-trees-are-identical/1
+striver,Binary Trees,191,Symmetric Tree,leetcode:symmetric-tree,Unrated,https://leetcode.com/problems/symmetric-tree
+striver,Binary Trees,192,Zig-Zag Traversal,leetcode:binary-tree-zigzag-level-order-traversal,Unrated,https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal
+striver,Binary Trees,193,Boundary Traversal,source:aa37a4578f48abfe4d0834de,Unrated,https://www.geeksforgeeks.org/problems/boundary-traversal-of-binary-tree/1
+striver,Binary Trees,194,Vertical Order Traversal,leetcode:vertical-order-traversal-of-a-binary-tree,Unrated,https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree
+striver,Binary Trees,195,Top View of Binary Tree,source:49bd4ac0aae552734b50dece,Unrated,https://www.geeksforgeeks.org/problems/top-view-of-binary-tree/1
+striver,Binary Trees,196,Bottom View of Binary Tree,source:6d57afc257e60a61157c040b,Unrated,https://www.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1
+striver,Binary Trees,197,Left View of Binary Tree,source:fb47a09cce453fb29a10df92,Unrated,https://www.geeksforgeeks.org/problems/left-view-of-binary-tree/1
+striver,Binary Trees,198,Right View of Binary Tree,leetcode:binary-tree-right-side-view,Unrated,https://leetcode.com/problems/binary-tree-right-side-view
+striver,Binary Trees,199,Preorder Traversal (Iterative),leetcode:binary-tree-preorder-traversal,Unrated,https://leetcode.com/problems/binary-tree-preorder-traversal
+striver,Binary Trees,200,Inorder Traversal (Iterative),leetcode:binary-tree-inorder-traversal,Unrated,https://leetcode.com/problems/binary-tree-inorder-traversal
+striver,Binary Trees,201,Postorder Traversal (Iterative),leetcode:binary-tree-postorder-traversal,Unrated,https://leetcode.com/problems/binary-tree-postorder-traversal
+striver,Binary Trees,202,Morris Inorder Traversal,exercise:88f346cb17f73bf41c44f3a8,Unrated,https://www.geeksforgeeks.org/?s=Morris%20Inorder%20Traversal
+striver,Binary Trees,203,Morris Preorder Traversal,exercise:eb34b176ea60e120e3ad4cba,Unrated,https://www.geeksforgeeks.org/?s=Morris%20Preorder%20Traversal
+striver,Binary Trees,204,Flatten Binary Tree to Linked List,leetcode:flatten-binary-tree-to-linked-list,Unrated,https://leetcode.com/problems/flatten-binary-tree-to-linked-list
+striver,Binary Trees,205,Construct Binary Tree from Inorder and Preorder,leetcode:construct-binary-tree-from-preorder-and-inorder-traversal,Unrated,https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal
+striver,Binary Trees,206,Construct Binary Tree from Inorder and Postorder,leetcode:construct-binary-tree-from-inorder-and-postorder-traversal,Unrated,https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal
+striver,Binary Trees,207,Serialize and Deserialize Binary Tree,leetcode:serialize-and-deserialize-binary-tree,Unrated,https://leetcode.com/problems/serialize-and-deserialize-binary-tree
+striver,Binary Trees,208,Lowest Common Ancestor,leetcode:lowest-common-ancestor-of-a-binary-tree,Unrated,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree
+striver,Binary Trees,209,Print Root to Node Path,source:3846c3b3bb88159d7e6b8f65,Unrated,https://www.geeksforgeeks.org/?s=Print%20Root%20to%20Node%20Path
+striver,Binary Trees,210,Maximum Width of Binary Tree,leetcode:maximum-width-of-binary-tree,Unrated,https://leetcode.com/problems/maximum-width-of-binary-tree
+striver,Binary Trees,211,Children Sum Property,source:1cdb08e3019fc84f1279dc80,Unrated,https://www.geeksforgeeks.org/problems/children-sum-parent/1
+striver,Binary Trees,212,Nodes at Distance K,leetcode:all-nodes-distance-k-in-binary-tree,Unrated,https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree
+striver,Binary Trees,213,Count Total Nodes in Complete Binary Tree,leetcode:count-complete-tree-nodes,Unrated,https://leetcode.com/problems/count-complete-tree-nodes
+striver,Binary Trees,214,Requirements to Construct a Unique Binary Tree,source:94886ef49a534214fdc5e066,Unrated,https://www.geeksforgeeks.org/?s=Requirements%20to%20Construct%20a%20Unique%20Binary%20Tree
+striver,Binary Search Trees,215,BST Search,source:23591bd292c30eacdf13d2fb,Unrated,https://www.geeksforgeeks.org/problems/search-a-node-in-bst/1
+striver,Binary Search Trees,216,Insert into BST,leetcode:insert-into-a-binary-search-tree,Unrated,https://leetcode.com/problems/insert-into-a-binary-search-tree
+striver,Binary Search Trees,217,Delete Node in BST,leetcode:delete-node-in-a-bst,Unrated,https://leetcode.com/problems/delete-node-in-a-bst
+striver,Binary Search Trees,218,Ceil in BST,source:e3c168b7daceb08fe91991fb,Unrated,https://www.geeksforgeeks.org/problems/implementing-ceil-in-bst/1
+striver,Binary Search Trees,219,Floor in BST,source:8076b75857fb2c69d53522d7,Unrated,https://www.geeksforgeeks.org/problems/floor-in-bst/1
+striver,Binary Search Trees,220,Check for BST,leetcode:validate-binary-search-tree,Unrated,https://leetcode.com/problems/validate-binary-search-tree
+striver,Binary Search Trees,221,K-th Smallest in BST,leetcode:kth-smallest-element-in-a-bst,Unrated,https://leetcode.com/problems/kth-smallest-element-in-a-bst
+striver,Binary Search Trees,222,K-th Largest in BST,source:274af047e8934ec9ac780406,Unrated,https://www.geeksforgeeks.org/problems/kth-largest-element-in-bst/1
+striver,Binary Search Trees,223,LCA in BST,leetcode:lowest-common-ancestor-of-a-binary-search-tree,Unrated,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree
+striver,Binary Search Trees,224,Construct BST from Preorder,leetcode:construct-binary-search-tree-from-preorder-traversal,Unrated,https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal
+striver,Binary Search Trees,225,Inorder Successor/Predecessor in BST,source:49fdc051b4934833bd3c470f,Unrated,https://www.geeksforgeeks.org/problems/predecessor-and-successor/1
+striver,Binary Search Trees,226,Merge Two BSTs,source:d6e427e763096a10d17e622f,Unrated,https://www.geeksforgeeks.org/problems/merge-two-bst-s/1
+striver,Binary Search Trees,227,Two Sum in BST,leetcode:two-sum-iv-input-is-a-bst,Unrated,https://leetcode.com/problems/two-sum-iv-input-is-a-bst
+striver,Binary Search Trees,228,Recover BST,leetcode:recover-binary-search-tree,Unrated,https://leetcode.com/problems/recover-binary-search-tree
+striver,Binary Search Trees,229,Largest BST in Binary Tree,source:54d71662cca1b66beb558b3f,Unrated,https://www.geeksforgeeks.org/problems/largest-bst/1
+striver,Graphs,230,Clone Graph,leetcode:clone-graph,Unrated,https://leetcode.com/problems/clone-graph
+striver,Graphs,231,DFS of Graph,source:2a01272d8af512ea17861ed7,Unrated,https://www.geeksforgeeks.org/problems/depth-first-traversal-for-a-graph/1
+striver,Graphs,232,BFS of Graph,source:ed7a5098b53037ea9f4270ea,Unrated,https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1
+striver,Graphs,233,Detect Cycle in Undirected Graph (BFS),exercise:fb4c845c65941362734eda92,Unrated,https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1
+striver,Graphs,234,Detect Cycle in Undirected Graph (DFS),exercise:62d797bba555faa998c60540,Unrated,https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1
+striver,Graphs,235,Detect Cycle in Directed Graph (DFS),source:ffc43efc190a702359aa2b0d,Unrated,https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1
+striver,Graphs,236,Detect Cycle in Directed Graph (BFS/Kahn's),source:122dca7165534c1b30ccefdf,Unrated,https://www.geeksforgeeks.org/?s=Detect%20Cycle%20in%20Directed%20Graph%20%28BFS/Kahn%27s%29
+striver,Graphs,237,Topological Sort (DFS),exercise:bef266a00787b11dfa09ead1,Unrated,https://www.geeksforgeeks.org/problems/topological-sort/1
+striver,Graphs,238,Topological Sort (BFS - Kahn's),exercise:5395a9dc94a2f565686f1ca2,Unrated,https://www.geeksforgeeks.org/problems/topological-sort/1
+striver,Graphs,239,Number of Provinces,leetcode:number-of-provinces,Unrated,https://leetcode.com/problems/number-of-provinces
+striver,Graphs,240,Number of Islands,leetcode:number-of-islands,Unrated,https://leetcode.com/problems/number-of-islands
+striver,Graphs,241,Flood Fill,leetcode:flood-fill,Unrated,https://leetcode.com/problems/flood-fill
+striver,Graphs,242,Rotten Oranges,leetcode:rotting-oranges,Unrated,https://leetcode.com/problems/rotting-oranges
+striver,Graphs,243,Course Schedule I,leetcode:course-schedule,Unrated,https://leetcode.com/problems/course-schedule
+striver,Graphs,244,Course Schedule II,leetcode:course-schedule-ii,Unrated,https://leetcode.com/problems/course-schedule-ii
+striver,Graphs,245,Alien Dictionary,leetcode:alien-dictionary,Unrated,https://leetcode.com/problems/alien-dictionary
+striver,Graphs,246,Shortest Path in DAG,source:c9d6ed437b814358f65d085a,Unrated,https://www.geeksforgeeks.org/?s=Shortest%20Path%20in%20DAG
+striver,Graphs,247,Shortest Path in Undirected Graph (Unit Weights),source:b245895c2cce16892f1520a4,Unrated,https://www.geeksforgeeks.org/problems/shortest-path-in-undirected-graph-having-unit-distance/1
+striver,Graphs,248,Word Ladder I,leetcode:word-ladder,Unrated,https://leetcode.com/problems/word-ladder
+striver,Graphs,249,Word Ladder II,leetcode:word-ladder-ii,Unrated,https://leetcode.com/problems/word-ladder-ii
+striver,Graphs,250,Dijkstra's Algorithm (Priority Queue),source:19e7e3b630fa05f22c016400,Unrated,https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1
+striver,Graphs,251,Dijkstra's Algorithm (Set),source:e198e86eb0f41488524b1863,Unrated,https://www.geeksforgeeks.org/?s=Dijkstra%27s%20Algorithm%20%28Set%29
+striver,Graphs,252,Bellman Ford Algorithm,source:3c0a635d16a1ef0b386f84ba,Unrated,https://www.geeksforgeeks.org/problems/distance-from-the-source-bellman-ford-algorithm/1
+striver,Graphs,253,Floyd Warshall Algorithm,source:9a496a0b21326bde4d68bb69,Unrated,https://www.geeksforgeeks.org/problems/implementing-floyd-warshall2042/1
+striver,Graphs,254,Prim's Algorithm (MST),exercise:7f5cf4d1f33be0e2d0e56b53,Unrated,https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1
+striver,Graphs,255,Kruskal's Algorithm (MST),exercise:f555d533657f7cea4d9b697c,Unrated,https://www.geeksforgeeks.org/?s=Kruskal%27s%20Algorithm%20%28MST%29
+striver,Graphs,256,Cheapest Flights Within K Stops,leetcode:cheapest-flights-within-k-stops,Unrated,https://leetcode.com/problems/cheapest-flights-within-k-stops
+striver,Graphs,257,Network Delay Time,leetcode:network-delay-time,Unrated,https://leetcode.com/problems/network-delay-time
+striver,Graphs,258,Path with Minimum Effort,leetcode:path-with-minimum-effort,Unrated,https://leetcode.com/problems/path-with-minimum-effort
+striver,Graphs,259,Shortest Path in Binary Matrix,leetcode:shortest-path-in-binary-matrix,Unrated,https://leetcode.com/problems/shortest-path-in-binary-matrix
+striver,Graphs,260,Number of Ways to Arrive at Destination,leetcode:number-of-ways-to-arrive-at-destination,Unrated,https://leetcode.com/problems/number-of-ways-to-arrive-at-destination
+striver,Graphs,261,Minimum Multiplications to Reach End,source:bc9e03ef8ff75a7bcb72bff9,Unrated,https://www.geeksforgeeks.org/problems/minimum-multiplications-to-reach-end/1
+striver,Graphs,262,Articulation Point,source:6c198272324f2aa5ad124497,Unrated,https://www.geeksforgeeks.org/problems/articulation-point-1/1
+striver,Graphs,263,Bridges in Graph,leetcode:critical-connections-in-a-network,Unrated,https://leetcode.com/problems/critical-connections-in-a-network
+striver,Graphs,264,Kosaraju's Algorithm,source:bf8def2f7f526ec85cc08c23,Unrated,https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1
+striver,Graphs,265,Tarjan's Algorithm for SCC,source:0529250b27fc4a5e2554b183,Unrated,https://www.geeksforgeeks.org/?s=Tarjan%27s%20Algorithm%20for%20SCC
+striver,Dynamic Programming,266,1D DP Introduction,source:765625722033472c27442944,Unrated,https://www.geeksforgeeks.org/?s=1D%20DP%20Introduction
+striver,Dynamic Programming,267,Climbing Stairs,leetcode:climbing-stairs,Unrated,https://leetcode.com/problems/climbing-stairs
+striver,Dynamic Programming,268,Frog Jump (Energy Problem),source:822ed7afa3dcbb766f9e57d5,Unrated,https://www.geeksforgeeks.org/?s=Frog%20Jump%20%28Energy%20Problem%29
+striver,Dynamic Programming,269,Frog Jump with K Distance,source:b745c8a6d5a5289378e85087,Unrated,https://www.geeksforgeeks.org/?s=Frog%20Jump%20with%20K%20Distance
+striver,Dynamic Programming,270,House Robber,leetcode:house-robber,Unrated,https://leetcode.com/problems/house-robber
+striver,Dynamic Programming,271,House Robber II,leetcode:house-robber-ii,Unrated,https://leetcode.com/problems/house-robber-ii
+striver,Dynamic Programming,272,Ninja's Training,source:045511054685af568c93fa69,Unrated,https://www.geeksforgeeks.org/?s=Ninja%27s%20Training
+striver,Dynamic Programming,273,Unique Paths,leetcode:unique-paths,Unrated,https://leetcode.com/problems/unique-paths
+striver,Dynamic Programming,274,Unique Paths II,leetcode:unique-paths-ii,Unrated,https://leetcode.com/problems/unique-paths-ii
+striver,Dynamic Programming,275,Minimum Path Sum,leetcode:minimum-path-sum,Unrated,https://leetcode.com/problems/minimum-path-sum
+striver,Dynamic Programming,276,Triangle Minimum Path Sum,leetcode:triangle,Unrated,https://leetcode.com/problems/triangle
+striver,Dynamic Programming,277,Minimum Falling Path Sum,leetcode:minimum-falling-path-sum,Unrated,https://leetcode.com/problems/minimum-falling-path-sum
+striver,Dynamic Programming,278,Cherry Pickup (3D DP),leetcode:cherry-pickup,Unrated,https://leetcode.com/problems/cherry-pickup
+striver,Dynamic Programming,279,Subset Sum Equals to K,source:84d0004cbd98a1abdaebb006,Unrated,https://www.geeksforgeeks.org/?s=Subset%20Sum%20Equals%20to%20K
+striver,Dynamic Programming,280,Partition Equal Subset Sum,leetcode:partition-equal-subset-sum,Unrated,https://leetcode.com/problems/partition-equal-subset-sum
+striver,Dynamic Programming,281,Count Subsets with Sum K,source:52ffa99f37caecf19ed8f5a8,Unrated,https://www.geeksforgeeks.org/problems/perfect-sum-problem5633/1
+striver,Dynamic Programming,282,Partition Set Into 2 Subsets with Min Absolute Diff,source:64b82b550e6220dc234ccb70,Unrated,https://www.geeksforgeeks.org/problems/minimum-sum-partition3317/1
+striver,Dynamic Programming,283,Count Partitions with Given Difference,source:772acedc1caea0713b77de21,Unrated,https://www.geeksforgeeks.org/problems/partitions-with-given-difference/1
+striver,Dynamic Programming,284,0/1 Knapsack,source:5547ef8f526871bd7d2d7c2c,Unrated,https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1
+striver,Dynamic Programming,285,Coin Change (Minimum Coins),leetcode:coin-change,Unrated,https://leetcode.com/problems/coin-change
+striver,Dynamic Programming,286,Coin Change II (Ways),leetcode:coin-change-ii,Unrated,https://leetcode.com/problems/coin-change-ii
+striver,Dynamic Programming,287,Rod Cutting,source:775660c0f412bc6b786fe2f4,Unrated,https://www.geeksforgeeks.org/problems/rod-cutting0840/1
+striver,Dynamic Programming,288,Longest Common Subsequence,leetcode:longest-common-subsequence,Unrated,https://leetcode.com/problems/longest-common-subsequence
+striver,Dynamic Programming,289,Print LCS,source:328eebb4afcd83e8cdf45a1b,Unrated,https://www.geeksforgeeks.org/?s=Print%20LCS
+striver,Dynamic Programming,290,Longest Common Substring,source:d08ebadd8d45f95cf1942eff,Unrated,https://www.geeksforgeeks.org/problems/longest-common-substring1452/1
+striver,Dynamic Programming,291,Longest Palindromic Subsequence,leetcode:longest-palindromic-subsequence,Unrated,https://leetcode.com/problems/longest-palindromic-subsequence
+striver,Dynamic Programming,292,Minimum Insertions to Make String Palindrome,leetcode:minimum-insertion-steps-to-make-a-string-palindrome,Unrated,https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome
+striver,Dynamic Programming,293,Delete Operation for Two Strings,leetcode:delete-operation-for-two-strings,Unrated,https://leetcode.com/problems/delete-operation-for-two-strings
+striver,Dynamic Programming,294,Shortest Common Supersequence,leetcode:shortest-common-supersequence,Unrated,https://leetcode.com/problems/shortest-common-supersequence
+striver,Dynamic Programming,295,Distinct Subsequences,leetcode:distinct-subsequences,Unrated,https://leetcode.com/problems/distinct-subsequences
+striver,Dynamic Programming,296,Edit Distance,leetcode:edit-distance,Unrated,https://leetcode.com/problems/edit-distance
+striver,Dynamic Programming,297,Wildcard Matching,leetcode:wildcard-matching,Unrated,https://leetcode.com/problems/wildcard-matching
+striver,Dynamic Programming,298,Best Time to Buy and Sell Stock II,leetcode:best-time-to-buy-and-sell-stock-ii,Unrated,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii
+striver,Dynamic Programming,299,Best Time to Buy and Sell Stock III,leetcode:best-time-to-buy-and-sell-stock-iii,Unrated,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii
+striver,Dynamic Programming,300,Best Time to Buy and Sell Stock IV,leetcode:best-time-to-buy-and-sell-stock-iv,Unrated,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv
+striver,Dynamic Programming,301,Best Time to Buy and Sell Stock with Cooldown,leetcode:best-time-to-buy-and-sell-stock-with-cooldown,Unrated,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown
+striver,Dynamic Programming,302,Best Time to Buy and Sell Stock with Transaction Fee,leetcode:best-time-to-buy-and-sell-stock-with-transaction-fee,Unrated,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee
+striver,Dynamic Programming,303,Longest Increasing Subsequence (LIS),leetcode:longest-increasing-subsequence,Unrated,https://leetcode.com/problems/longest-increasing-subsequence
+striver,Dynamic Programming,304,Print LIS,source:2ed572aae51eeb7b50189601,Unrated,https://www.geeksforgeeks.org/?s=Print%20LIS
+striver,Dynamic Programming,305,LIS using Binary Search,leetcode:longest-increasing-subsequence,Unrated,https://leetcode.com/problems/longest-increasing-subsequence
+striver,Dynamic Programming,306,Largest Divisible Subset,leetcode:largest-divisible-subset,Unrated,https://leetcode.com/problems/largest-divisible-subset
+striver,Dynamic Programming,307,Longest String Chain,leetcode:longest-string-chain,Unrated,https://leetcode.com/problems/longest-string-chain
+striver,Dynamic Programming,308,Longest Bitonic Subsequence,source:29b31ee98ee40316537e6ac9,Unrated,https://www.geeksforgeeks.org/problems/longest-bitonic-subsequence0824/1
+striver,Dynamic Programming,309,Number of Longest Increasing Subsequence,leetcode:number-of-longest-increasing-subsequence,Unrated,https://leetcode.com/problems/number-of-longest-increasing-subsequence
+striver,Dynamic Programming,310,Matrix Chain Multiplication,source:dbf8e6f6effc63a948666f0a,Unrated,https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1
+striver,Dynamic Programming,311,Minimum Cost to Cut Stick,leetcode:minimum-cost-to-cut-a-stick,Unrated,https://leetcode.com/problems/minimum-cost-to-cut-a-stick
+striver,Dynamic Programming,312,Burst Balloons,leetcode:burst-balloons,Unrated,https://leetcode.com/problems/burst-balloons
+striver,Dynamic Programming,313,Palindrome Partitioning II,leetcode:palindrome-partitioning-ii,Unrated,https://leetcode.com/problems/palindrome-partitioning-ii
+striver,Dynamic Programming,314,Partition Array for Maximum Sum,leetcode:partition-array-for-maximum-sum,Unrated,https://leetcode.com/problems/partition-array-for-maximum-sum
+striver,Dynamic Programming,315,Maximum Rectangle Area with all 1's,leetcode:maximal-rectangle,Unrated,https://leetcode.com/problems/maximal-rectangle
+striver,Dynamic Programming,316,Count Square Submatrices with all 1s,leetcode:count-square-submatrices-with-all-ones,Unrated,https://leetcode.com/problems/count-square-submatrices-with-all-ones
+striver,Dynamic Programming,317,Minimum Cost Path (Grid),source:a8776f981a5706a57b926f71,Unrated,https://www.geeksforgeeks.org/problems/minimum-cost-path3833/1
+striver,Dynamic Programming,318,Minimum Falling Path Sum II,leetcode:minimum-falling-path-sum-ii,Unrated,https://leetcode.com/problems/minimum-falling-path-sum-ii
+striver,Dynamic Programming,319,Maximum Sum of Non-Adjacent Elements (Stickler Thief),source:fbd2c3740d9ae24d28c5cbad,Unrated,https://www.geeksforgeeks.org/problems/stickler-theif-1587115621/1
+striver,Trie,320,Implement Trie (Prefix Tree),leetcode:implement-trie-prefix-tree,Unrated,https://leetcode.com/problems/implement-trie-prefix-tree
+striver,Trie,321,Implement Trie - II (Count Words),source:26e8a69d5d6b5292ca090972,Unrated,https://www.geeksforgeeks.org/?s=Implement%20Trie%20-%20II%20%28Count%20Words%29
+striver,Trie,322,Longest Word in Dictionary,leetcode:longest-word-in-dictionary,Unrated,https://leetcode.com/problems/longest-word-in-dictionary
+striver,Trie,323,Number of Distinct Substrings in a String,leetcode:number-of-distinct-substrings-in-a-string,Unrated,https://leetcode.com/problems/number-of-distinct-substrings-in-a-string
+striver,Trie,324,Maximum XOR of Two Numbers in an Array,leetcode:maximum-xor-of-two-numbers-in-an-array,Unrated,https://leetcode.com/problems/maximum-xor-of-two-numbers-in-an-array
+striver,Recursion / Backtracking,325,Power Set (Subsets),leetcode:subsets,Unrated,https://leetcode.com/problems/subsets
+striver,Recursion / Backtracking,326,Subsets II,leetcode:subsets-ii,Unrated,https://leetcode.com/problems/subsets-ii
+striver,Recursion / Backtracking,327,Combination Sum I,leetcode:combination-sum,Unrated,https://leetcode.com/problems/combination-sum
+striver,Recursion / Backtracking,328,Combination Sum II,leetcode:combination-sum-ii,Unrated,https://leetcode.com/problems/combination-sum-ii
+striver,Recursion / Backtracking,329,Combination Sum III,leetcode:combination-sum-iii,Unrated,https://leetcode.com/problems/combination-sum-iii
+striver,Recursion / Backtracking,330,Palindrome Partitioning,leetcode:palindrome-partitioning,Unrated,https://leetcode.com/problems/palindrome-partitioning
+striver,Recursion / Backtracking,331,Permutations I,leetcode:permutations,Unrated,https://leetcode.com/problems/permutations
+striver,Recursion / Backtracking,332,Permutations II,leetcode:permutations-ii,Unrated,https://leetcode.com/problems/permutations-ii
+striver,Recursion / Backtracking,333,N-Queens,leetcode:n-queens,Unrated,https://leetcode.com/problems/n-queens
+striver,Recursion / Backtracking,334,Word Break (Backtracking),leetcode:word-break,Unrated,https://leetcode.com/problems/word-break
+striver,Recursion / Backtracking,335,Sudoku Solver,leetcode:sudoku-solver,Unrated,https://leetcode.com/problems/sudoku-solver
+striver,Recursion / Backtracking,336,M-Coloring Problem,source:01eb3e60b242140c68676496,Unrated,https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1
+striver,Recursion / Backtracking,337,Rat in a Maze,source:5d8c7f2c5617630494949d28,Unrated,https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1
+striver,Recursion / Backtracking,338,K-th Permutation Sequence,leetcode:permutation-sequence,Unrated,https://leetcode.com/problems/permutation-sequence
+striver,Bit Manipulation,339,Bit Manipulation Introduction,source:911f8c0b831d2c99617d1ae6,Unrated,https://www.geeksforgeeks.org/?s=Bit%20Manipulation%20Introduction
+striver,Bit Manipulation,340,Check if i-th Bit is Set,source:7dcce1bad2b97d697a0b7c70,Unrated,https://www.geeksforgeeks.org/?s=Check%20if%20i-th%20Bit%20is%20Set
+striver,Bit Manipulation,341,Set i-th Bit,source:7befa8c12009d194c0172c9d,Unrated,https://www.geeksforgeeks.org/?s=Set%20i-th%20Bit
+striver,Bit Manipulation,342,Clear i-th Bit,source:5ec7deb888b1416958d5772d,Unrated,https://www.geeksforgeeks.org/?s=Clear%20i-th%20Bit
+striver,Bit Manipulation,343,Toggle i-th Bit,source:c318732b4d859737139a7d62,Unrated,https://www.geeksforgeeks.org/?s=Toggle%20i-th%20Bit
+striver,Bit Manipulation,344,Remove Last Set Bit,source:009e8308b7e5e4441c079682,Unrated,https://www.geeksforgeeks.org/?s=Remove%20Last%20Set%20Bit
+striver,Bit Manipulation,345,Count Set Bits,leetcode:number-of-1-bits,Unrated,https://leetcode.com/problems/number-of-1-bits
+striver,Bit Manipulation,346,Power of Two,leetcode:power-of-two,Unrated,https://leetcode.com/problems/power-of-two
+striver,Bit Manipulation,347,Single Number,leetcode:single-number,Unrated,https://leetcode.com/problems/single-number
+striver,Bit Manipulation,348,Single Number II,leetcode:single-number-ii,Unrated,https://leetcode.com/problems/single-number-ii
+striver,Bit Manipulation,349,Single Number III,leetcode:single-number-iii,Unrated,https://leetcode.com/problems/single-number-iii
+striver,Bit Manipulation,350,Divide Two Integers,leetcode:divide-two-integers,Unrated,https://leetcode.com/problems/divide-two-integers
+striver,Bit Manipulation,351,Minimum Bit Flips to Convert Number,leetcode:minimum-bit-flips-to-convert-number,Unrated,https://leetcode.com/problems/minimum-bit-flips-to-convert-number
+striver,Bit Manipulation,352,Power Set using Bit Manipulation,leetcode:subsets,Unrated,https://leetcode.com/problems/subsets
+striver,Bit Manipulation,353,XOR of 1 to N,source:164eb93f3e0a481c937847c2,Unrated,https://www.geeksforgeeks.org/?s=XOR%20of%201%20to%20N
+striver,Bit Manipulation,354,Two Numbers with Odd Occurrences,source:c3e02a7b01a3df0b3e13204b,Unrated,https://www.geeksforgeeks.org/problems/two-numbers-with-odd-occurrences5846/1
+striver,Bit Manipulation,355,XOR of a Given Range,source:c0ebdfd4deabcba557dc1f86,Unrated,https://www.geeksforgeeks.org/?s=XOR%20of%20a%20Given%20Range
+striver,Sorting,356,Merge Sort,source:edb4561348a3721ee4c84b7e,Unrated,https://www.geeksforgeeks.org/problems/merge-sort/1
+striver,Sorting,357,Quick Sort,source:b87f08a637ea2fde221493ac,Unrated,https://www.geeksforgeeks.org/problems/quick-sort/1
+striver,Sorting,358,Recursive Insertion Sort,source:7ba5c64d882caff007952da8,Unrated,https://www.geeksforgeeks.org/problems/insertion-sort/1
+striver,Sorting,359,Recursive Bubble Sort,source:bc1499db3307e8ec5a1fc92a,Unrated,https://www.geeksforgeeks.org/problems/bubble-sort/1
+babbar,Arrays,1,Reverse an Array/String,source:9fb7479a2203bbded354276c,Easy,https://www.geeksforgeeks.org/problems/reverse-a-string/1
+babbar,Arrays,2,Find the maximum and minimum element in an array,source:66db78c86bff864906c1b387,Medium,https://www.geeksforgeeks.org/problems/find-minimum-and-maximum-element-in-an-array4428/1
+babbar,Arrays,3,"Find the ""Kth"" max and min element of an array",source:d8cdb667ab16956da91c4c7f,Medium,https://www.geeksforgeeks.org/problems/kth-smallest-element5635/1
+babbar,Arrays,4,"Given an array which consists of only 0, 1 and 2. Sort the array without using any sorting algo",leetcode:sort-colors,Easy,https://leetcode.com/problems/sort-colors
+babbar,Arrays,5,Move all the negative elements to one side of the array,source:19b0fc5376f2ffe6035db6d0,Medium,https://www.geeksforgeeks.org/problems/move-all-negative-elements-to-end1813/1
+babbar,Arrays,6,Find the Union and Intersection of the two sorted arrays.,source:c3d9bf8bc4cc8c0dbb2bcff5,Medium,https://www.geeksforgeeks.org/problems/union-of-two-arrays3538/1
+babbar,Arrays,7,Write a program to cyclically rotate an array by one.,source:187949892fa3bd4239fd5ff3,Easy,https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1
+babbar,Arrays,8,Find Largest sum contiguous Subarray,leetcode:maximum-subarray,Medium,https://leetcode.com/problems/maximum-subarray
+babbar,Arrays,9,Minimize the maximum difference between heights,source:5c43092b67292dee438f0fb2,Medium,https://www.geeksforgeeks.org/problems/minimize-the-heights3351/1
+babbar,Arrays,10,Minimum no. of Jumps to reach end of an array,leetcode:jump-game-ii,Easy,https://leetcode.com/problems/jump-game-ii
+babbar,Arrays,11,Find duplicate in an array of N+1 Integers,leetcode:find-the-duplicate-number,Medium,https://leetcode.com/problems/find-the-duplicate-number
+babbar,Arrays,12,Merge 2 sorted arrays without using Extra space.,source:ec2b245df5cd9891f56142d2,Medium,https://www.geeksforgeeks.org/problems/merge-two-sorted-arrays-1587115620/1
+babbar,Arrays,13,Kadane's Algo,leetcode:maximum-subarray,Easy,https://leetcode.com/problems/maximum-subarray
+babbar,Arrays,14,Merge Intervals,leetcode:merge-intervals,Medium,https://leetcode.com/problems/merge-intervals
+babbar,Arrays,15,Next Permutation,leetcode:next-permutation,Medium,https://leetcode.com/problems/next-permutation
+babbar,Arrays,16,Count Inversion,source:5a60b1060a2c55a4b1fa6148,Easy,https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1
+babbar,Arrays,17,Best time to buy and Sell stock,leetcode:best-time-to-buy-and-sell-stock,Medium,https://leetcode.com/problems/best-time-to-buy-and-sell-stock
+babbar,Arrays,18,Find all pairs on integer array whose sum is equal to given number,source:4214e1d881ec7b80d248aade,Medium,https://www.geeksforgeeks.org/problems/count-pairs-with-given-sum5022/1
+babbar,Arrays,19,Find common elements In 3 sorted arrays,source:0ba9f8bb757fde2fb5849813,Easy,https://www.geeksforgeeks.org/problems/common-elements1132/1
+babbar,Arrays,20,Rearrange the array in alternating positive and negative items with O(1) extra space,source:df8bb0f413c3c62e41857622,Medium,https://www.geeksforgeeks.org/problems/-rearrange-array-alternately-1587115620/1
+babbar,Arrays,21,Find if there is any subarray with sum equal to 0,source:3e3f19d3f90f14692e49fa7c,Medium,https://www.geeksforgeeks.org/problems/subarray-with-0-sum-1587115621/1
+babbar,Arrays,22,Find factorial of a large number,source:3f6fb59ab53fa8aae0717351,Easy,https://www.geeksforgeeks.org/problems/factorials-of-large-numbers2508/1
+babbar,Arrays,23,Find maximum product subarray,leetcode:maximum-product-subarray,Easy,https://leetcode.com/problems/maximum-product-subarray
+babbar,Arrays,24,Find longest consecutive subsequence,leetcode:longest-consecutive-sequence,Medium,https://leetcode.com/problems/longest-consecutive-sequence
+babbar,Arrays,25,"Given an array of size n and a number k, fin all elements that appear more than "" n/k "" times.",source:9e8c3a179acd8c833d1dc073,Easy,https://www.geeksforgeeks.org/problems/count-element-occurences/1
+babbar,Arrays,26,Maximum profit by buying and selling a share at most twice,source:1bf5382a9d728d916109fe30,Medium,https://www.geeksforgeeks.org/problems/maximum-profit4657/1
+babbar,Arrays,27,Find whether an array is a subset of another array,source:b1ed2a1c86df182455567cfd,Medium,https://www.geeksforgeeks.org/problems/array-subset-of-another-array2317/1
+babbar,Arrays,28,Find the triplet that sum to a given value,source:21e220c8effeed0524870e4e,Easy,https://www.geeksforgeeks.org/problems/triplet-sum-in-array-1587115621/1
+babbar,Arrays,29,Trapping Rain water problem,source:69d75b47cf3ad87be0dd8b55,Hard,https://www.geeksforgeeks.org/problems/trapping-rain-water-1587115621/1
+babbar,Arrays,30,Chocolate Distribution problem,source:d6d14c298035f2e591839f78,Medium,https://www.geeksforgeeks.org/problems/chocolate-distribution-problem3825/1
+babbar,Arrays,31,Smallest Subarray with sum greater than a given value,source:1e3a5bf132d139784ef9cda4,Easy,https://www.geeksforgeeks.org/problems/smallest-subarray-with-sum-greater-than-x5651/1
+babbar,Arrays,32,Three way partitioning of an array around a given value,source:6d1e00265d2f56370ef5936d,Medium,https://www.geeksforgeeks.org/problems/three-way-partitioning/1
+babbar,Arrays,33,Minimum swaps required bring elements less equal K together,source:566a54d3fe28135a6363d7bb,Medium,https://www.geeksforgeeks.org/problems/minimum-swaps-required-to-bring-all-elements-less-than-or-equal-to-k-together4847/1
+babbar,Arrays,34,Minimum no. of operations required to make an array palindrome,source:14268ce7804cabee7df8eb5e,Easy,https://www.geeksforgeeks.org/problems/palindromic-array-1587115620/1
+babbar,Arrays,35,Median of 2 sorted arrays of equal size,source:b2c441e0787afef29176f442,Medium,https://www.geeksforgeeks.org/problems/find-the-median0527/1
+babbar,Arrays,36,Median of 2 sorted arrays of different size,source:63635e298d48f55ea0fe1516,Medium,https://www.geeksforgeeks.org/problems/median-of-2-sorted-arrays-of-different-sizes/1
+babbar,Arrays,37,Equal to Product,source:ff17ebd6ab44ed9ca539ab3b,Easy,https://www.geeksforgeeks.org/problems/equal-to-product3836/1
+babbar,Matrix,38,Spiral traversal on a Matrix,source:930155e1b960ceb589f25c17,Medium,https://www.geeksforgeeks.org/problems/spirally-traversing-a-matrix-1587115621/1
+babbar,Matrix,39,Search an element in a Matrix,source:2eb1a2a9b9922dea71697dc4,Easy,https://www.geeksforgeeks.org/problems/search-in-a-matrix-1587115621/1
+babbar,Matrix,40,Find median in a row wise sorted matrix,source:ab91c8704b72b683c5a4ffdb,Medium,https://www.geeksforgeeks.org/problems/median-in-a-row-wise-sorted-matrix1527/1
+babbar,Matrix,41,Find row with maximum no. of 1's,source:0a570df020335593b74f9978,Medium,https://www.geeksforgeeks.org/problems/row-with-max-1s0023/1
+babbar,Matrix,42,Print elements in sorted order using row-column wise sorted matrix,source:5e5ffa74fa3bdb0f9af0e72b,Medium,https://www.geeksforgeeks.org/problems/sorted-matrix2333/1
+babbar,Matrix,43,Maximum size rectangle,source:cfbabc570ec60011f6ae6b1a,Medium,https://www.geeksforgeeks.org/problems/max-rectangle/1
+babbar,Matrix,44,Find a specific pair in matrix,source:96768f2e0c3e807e45dc4c12,Medium,https://www.geeksforgeeks.org/dsa/find-a-specific-pair-in-matrix/
+babbar,Matrix,45,Rotate matrix by 90 degrees,source:82303c381016ce729a849559,Medium,https://www.geeksforgeeks.org/problems/rotate-by-90-degree0356/1
+babbar,Matrix,46,1s Surrounded by 0s,source:135c85cdae9e28eed7f1c16a,Medium,https://www.geeksforgeeks.org/problems/1s-surrounded-by-0s/1
+babbar,Matrix,47,Kth smallest element in a row-column wise sorted matrix,source:bbd8d13936c92115ef340979,Medium,https://www.geeksforgeeks.org/problems/kth-element-in-matrix/1
+babbar,Matrix,48,Common elements in all rows of a given matrix,source:2d53dbdaa0cb4149e6f8d8d2,Medium,https://www.geeksforgeeks.org/?s=Common%20elements%20in%20all%20rows%20of%20a%20given%20matrix
+babbar,Strings,49,Reverse a String,leetcode:reverse-string,Easy,https://leetcode.com/problems/reverse-string
+babbar,Strings,50,Check whether a String is Palindrome or not,source:893868a4e4c74c854e137b5a,Medium,https://www.geeksforgeeks.org/problems/palindrome-string0817/1
+babbar,Strings,51,Find Duplicate characters in a string,source:1c8984ded5f29d56f0ff8028,Medium,https://www.geeksforgeeks.org/dsa/print-all-the-duplicates-in-the-input-string/
+babbar,Strings,52,Why strings are immutable in Java?,source:6b73b265cbb86793ab219c88,Easy,https://www.geeksforgeeks.org/java/java-string-is-immutable-what-exactly-is-the-meaning/
+babbar,Strings,53,Write a Code to check whether one string is a rotation of another,source:af15fed72f0ed9386bb5705f,Medium,https://www.geeksforgeeks.org/problems/check-if-strings-are-rotations-of-each-other-or-not-1587115620/1
+babbar,Strings,54,Write a Program to check whether a string is a valid shuffle of two strings or not,source:3c20a9129b1e4918ffb33d7a,Medium,https://www.geeksforgeeks.org/dsa/check-if-the-given-string-is-shuffled-substring-of-another-string/
+babbar,Strings,55,Count and Say problem,source:4f83ff1a5e42eab2b720fe24,Easy,https://www.geeksforgeeks.org/problems/decode-the-pattern1138/1
+babbar,Strings,56,Write a program to find the longest Palindrome in a string.[ Longest palindromic Substring],source:29b19ad6f66b8b2b7c7c7e2b,Medium,https://www.geeksforgeeks.org/problems/longest-palindrome-in-a-string3411/1
+babbar,Strings,57,Find Longest Recurring Subsequence in String,source:fc54391819d4665d2726ea4a,Medium,https://www.geeksforgeeks.org/problems/longest-repeating-subsequence2004/1
+babbar,Strings,58,Print all Subsequences of a string.,source:bd3bbc636d04f7f431c5ec04,Easy,https://www.geeksforgeeks.org/?s=Print%20all%20Subsequences%20of%20a%20string.
+babbar,Strings,59,Print all the permutations of the given string,source:87c24e20039a5451de870f23,Medium,https://www.geeksforgeeks.org/problems/permutations-of-a-given-string2041/1
+babbar,Strings,60,Split the Binary string into two substring with equal 0’s and 1’s,source:7b23cb93b95f39a52a3e45ea,Medium,https://www.geeksforgeeks.org/problems/split-the-binary-string-into-substrings-with-equal-number-of-0s-and-1s/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Strings,61,Word Wrap Problem [VERY IMP].,source:9c0aef6912c503f552dfc8eb,Hard,https://www.geeksforgeeks.org/problems/word-wrap1646/1
+babbar,Strings,62,EDIT Distance [Very Imp],leetcode:edit-distance,Hard,https://leetcode.com/problems/edit-distance
+babbar,Strings,63,Find next greater number with same set of digits. [Very Very IMP],source:88a3b14b19cf57e07bbcc3f7,Medium,https://www.geeksforgeeks.org/problems/next-permutation5226/1
+babbar,Strings,64,Balanced Parenthesis problem.,source:f585c92ee3ff696c4f061f55,Easy,https://www.geeksforgeeks.org/problems/parenthesis-checker2744/1
+babbar,Strings,65,Word break Problem[ Very Imp],source:4df970b76c531a4cb039c73e,Medium,https://www.geeksforgeeks.org/problems/word-break1352/1
+babbar,Strings,66,Rabin Karp Algorithm,source:3e36f343f3834e0b4b519c7f,Medium,https://www.geeksforgeeks.org/problems/search-pattern-rabin-karp-algorithm--141631/1
+babbar,Strings,67,KMP Algorithm,source:dfca5067ba360f331ff589fb,Easy,https://www.geeksforgeeks.org/problems/longest-prefix-suffix2527/1
+babbar,Strings,68,Convert a Sentence into its equivalent mobile numeric keypad sequence.,source:fb32296be69351176f5899df,Medium,https://www.geeksforgeeks.org/problems/convert-a-sentence-into-its-equivalent-mobile-numeric-keypad-sequence0547/1
+babbar,Strings,69,Minimum number of bracket reversals needed to make an expression balanced.,source:41c0a9a11d5b21362b7d4fdf,Medium,https://www.geeksforgeeks.org/problems/count-the-reversals0401/1
+babbar,Strings,70,Count All Palindromic Subsequence in a given String.,source:224ba85ae28b71812df95f15,Easy,https://www.geeksforgeeks.org/problems/count-palindromic-subsequences/1
+babbar,Strings,71,Count of number of given string in 2D character array,source:191212036af05cc5af7fbfb0,Medium,https://www.geeksforgeeks.org/problems/count-occurences-of-a-given-word-in-a-2-d-array/1
+babbar,Strings,72,Search a Word in a 2D Grid of characters.,source:02a889230613608190e392c7,Medium,https://www.geeksforgeeks.org/problems/find-the-string-in-grid0111/1
+babbar,Strings,73,Boyer Moore Algorithm for Pattern Searching.,source:8c3f8b32d104cd930a4105d1,Easy,https://www.geeksforgeeks.org/problems/pattern-searching5231/1
+babbar,Strings,74,Converting Roman Numerals to Decimal,source:4d4ec14d692f15d2b925902b,Medium,https://www.geeksforgeeks.org/problems/roman-number-to-integer3201/1
+babbar,Strings,75,Longest Common Prefix,leetcode:longest-common-prefix,Medium,https://leetcode.com/problems/longest-common-prefix
+babbar,Strings,76,Number of flips to make binary string alternate,source:053c46fc88cd09bfcb717307,Easy,https://www.geeksforgeeks.org/problems/min-number-of-flips3210/1
+babbar,Strings,77,Find the first repeated word in string.,source:19212d1e74d837ac5ad84b7e,Medium,https://www.geeksforgeeks.org/problems/find-first-repeated-character4108/1
+babbar,Strings,78,Minimum number of swaps for bracket balancing.,source:03aac967da54d83ff3231723,Medium,https://www.geeksforgeeks.org/problems/minimum-swaps-for-bracket-balancing2704/1
+babbar,Strings,79,Find the longest common subsequence between two strings.,source:36feb61dfabdb7a97ba4f76d,Easy,https://www.geeksforgeeks.org/problems/longest-common-subsequence-1587115620/1
+babbar,Strings,80,Program to generate all possible valid IP addresses from given string.,source:24dbfa7159df46076827a9ff,Medium,https://www.geeksforgeeks.org/problems/generate-ip-addresses/1
+babbar,Strings,81,Write a program to find the smallest window that contains all characters of string itself.,source:2206e571e1d121756844e654,Medium,https://www.geeksforgeeks.org/problems/smallest-distant-window3132/1
+babbar,Strings,82,Rearrange characters in a string such that no two adjacent are same,source:1da48e4a283ab40a01f33e67,Easy,https://www.geeksforgeeks.org/problems/rearrange-characters4649/1
+babbar,Strings,83,Minimum characters to be added at front to make string palindrome,source:c3ace1a254ade727a62bbe92,Medium,https://www.geeksforgeeks.org/problems/form-a-palindrome1455/1
+babbar,Strings,84,"Given a sequence of words, print all anagrams together",source:3004bb76942b6afa24361405,Medium,https://www.geeksforgeeks.org/problems/print-anagrams-together/1
+babbar,Strings,85,Find the smallest window in a string containing all characters of another string,source:c88c8a065e353a194c226992,Easy,https://www.geeksforgeeks.org/problems/smallest-window-in-a-string-containing-all-the-characters-of-another-string-1587115621/1
+babbar,Strings,86,Recursively remove all adjacent duplicates,source:338c488936596452baedc136,Medium,https://www.geeksforgeeks.org/problems/consecutive-elements2306/1
+babbar,Strings,87,String matching where one string contains wildcard characters,source:678e62f03ede74683cfc60ec,Medium,https://www.geeksforgeeks.org/problems/wildcard-string-matching1126/1
+babbar,Strings,88,Function to find Number of customers who could not get a computer,source:d9eb05a6ddffc1c49a79db26,Easy,https://www.geeksforgeeks.org/problems/unoccupied-computers-1646661078/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Strings,89,Transform One String to Another using Minimum Number of Given Operation,source:fe14d69e2c53fec9d693d1da,Medium,https://www.geeksforgeeks.org/problems/transform-string5648/1
+babbar,Strings,90,Check if two given strings are isomorphic to each other,source:2af8c50b4eefc774dc81c3d2,Easy,https://www.geeksforgeeks.org/problems/isomorphic-strings-1587115620/1
+babbar,Strings,91,Recursively print all sentences that can be formed from list of word lists,source:fcf11b6bd7643c288161258c,Easy,https://www.geeksforgeeks.org/problems/recursively-print-all-sentences-that-can-be-formed-from-list-of-word-lists/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Searching & Sorting,92,Find first and last positions of an element in a sorted array,leetcode:find-first-and-last-position-of-element-in-sorted-array,Easy,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array
+babbar,Searching & Sorting,93,Find a Fixed Point (Value equal to index) in a given array,source:37a9afa1ec9215ba52c965e3,Medium,https://www.geeksforgeeks.org/problems/value-equal-to-index-value1330/1
+babbar,Searching & Sorting,94,Search in a rotated sorted array,leetcode:search-in-rotated-sorted-array,Medium,https://leetcode.com/problems/search-in-rotated-sorted-array
+babbar,Searching & Sorting,95,Square root of an integer,leetcode:sqrtx,Easy,https://leetcode.com/problems/sqrtx
+babbar,Searching & Sorting,96,Maximum and minimum of an array using minimum number of comparisons,source:551536e00395bcfbbd11a770,Medium,https://www.geeksforgeeks.org/problems/middle-of-three2926/1
+babbar,Searching & Sorting,97,Optimum location of point to minimize total distance,source:1f0ca8986095ad10c3e160c6,Medium,https://www.geeksforgeeks.org/problems/optimum-location-of-point-to-minimize-total-distance/0
+babbar,Searching & Sorting,98,Find the repeating and the missing,source:bd04f09ae94778427271320c,Easy,https://www.geeksforgeeks.org/problems/find-missing-and-repeating2512/1
+babbar,Searching & Sorting,99,Find majority element,leetcode:majority-element,Medium,https://leetcode.com/problems/majority-element
+babbar,Searching & Sorting,100,Searching in an array where adjacent differ by at most k,source:f96fcb1f8190695d83dd50bf,Medium,https://www.geeksforgeeks.org/problems/searching-in-an-array-where-adjacent-differ-by-at-most-k0456/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Searching & Sorting,101,Find a pair with a given difference,source:71d4c9de322b4f610a7d6c86,Easy,https://www.geeksforgeeks.org/problems/find-pair-given-difference1559/1
+babbar,Searching & Sorting,102,Find four elements that sum to a given value,source:0f4af66688f3c81a348adf31,Medium,https://www.geeksforgeeks.org/problems/find-all-four-sum-numbers1732/1
+babbar,Searching & Sorting,103,Maximum sum such that no 2 elements are adjacent,source:fbd2c3740d9ae24d28c5cbad,Medium,https://www.geeksforgeeks.org/problems/stickler-theif-1587115621/1
+babbar,Searching & Sorting,104,Count triplet with sum smaller than a given value,source:6351ad3fbe14e30c6790ab08,Easy,https://www.geeksforgeeks.org/problems/count-triplets-with-sum-smaller-than-x5549/1
+babbar,Searching & Sorting,105,Merge 2 sorted arrays,leetcode:merge-sorted-array,Medium,https://leetcode.com/problems/merge-sorted-array
+babbar,Searching & Sorting,106,Product array Puzzle,source:2aa8729a8b0a7aa45e10af9f,Medium,https://www.geeksforgeeks.org/problems/product-array-puzzle4525/1
+babbar,Searching & Sorting,107,Sort array according to count of set bits,source:36d3131e31c9160ec5b87c21,Easy,https://www.geeksforgeeks.org/problems/sort-by-set-bit-count1153/1
+babbar,Searching & Sorting,108,Minimum no. of swaps required to sort the array,source:77480ab238cdb533ee8fad3c,Medium,https://www.geeksforgeeks.org/problems/minimum-swaps/1
+babbar,Searching & Sorting,109,Rasta and Kheshtak,source:a0cce958a2d28d313ebf338b,Medium,https://www.hackerearth.com/practice/algorithms/searching/binary-search/practice-problems/algorithm/rasta-and-kheshtak/
+babbar,Searching & Sorting,110,Kth smallest number again,source:0898b0b72c9e5a9b0a0f8a40,Easy,https://www.geeksforgeeks.org/problems/find-k-th-smallest-element-in-given-n-ranges/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Searching & Sorting,111,Find Minimum in Rotated Sorted Array (Pivot element),leetcode:find-minimum-in-rotated-sorted-array,Medium,https://leetcode.com/problems/find-minimum-in-rotated-sorted-array
+babbar,Searching & Sorting,112,Search in Rotated Sorted Array II,leetcode:search-in-rotated-sorted-array-ii,Medium,https://leetcode.com/problems/search-in-rotated-sorted-array-ii
+babbar,Searching & Sorting,113,Find Peak Element,leetcode:find-peak-element,Medium,https://leetcode.com/problems/find-peak-element
+babbar,Searching & Sorting,114,Single Element in a Sorted Array,leetcode:single-element-in-a-sorted-array,Easy,https://leetcode.com/problems/single-element-in-a-sorted-array
+babbar,Searching & Sorting,115,K-th Element of Two Sorted Arrays,source:6ec9a333c647d3ba8e34afaa,Medium,https://www.geeksforgeeks.org/problems/k-th-element-of-two-sorted-array1317/1
+babbar,Searching & Sorting,116,Aggressive cows,source:5b35023514f3b3d428bb5c31,Easy,https://www.geeksforgeeks.org/problems/aggressive-cows/1
+babbar,Searching & Sorting,117,Book Allocation Problem,source:cfa65b637888b9faf8d1a08a,Medium,https://www.geeksforgeeks.org/problems/allocate-minimum-number-of-pages0937/1
+babbar,Searching & Sorting,118,EKOSPOJ:,source:d1562ed75cc4cc3a6355af11,Medium,https://www.spoj.com/problems/EKO/
+babbar,Searching & Sorting,119,Job Scheduling Algo,source:1e4c9dd6b8154120fc5196e1,Easy,https://www.geeksforgeeks.org/?s=Job%20Scheduling%20Algo
+babbar,Searching & Sorting,120,Missing Number in AP,source:f5912820e4e382fbeec07b72,Medium,https://www.geeksforgeeks.org/?s=Missing%20Number%20in%20AP
+babbar,Searching & Sorting,121,Smallest number with atleast n trailing zeroes in factorial,source:8f701c0f9d5e4011f517370b,Medium,https://www.geeksforgeeks.org/problems/smallest-factorial-number5929/1
+babbar,Searching & Sorting,122,Painters Partition Problem:,source:bb891eb0f5bc8d083c1d42ff,Easy,https://www.geeksforgeeks.org/problems/the-painters-partition-problem1535/1
+babbar,Searching & Sorting,123,ROTI-Prata SPOJ,source:b3ff9626f6ca0a8c76ebc23f,Medium,https://www.spoj.com/problems/PRATA/
+babbar,Searching & Sorting,124,DoubleHelix SPOJ,source:6fffe52cbf56eadcbf29d51d,Medium,https://www.spoj.com/problems/ANARC05B/
+babbar,Searching & Sorting,125,Subset Sums,source:da16ea7cf1b6b6cabf5dc5c9,Easy,https://www.geeksforgeeks.org/?s=Subset%20Sums
+babbar,Searching & Sorting,126,Find the inversion count,source:5a60b1060a2c55a4b1fa6148,Medium,https://www.geeksforgeeks.org/problems/inversion-of-array-1587115620/1
+babbar,Searching & Sorting,127,Implement Merge-sort in-place,source:3d13498de80eeadd4030f430,Medium,https://www.geeksforgeeks.org/dsa/in-place-merge-sort/
+babbar,Searching & Sorting,128,Partitioning and Sorting Arrays with Many Repeated Entries,source:536016e8f8899b1e487e31c6,Easy,https://www.baeldung.com/java-sorting-arrays-with-repeated-entries
+babbar,Searching & Sorting,129,Count Reverse Pairs,source:1ac1b26cc15ddb69771f0e71,Hard,https://www.geeksforgeeks.org/problems/count-reverse-pairs/1
+babbar,Linked Lists,130,Write a Program to reverse the Linked List. (Both Iterative and recursive),source:8bdfb45f2739ffcabc1b71ba,Easy,https://www.geeksforgeeks.org/problems/reverse-a-linked-list/1
+babbar,Linked Lists,131,Reverse a Linked List in group of Given Size. [Very Imp],source:5ce5d334e833021dfe15701a,Easy,https://www.geeksforgeeks.org/problems/reverse-a-linked-list-in-groups-of-given-size/1
+babbar,Linked Lists,132,Write a program to Detect loop in a linked list.,source:98a381d4dad47dc81b670740,Easy,https://www.geeksforgeeks.org/problems/detect-loop-in-linked-list/1
+babbar,Linked Lists,133,Write a program to Delete loop in a linked list.,source:43c0232b20f35cc67ca04b06,Medium,https://www.geeksforgeeks.org/problems/remove-loop-in-linked-list/1
+babbar,Linked Lists,134,Find the starting point of the loop.,source:b11cdcabf760bed53cbd9122,Medium,https://www.geeksforgeeks.org/problems/find-the-first-node-of-loop-in-linked-list--170645/1
+babbar,Linked Lists,135,Remove Duplicates in a sorted Linked List.,source:27af0b397d8e6efeb550fc28,Medium,https://www.geeksforgeeks.org/problems/remove-duplicate-element-from-sorted-linked-list/1
+babbar,Linked Lists,136,Remove Duplicates in a Un-sorted Linked List.,leetcode:remove-duplicates-from-an-unsorted-linked-list,Medium,https://leetcode.com/problems/remove-duplicates-from-an-unsorted-linked-list
+babbar,Linked Lists,137,Write a Program to Move the last element to Front in a Linked List.,source:351b5b5b6949115f0a5e7fab,Medium,https://www.geeksforgeeks.org/dsa/move-last-element-to-front-of-a-given-linked-list/
+babbar,Linked Lists,138,Add “1” to a number represented as a Linked List.,source:89d7f6820f71f7e127fb44e4,Medium,https://www.geeksforgeeks.org/problems/add-1-to-a-number-represented-as-linked-list/1
+babbar,Linked Lists,139,Add two numbers represented by linked lists.,source:771d51388481ec8bfbd88f1f,Medium,https://www.geeksforgeeks.org/problems/add-two-numbers-represented-by-linked-lists/1
+babbar,Linked Lists,140,Intersection of two Sorted Linked List.,source:e20bb59a3d1f023dd46d055e,Medium,https://www.geeksforgeeks.org/problems/intersection-of-two-sorted-linked-lists/1
+babbar,Linked Lists,141,Intersection Point of two Linked Lists.,leetcode:intersection-of-two-linked-lists,Medium,https://leetcode.com/problems/intersection-of-two-linked-lists
+babbar,Linked Lists,142,Merge Sort For Linked lists.[Very Important],source:e3c5169c43f7b97a9400ce9f,Medium,https://www.geeksforgeeks.org/problems/sort-a-linked-list/1
+babbar,Linked Lists,143,Quicksort for Linked Lists.[Very Important],source:9aefd3b699f2dfe8d6d5b00b,Medium,https://www.geeksforgeeks.org/problems/quick-sort-on-linked-list/1
+babbar,Linked Lists,144,Find the middle Element of a linked list.,source:c4052d399c769e61c6052263,Medium,https://www.geeksforgeeks.org/problems/finding-middle-element-in-a-linked-list/1
+babbar,Linked Lists,145,Check if a linked list is a circular linked list.,source:e623a86f8280dc27f5b4dc10,Easy,https://www.geeksforgeeks.org/problems/circular-linked-list/1
+babbar,Linked Lists,146,Split a Circular linked list into two halves.,source:4828ee0724ad8145a316bdde,Medium,https://www.geeksforgeeks.org/problems/split-a-circular-linked-list-into-two-halves/1
+babbar,Linked Lists,147,Write a Program to check whether the Singly Linked list is a palindrome or not.,source:8b8da269ba5833959a03f597,Medium,https://www.geeksforgeeks.org/problems/check-if-linked-list-is-pallindrome/1
+babbar,Linked Lists,148,Deletion from a Circular Linked List.,source:5f7243ea1f6d15cd59531074,Medium,https://www.geeksforgeeks.org/problems/deletion-and-reverse-in-linked-list/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Linked Lists,149,Reverse a Doubly Linked list.,source:99371643d760841bd2a0daa4,Easy,https://www.geeksforgeeks.org/problems/reverse-a-doubly-linked-list/1
+babbar,Linked Lists,150,Find pairs with a given sum in a DLL.,source:eda36f3fc8c446d1ce6660c2,Medium,https://www.geeksforgeeks.org/problems/find-pairs-with-given-sum-in-doubly-linked-list/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Linked Lists,151,Count triplets in a sorted DLL whose sum is equal to given value “X”.,source:130fa800468fe90a585fbdcb,Medium,https://www.geeksforgeeks.org/dsa/count-triplets-sorted-doubly-linked-list-whose-sum-equal-given-value-x/
+babbar,Linked Lists,152,Sort a “k”sorted Doubly Linked list.[Very IMP],source:94a8ccfa48a039a241bf0681,Medium,https://www.geeksforgeeks.org/dsa/sort-k-sorted-doubly-linked-list/
+babbar,Linked Lists,153,Rotate Doubly Linked list by N nodes.,source:9bc5dc141af128a3145adddd,Medium,https://www.geeksforgeeks.org/dsa/rotate-doubly-linked-list-n-nodes/
+babbar,Linked Lists,154,Rotate a Doubly Linked list in group of Given Size.[Very IMP],source:54afb366b2803eb470f44c8c,Medium,https://www.geeksforgeeks.org/dsa/reverse-doubly-linked-list-groups-given-size/
+babbar,Linked Lists,155,Can we reverse a linked list in less than O(n) ?,source:8bdfb45f2739ffcabc1b71ba,Easy,https://www.geeksforgeeks.org/problems/reverse-a-linked-list/1
+babbar,Linked Lists,156,Flatten a Linked List,source:e105a78807090e442dbef771,Medium,https://www.geeksforgeeks.org/problems/flattening-a-linked-list/1
+babbar,Linked Lists,157,"Sort a LL of 0's, 1's and 2's",source:8ccc93fd30a7179205dd15be,Medium,https://www.geeksforgeeks.org/problems/given-a-linked-list-of-0s-1s-and-2s-sort-it/1
+babbar,Linked Lists,158,Clone a linked list with next and random pointer,source:6ae6c4c5b222e6937d4f6d41,Medium,https://www.geeksforgeeks.org/problems/clone-a-linked-list-with-next-and-random-pointer/1
+babbar,Linked Lists,159,Merge K sorted Linked list,leetcode:merge-k-sorted-lists,Medium,https://leetcode.com/problems/merge-k-sorted-lists
+babbar,Linked Lists,160,Multiply 2 no. represented by LL,source:8adaf77296186153e24b2db9,Medium,https://www.geeksforgeeks.org/problems/multiply-two-linked-lists/1
+babbar,Linked Lists,161,Delete nodes which have a greater value on right side,source:dd29b2693a3de116633dfedd,Medium,https://www.geeksforgeeks.org/problems/delete-nodes-having-greater-value-on-right/1
+babbar,Linked Lists,162,Segregate even and odd nodes in a Linked List,source:b298f9fcf212f1272c638978,Medium,https://www.geeksforgeeks.org/problems/segregate-even-and-odd-nodes-in-a-linked-list5035/1
+babbar,Linked Lists,163,Program for n’th node from the end of a Linked List,source:3c4e6ed6d9466b46d61b575c,Medium,https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1
+babbar,Bit Manipulation,164,Count set bits in an integer,source:bea5ad1f8f311830b7742c0d,Easy,https://www.geeksforgeeks.org/problems/set-bits0143/1
+babbar,Bit Manipulation,165,Find the two non-repeating elements in an array of repeating elements,source:44af0271b1d692a3126c25fe,Medium,https://www.geeksforgeeks.org/problems/finding-the-numbers0215/1
+babbar,Bit Manipulation,166,Count number of bits to be flipped to convert A to B,source:06095284992c33e2d2ea7e87,Medium,https://www.geeksforgeeks.org/problems/bit-difference-1587115620/1
+babbar,Bit Manipulation,167,Count total set bits in all numbers from 1 to n,source:ca914d9446f1d40f4ab9b45f,Easy,https://www.geeksforgeeks.org/problems/count-total-set-bits-1587115620/1
+babbar,Bit Manipulation,168,Program to find whether a no is power of two,source:856cbebde2939a04d8108eed,Medium,https://www.geeksforgeeks.org/problems/power-of-2-1587115620/1
+babbar,Bit Manipulation,169,Find position of the only set bit,source:54f5cbf22a832a8efd7f1222,Medium,https://www.geeksforgeeks.org/problems/find-position-of-set-bit3706/1
+babbar,Bit Manipulation,170,Copy set bits in a range,source:a7966402616793de752c8c99,Easy,https://www.geeksforgeeks.org/problems/set-all-the-bits-in-given-range-of-a-number4538/1
+babbar,Bit Manipulation,171,"Divide two integers without using multiplication, division and mod operator",source:773cdee0e06bd5d6e74bbd64,Medium,https://www.geeksforgeeks.org/problems/division-without-using-multiplication-division-and-mod-operator/0
+babbar,Bit Manipulation,172,"Calculate square of a number without using *, / and pow()",source:cb1e03eb4b43a338783efcb0,Medium,https://www.geeksforgeeks.org/problems/square-root/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Bit Manipulation,173,Power Set,source:8dbdfbbadabe50377c4b8afa,Easy,https://www.geeksforgeeks.org/problems/power-set4302/1
+babbar,Greedy,174,Activity Selection Problem,exercise:fbf58b667420097154113e6e,Medium,https://www.geeksforgeeks.org/problems/n-meetings-in-one-room-1587115620/1
+babbar,Greedy,175,Job Sequencing Problem,source:d27a0b2fb711e2069ef6927f,Medium,https://www.geeksforgeeks.org/problems/job-sequencing-problem-1587115620/1
+babbar,Greedy,176,Huffman Coding,source:94aed3bdacb9e6c4b2bda77f,Hard,https://www.geeksforgeeks.org/problems/huffman-encoding3345/1
+babbar,Greedy,177,Water Connection Problem,source:fb78d54ed4f7e15abf896a01,Medium,https://www.geeksforgeeks.org/problems/water-connection-problem5822/1
+babbar,Greedy,178,Fractional Knapsack Problem,source:ad9d1b194c1935ffa18384a0,Medium,https://www.geeksforgeeks.org/problems/fractional-knapsack-1587115620/1
+babbar,Greedy,179,Greedy Algorithm to find Minimum number of Coins,source:0b29cf801d7bdfb94e55decf,Easy,https://www.geeksforgeeks.org/problems/choose-and-swap0531/1
+babbar,Greedy,180,Maximum trains for which stoppage can be provided,source:2cc1f2ae02badfdc90fbd42f,Medium,https://www.geeksforgeeks.org/problems/maximum-trains-for-which-stoppage-can-be-provided/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Greedy,181,Minimum Platforms Problem,source:5b6b5c007c87b5183e29db9e,Medium,https://www.geeksforgeeks.org/problems/minimum-platforms-1587115620/1
+babbar,Greedy,182,Buy Maximum Stocks if i stocks can be bought on i-th day,source:9494a337a967bc5754d6163f,Medium,https://www.geeksforgeeks.org/problems/buy-maximum-stocks-if-i-stocks-can-be-bought-on-i-th-day/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Greedy,183,Find the minimum and maximum amount to buy all N candies,source:29a56cf5c045fdeb241fcee8,Medium,https://www.geeksforgeeks.org/problems/shop-in-candy-store1145/1
+babbar,Greedy,184,Minimize Cash Flow among a given set of friends who have borrowed money from each other,source:842ce80e1b13c87a3fd10800,Medium,https://www.geeksforgeeks.org/problems/minimize-cash-flow/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Greedy,185,Minimum Cost to cut a board into squares,source:792fca6625b11fcae3ab0e1b,Medium,https://www.geeksforgeeks.org/problems/minimum-cost-to-cut-a-board-into-squares/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Greedy,186,Check if it is possible to survive on Island,source:b5c95039637b9a143d262b1a,Easy,https://www.geeksforgeeks.org/problems/check-if-it-is-possible-to-survive-on-island4922/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Greedy,187,Find maximum meetings in one room,source:0ce8deee46902d6aa7d0f45e,Easy,https://www.geeksforgeeks.org/problems/n-meetings-in-one-room-1587115620/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Greedy,188,Maximum product subset of an array,source:9cd1765ba427a538c02e46ce,Medium,https://www.geeksforgeeks.org/?s=Maximum%20product%20subset%20of%20an%20array
+babbar,Greedy,189,Maximize array sum after K negations,leetcode:maximize-sum-of-array-after-k-negations,Medium,https://leetcode.com/problems/maximize-sum-of-array-after-k-negations
+babbar,Greedy,190,Maximize the sum of arr[i]*i,source:262262d5b7818f231ec6c07a,Medium,https://www.geeksforgeeks.org/problems/maximize-arrii-of-an-array0026/1
+babbar,Greedy,191,Maximum sum of absolute difference of an array,source:b9b13a4c64bbe950c4c6ed3f,Medium,https://www.geeksforgeeks.org/?s=Maximum%20sum%20of%20absolute%20difference%20of%20an%20array
+babbar,Greedy,192,Maximize sum of consecutive differences in a circular array,source:d2e9429fa145785de235758a,Medium,https://www.geeksforgeeks.org/problems/swap-and-maximize5859/1
+babbar,Greedy,193,Minimum sum of absolute difference of pairs of two arrays,source:46d23a7709b8bfc1a53322e2,Medium,https://www.geeksforgeeks.org/problems/minimum-sum-of-absolute-differences-of-pairs/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Greedy,194,Program for Shortest Job First (or SJF) CPU Scheduling,source:086ca59e9cecc605e56971ca,Medium,https://www.geeksforgeeks.org/problems/calculate-the-average-waiting-time-and-turnaround-time-using-shortest-job-first/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Greedy,195,Program for Least Recently Used (LRU) Page Replacement algorithm,source:516f554e99be35a426f5f673,Medium,https://www.geeksforgeeks.org/problems/page-faults-in-lru5603/1
+babbar,Greedy,196,Smallest subset with sum greater than all other elements,source:b9c4b62d8b8c55b20458a19a,Medium,https://www.geeksforgeeks.org/problems/smallest-subset-with-greater-sum/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Greedy,197,Chocolate Distribution Problem,source:d6d14c298035f2e591839f78,Medium,https://www.geeksforgeeks.org/problems/chocolate-distribution-problem3825/1
+babbar,Greedy,198,DEFKIN -Defense of a Kingdom,source:13d4cc68ed97270a00a7538c,Medium,https://www.spoj.com/problems/DEFKIN/
+babbar,Greedy,199,DIEHARD -DIE HARD,source:5b75d4cb598a4db37138f68c,Hard,https://www.spoj.com/problems/DIEHARD/
+babbar,Greedy,200,GERGOVIA -Wine trading in Gergovia,source:d5c7cde854c9c36de977b7e7,Medium,https://www.spoj.com/problems/GERGOVIA/
+babbar,Greedy,201,Picking Up Chicks,source:beb73ee5debc16a33aad9a50,Medium,https://www.spoj.com/problems/GCJ101BB/
+babbar,Greedy,202,CHOCOLA –Chocolate,source:2e08651d79c2ce3e1a40e25c,Medium,https://www.spoj.com/problems/CHOCOLA/
+babbar,Greedy,203,ARRANGE -Arranging Amplifiers,source:49d6d0ddf01d54b7504c9fe1,Medium,https://www.spoj.com/problems/ARRANGE/
+babbar,Greedy,204,K Centers Problem,source:71194aaa86f324d058373d4b,Medium,https://www.geeksforgeeks.org/problems/k-centers-problem/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Greedy,205,Minimum Cost of ropes,source:487e209b50105540ffd3cb46,Medium,https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1
+babbar,Greedy,206,Find smallest number with given number of digits and sum of digits,source:d877779eaa4e278db678a70a,Medium,https://www.geeksforgeeks.org/problems/smallest-number5829/1
+babbar,Greedy,207,Rearrange characters in a string such that no two adjacent are same,source:1da48e4a283ab40a01f33e67,Medium,https://www.geeksforgeeks.org/problems/rearrange-characters4649/1
+babbar,Greedy,208,Find maximum sum possible equal sum of three stacks,source:44341fda9f051a146d3218cd,Easy,https://www.geeksforgeeks.org/problems/find-maximum-equal-sum-of-three-stacks/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Backtracking,209,Rat in a maze Problem,source:5d8c7f2c5617630494949d28,Hard,https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1
+babbar,Backtracking,210,Printing all solutions in N-Queen,source:b3ecc3112212c4771e7f69bc,Hard,https://www.geeksforgeeks.org/problems/n-queen-problem0315/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Backtracking,211,Word Break Problem using Backtracking,source:54f247d2ab7a45cd161982f6,Medium,https://www.geeksforgeeks.org/problems/word-break-part-23249/1
+babbar,Backtracking,212,Remove Invalid Parentheses,leetcode:remove-invalid-parentheses,Hard,https://leetcode.com/problems/remove-invalid-parentheses
+babbar,Backtracking,213,Sudoku Solver,leetcode:sudoku-solver,Hard,https://leetcode.com/problems/sudoku-solver
+babbar,Backtracking,214,M Coloring Problem,source:01eb3e60b242140c68676496,Medium,https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1
+babbar,Backtracking,215,Print all palindromic partitions of a string,source:e31e7f146f6d161293b07824,Medium,https://www.geeksforgeeks.org/problems/find-all-possible-palindromic-partitions-of-a-string/1
+babbar,Backtracking,216,Subset Sum Problem,source:43eb9a12c8db58d1af0bbb79,Medium,https://www.geeksforgeeks.org/problems/subset-sum-problem2014/1
+babbar,Backtracking,217,The Knight’s tour problem,source:aa8a0151a80d5fe1ec0abd38,Hard,https://www.geeksforgeeks.org/dsa/the-knights-tour-problem/
+babbar,Backtracking,218,Tug of War,source:ec6da09c024ea593e3ca8e41,Medium,https://www.geeksforgeeks.org/dsa/tug-of-war/
+babbar,Backtracking,219,Find shortest safe route in a path with landmines,source:341667b37e333461c8c2e94a,Medium,https://www.geeksforgeeks.org/problems/find-shortest-safe-route-in-a-matrix/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Backtracking,220,Combinational Sum,leetcode:combination-sum,Medium,https://leetcode.com/problems/combination-sum
+babbar,Backtracking,221,Find Maximum number possible by doing at-most K swaps,source:cf6ed0afadb27954f82afd95,Easy,https://www.geeksforgeeks.org/problems/largest-number-in-k-swaps-1587115620/1
+babbar,Backtracking,222,Print all permutations of a string,source:87c24e20039a5451de870f23,Medium,https://www.geeksforgeeks.org/problems/permutations-of-a-given-string2041/1
+babbar,Backtracking,223,Find if there is a path of more than k length from a source,source:4a9be4c166f9846a15988649,Medium,https://www.geeksforgeeks.org/problems/path-of-greater-than-equal-to-k-length1034/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Backtracking,224,Longest Possible Route in a Matrix with Hurdles,source:b3bbd030acb1b8569f662943,Medium,https://www.geeksforgeeks.org/problems/longest-possible-route-in-a-matrix-with-hurdles/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Backtracking,225,Print all possible paths from top left to bottom right of a mXn matrix,source:718de4c1d3e5ced4dab42b25,Hard,https://www.geeksforgeeks.org/problems/find-all-possible-paths-from-top-to-bottom/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Backtracking,226,Partition of a set into K subsets with equal sum,source:547831ddc892df8abe233621,Medium,https://www.geeksforgeeks.org/problems/partition-array-to-k-subsets/1
+babbar,Backtracking,227,Find the K-th Permutation Sequence of first N natural numbers,source:99f395fc62af71c76ed86539,Medium,https://www.geeksforgeeks.org/problems/find-kth-permutation-0932/0?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Dynamic Programming,228,Coin Change Problem,source:21293e08837c13a4f027b2d5,Hard,https://www.geeksforgeeks.org/problems/coin-change2448/1
+babbar,Dynamic Programming,229,Knapsack Problem,source:5547ef8f526871bd7d2d7c2c,Medium,https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1
+babbar,Dynamic Programming,230,Binomial Coefficient Problem,source:ce8565972b4ff7624182fd68,Medium,https://www.geeksforgeeks.org/problems/ncr1019/1
+babbar,Dynamic Programming,231,Permutation Coefficient Problem,source:042d484317868189a5ac9c9f,Medium,https://www.geeksforgeeks.org/dsa/permutation-coefficient/
+babbar,Dynamic Programming,232,Program for nth Catalan Number,source:1d7d7b323ede95ca6f0500dd,Hard,https://www.geeksforgeeks.org/problems/nth-catalan-number0817/1
+babbar,Dynamic Programming,233,Matrix Chain Multiplication,source:8c455de92089ca057cda0cc9,Medium,https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Dynamic Programming,234,Edit Distance,leetcode:edit-distance,Hard,https://leetcode.com/problems/edit-distance
+babbar,Dynamic Programming,235,Subset Sum Problem,source:43eb9a12c8db58d1af0bbb79,Medium,https://www.geeksforgeeks.org/problems/subset-sum-problem2014/1
+babbar,Dynamic Programming,236,Friends Pairing Problem,source:4c9f38e5513469ffc77c2a65,Hard,https://www.geeksforgeeks.org/problems/friends-pairing-problem5425/1
+babbar,Dynamic Programming,237,Gold Mine Problem,source:abfff4907505c5a2aa64edd8,Medium,https://www.geeksforgeeks.org/problems/gold-mine-problem2608/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Dynamic Programming,238,Assembly Line Scheduling Problem,source:fca7d3123afffef906fc8f92,Medium,https://www.geeksforgeeks.org/problems/assembly-line-scheduling/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Dynamic Programming,239,Painting the Fence problem,source:42400f30294190900aa3263a,Medium,https://www.geeksforgeeks.org/problems/painting-the-fence3727/1
+babbar,Dynamic Programming,240,Maximize The Cut Segments,source:fcc75c06d46424b352914754,Hard,https://www.geeksforgeeks.org/problems/cutted-segments1642/1
+babbar,Dynamic Programming,241,Longest Common Subsequence,leetcode:longest-common-subsequence,Medium,https://leetcode.com/problems/longest-common-subsequence
+babbar,Dynamic Programming,242,Longest Repeated Subsequence,source:fc54391819d4665d2726ea4a,Medium,https://www.geeksforgeeks.org/problems/longest-repeating-subsequence2004/1
+babbar,Dynamic Programming,243,Longest Increasing Subsequence,leetcode:longest-increasing-subsequence,Medium,https://leetcode.com/problems/longest-increasing-subsequence
+babbar,Dynamic Programming,244,Space Optimized Solution of LCS,source:c39152f30725f759859cee2e,Hard,https://www.geeksforgeeks.org/dsa/space-optimized-solution-lcs/
+babbar,Dynamic Programming,245,LCS (Longest Common Subsequence) of three strings,source:4bf40a2df91dc985d5a2cfc9,Medium,https://www.geeksforgeeks.org/problems/lcs-of-three-strings0028/1
+babbar,Dynamic Programming,246,Maximum Sum Increasing Subsequence,source:c724c405a7141474ee09485e,Medium,https://www.geeksforgeeks.org/problems/maximum-sum-increasing-subsequence4749/1
+babbar,Dynamic Programming,247,Count all subsequences having product less than K,source:1fbc0448a355fd03ba07d693,Medium,https://www.geeksforgeeks.org/problems/count-the-subarrays-having-product-less-than-k1708/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Dynamic Programming,248,Longest subsequence such that difference between adjacent is one,source:9b18115f3b2b054ed1616679,Hard,https://www.geeksforgeeks.org/problems/longest-subsequence-such-that-difference-between-adjacents-is-one4724/1
+babbar,Dynamic Programming,249,Maximum subsequence sum such that no three are consecutive,source:63e46fa0d527e47bf1f02017,Medium,https://www.geeksforgeeks.org/dsa/maximum-subsequence-sum-such-that-no-three-are-consecutive/
+babbar,Dynamic Programming,250,Egg Dropping Problem,source:f5a4f81ec1bdc7a6dc9fc628,Medium,https://www.geeksforgeeks.org/problems/egg-dropping-puzzle-1587115620/1
+babbar,Dynamic Programming,251,Maximum Length Chain of Pairs,leetcode:maximum-length-of-pair-chain,Medium,https://leetcode.com/problems/maximum-length-of-pair-chain
+babbar,Dynamic Programming,252,Maximum size square sub-matrix with all 1s,source:571f11e37b1dae20d0199114,Hard,https://www.geeksforgeeks.org/problems/largest-square-formed-in-a-matrix0806/1
+babbar,Dynamic Programming,253,Maximum sum of pairs with specific difference,source:8df570f319ef3b13d6e3503b,Medium,https://www.geeksforgeeks.org/problems/pairs-with-specific-difference1533/1
+babbar,Dynamic Programming,254,Min Cost Path Problem,source:43921eab6e0e30eb867859a0,Medium,https://www.geeksforgeeks.org/problems/path-in-matrix3805/1
+babbar,Dynamic Programming,255,Maximum difference of zeros and ones in binary string,source:16fa9a2f8ebb214a58bea271,Medium,https://www.geeksforgeeks.org/problems/maximum-difference-of-zeros-and-ones-in-binary-string4111/1
+babbar,Dynamic Programming,256,Minimum number of jumps to reach end,source:66d1dc31092846144ee258ea,Hard,https://www.geeksforgeeks.org/problems/minimum-number-of-jumps-1587115620/1
+babbar,Dynamic Programming,257,Minimum cost to fill given weight in a bag,source:e80a4269a084d2957c4d3309,Medium,https://www.geeksforgeeks.org/problems/minimum-cost-to-fill-given-weight-in-a-bag1956/1
+babbar,Dynamic Programming,258,Minimum removals from array to make max –min <= K,source:035f738639a4bca73fdfab7f,Medium,https://www.geeksforgeeks.org/problems/array-removals/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Dynamic Programming,259,Longest Common Substring,source:d08ebadd8d45f95cf1942eff,Medium,https://www.geeksforgeeks.org/problems/longest-common-substring1452/1
+babbar,Dynamic Programming,260,Count number of ways to reach a given score in a game,source:11cc727107e0bd3bb870f73a,Hard,https://www.geeksforgeeks.org/problems/reach-a-given-score-1587115621/1
+babbar,Dynamic Programming,261,Count Balanced Binary Trees of Height h,source:857081a65c54b3ad343f163c,Medium,https://www.geeksforgeeks.org/problems/bbt-counter4914/1
+babbar,Dynamic Programming,262,LargestSum Contiguous Subarray,leetcode:maximum-subarray,Medium,https://leetcode.com/problems/maximum-subarray
+babbar,Dynamic Programming,263,Smallest sum contiguous subarray,source:4611dd6880e66d2e0d654444,Medium,https://www.geeksforgeeks.org/problems/smallest-sum-contiguous-subarray/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Dynamic Programming,264,Unbounded Knapsack (Repetition of items allowed),source:4c36fb42cc720856ecda0821,Hard,https://www.geeksforgeeks.org/problems/knapsack-with-duplicate-items4201/1
+babbar,Dynamic Programming,265,Word Break Problem,source:4df970b76c531a4cb039c73e,Medium,https://www.geeksforgeeks.org/problems/word-break1352/1
+babbar,Dynamic Programming,266,Largest Independent Set Problem,source:32f6259220f02e97e19f5942,Medium,https://www.geeksforgeeks.org/problems/largest-independent-set-problem/1
+babbar,Dynamic Programming,267,Partition problem,source:c633e2af308b8b2cdd2ec5c7,Medium,https://www.geeksforgeeks.org/?s=Partition%20problem
+babbar,Dynamic Programming,268,Longest Palindromic Subsequence,leetcode:longest-palindromic-subsequence,Hard,https://leetcode.com/problems/longest-palindromic-subsequence
+babbar,Dynamic Programming,269,Count All Palindromic Subsequence in a given String,source:224ba85ae28b71812df95f15,Medium,https://www.geeksforgeeks.org/problems/count-palindromic-subsequences/1
+babbar,Dynamic Programming,270,Longest Palindromic Substring,leetcode:longest-palindromic-substring,Medium,https://leetcode.com/problems/longest-palindromic-substring
+babbar,Dynamic Programming,271,Longest alternating subsequence,source:800d23082266d76c9b0cebbb,Medium,https://www.geeksforgeeks.org/problems/longest-alternating-subsequence5951/1
+babbar,Dynamic Programming,272,Weighted Job Scheduling,source:dd18783a5a1e9e9d8deec946,Hard,https://www.geeksforgeeks.org/?s=Weighted%20Job%20Scheduling
+babbar,Dynamic Programming,273,Coin game winner where every player has three choices,source:d54206b67264af9cd1a1f029,Medium,https://www.geeksforgeeks.org/dsa/coin-game-winner-every-player-three-choices/
+babbar,Dynamic Programming,274,Count Derangements (Permutation such that no element appears in its original position) [ IMPORTANT ],source:737da617f6a0fe63c13bc640,Medium,https://www.geeksforgeeks.org/dsa/count-derangements-permutation-such-that-no-element-appears-in-its-original-position/
+babbar,Dynamic Programming,275,Maximum profit by buying and selling a share at most twice,source:1bf5382a9d728d916109fe30,Medium,https://www.geeksforgeeks.org/problems/maximum-profit4657/1
+babbar,Dynamic Programming,276,Optimal Strategy for a Game,source:a9cd130aef7a32b4e66bdd1f,Hard,https://www.geeksforgeeks.org/problems/optimal-strategy-for-a-game-1587115620/1
+babbar,Dynamic Programming,277,Optimal Binary Search Tree,source:d8a9fe619349a0c9bc6b07c2,Medium,https://www.geeksforgeeks.org/problems/optimal-binary-search-tree2214/1
+babbar,Dynamic Programming,278,Palindrome Partitioning Problem,source:d320cce83b1ed684670e303b,Medium,https://www.geeksforgeeks.org/problems/palindromic-patitioning4845/1
+babbar,Dynamic Programming,279,Word Wrap Problem,source:9c0aef6912c503f552dfc8eb,Hard,https://www.geeksforgeeks.org/problems/word-wrap1646/1
+babbar,Dynamic Programming,280,Mobile Numeric Keypad Problem,source:8a9cbf09c1649708d6ad1f94,Hard,https://www.geeksforgeeks.org/problems/mobile-numeric-keypad5456/1
+babbar,Dynamic Programming,281,Boolean Parenthesization Problem,source:0e2b2bce1aeb9ad3bdc60dab,Medium,https://www.geeksforgeeks.org/problems/boolean-parenthesization5610/1
+babbar,Dynamic Programming,282,Largest rectangular sub-matrix whose sum is 0,source:ee09f1477ecede5f264b7055,Medium,https://www.geeksforgeeks.org/problems/largest-rectangular-sub-matrix-whose-sum-is-0/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Dynamic Programming,283,Largest area rectangular sub-matrix with equal number of 1’s and 0’s,source:d5aff8260ff93b44cdf69da4,Medium,https://www.geeksforgeeks.org/dsa/largest-area-rectangular-sub-matrix-equal-number-1s-0s/
+babbar,Dynamic Programming,284,Maximum sum rectangle in a 2D matrix,source:02c5fce0d0869267225e9f92,Hard,https://www.geeksforgeeks.org/problems/maximum-sum-rectangle2948/1
+babbar,Dynamic Programming,285,Maximum profit by buying and selling a share at most k times,source:1bf5382a9d728d916109fe30,Medium,https://www.geeksforgeeks.org/problems/maximum-profit4657/1
+babbar,Dynamic Programming,286,Find if a string is interleaved of two other strings,source:fc3ec629b17f53aa757d0ffb,Medium,https://www.geeksforgeeks.org/problems/interleaved-strings/1
+babbar,Dynamic Programming,287,Maximum Length of Pair Chain,leetcode:maximum-length-of-pair-chain,Medium,https://leetcode.com/problems/maximum-length-of-pair-chain
+babbar,Stack & Queue,288,Implement Stack from Scratch,source:1db484bae025a1492325abb0,Easy,https://www.geeksforgeeks.org/problems/implement-stack-using-array/1
+babbar,Stack & Queue,289,Implement Queue from Scratch,source:bd43c660965677a8c3d0faaa,Easy,https://www.geeksforgeeks.org/problems/implement-queue-using-array/1
+babbar,Stack & Queue,290,Implement 2 stack in an array,source:ff5d92d5145f04cc46aeeb99,Medium,https://www.geeksforgeeks.org/problems/implement-two-stacks-in-an-array/1
+babbar,Stack & Queue,291,Find the middle element of a stack,source:56664ecf5411a9f3a484dcb1,Medium,https://www.geeksforgeeks.org/dsa/design-a-stack-with-find-middle-operation/
+babbar,Stack & Queue,292,"Implement ""N"" stacks in an Array",source:fb0210a3fabcd58cbc4ba43b,Medium,https://www.geeksforgeeks.org/dsa/efficiently-implement-k-stacks-single-array/
+babbar,Stack & Queue,293,Check the expression has valid or Balanced parenthesis or not.,source:f585c92ee3ff696c4f061f55,Medium,https://www.geeksforgeeks.org/problems/parenthesis-checker2744/1
+babbar,Stack & Queue,294,Reverse a String using Stack,source:b66b9fc61c7d3dfb3c25f870,Easy,https://www.geeksforgeeks.org/problems/reverse-a-string-using-stack/1
+babbar,Stack & Queue,295,Design a Stack that supports getMin() in O(1) time and O(1) extra space.,source:57cee966f87cbca00ea8af85,Medium,https://www.geeksforgeeks.org/problems/special-stack/1
+babbar,Stack & Queue,296,Find the next Greater element,source:c98a43013716a6cb5522844e,Medium,https://www.geeksforgeeks.org/problems/next-larger-element-1587115620/1
+babbar,Stack & Queue,297,The celebrity Problem,source:04408282ecb4a325f26ed7f3,Medium,https://www.geeksforgeeks.org/problems/the-celebrity-problem/1
+babbar,Stack & Queue,298,Arithmetic Expression evaluation,source:cb31a81bb22df323b3b3f06a,Medium,"https://www.geeksforgeeks.org/dsa/arithmetic-expression-evalution/#:~:text=The%20stack%20organization%20is%20very,i.e.%2C%20A%20%2B%20B)."
+babbar,Stack & Queue,299,Evaluation of Postfix expression,source:14196c4a914671076605ba63,Medium,https://www.geeksforgeeks.org/problems/evaluation-of-postfix-expression1735/1
+babbar,Stack & Queue,300,Implement a method to insert an element at its bottom without using any other data structure.,source:f6a64ed81d8914ef4968fb9d,Medium,https://www.geeksforgeeks.org/problems/insert-an-element-at-the-bottom-of-a-stack/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Stack & Queue,301,Reverse a stack using recursion,source:81d4f84b4d27e3032a25e5e2,Easy,https://www.geeksforgeeks.org/problems/reverse-a-stack/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Stack & Queue,302,Sort a Stack using recursion,source:74c97c6d00982bf0af5ca724,Medium,https://www.geeksforgeeks.org/problems/sort-a-stack/1
+babbar,Stack & Queue,303,Merge Overlapping Intervals,source:209a633d748825d3dfbfb3c1,Medium,https://www.geeksforgeeks.org/problems/overlapping-intervals/0
+babbar,Stack & Queue,304,Largest rectangular Area in Histogram,source:4d637c5a96431c8d468be31f,Medium,https://www.geeksforgeeks.org/problems/maximum-rectangular-area-in-a-histogram-1587115620/1
+babbar,Stack & Queue,305,Length of the Longest Valid Substring,leetcode:length-of-the-longest-valid-substring,Medium,https://leetcode.com/problems/length-of-the-longest-valid-substring
+babbar,Stack & Queue,306,Expression contains redundant bracket or not,source:fbe4542fb5e6c67c6150ed07,Medium,https://www.geeksforgeeks.org/problems/expression-contains-redundant-bracket-or-not/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Stack & Queue,307,Implement Stack using Queue,leetcode:implement-stack-using-queues,Easy,https://leetcode.com/problems/implement-stack-using-queues
+babbar,Stack & Queue,308,Implement Stack using Deque,source:a981577552a8c9e4b84e9fdb,Easy,https://www.geeksforgeeks.org/dsa/implement-stack-queue-using-deque/
+babbar,Stack & Queue,309,Stack Permutations (Check if an array is stack permutation of other),source:68dce801e7b99223d9d0ee1f,Easy,https://www.geeksforgeeks.org/problems/stack-permutations/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Stack & Queue,310,Implement Queue using Stack,leetcode:implement-queue-using-stacks,Easy,https://leetcode.com/problems/implement-queue-using-stacks
+babbar,Stack & Queue,311,"Implement ""n"" queue in an array",source:2207e23dd74806d843790e0c,Medium,https://www.geeksforgeeks.org/dsa/efficiently-implement-k-queues-single-array/
+babbar,Stack & Queue,312,Implement a Circular queue,source:2a1aef244cc49a8cdc28b84a,Medium,https://www.geeksforgeeks.org/dsa/introduction-to-circular-queue/
+babbar,Stack & Queue,313,LRU Cache Implementation,source:3be12c126ed389be435f0b59,Medium,https://www.geeksforgeeks.org/problems/lru-cache/1
+babbar,Stack & Queue,314,Reverse a Queue using recursion,source:6b0b60b8f1cbbfc4c0e41bc2,Easy,https://www.geeksforgeeks.org/problems/queue-reversal/1
+babbar,Stack & Queue,315,Reverse the first “K” elements of a queue,source:5fa0be9df3e02f1afc0173c1,Easy,https://www.geeksforgeeks.org/problems/reverse-first-k-elements-of-queue/1
+babbar,Stack & Queue,316,Interleave the first half of the queue with second half,source:58f38fb582f759c23b52ba63,Medium,https://www.geeksforgeeks.org/problems/interleave-the-first-half-of-the-queue-with-second-half/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Stack & Queue,317,Find the first circular tour that visits all Petrol Pumps,source:f236e3414473971259d03634,Medium,https://www.geeksforgeeks.org/problems/circular-tour-1587115620/1
+babbar,Stack & Queue,318,Minimum time required to rot all oranges,source:de7e5d921a1dd899f390b122,Medium,https://www.geeksforgeeks.org/problems/rotten-oranges2536/1
+babbar,Stack & Queue,319,Distance of nearest cell having 1 in a binary matrix,source:a49420d89a0af116aa965e4f,Medium,https://www.geeksforgeeks.org/problems/distance-of-nearest-cell-having-1-1587115620/1
+babbar,Stack & Queue,320,First negative integer in every window of size “k”,source:9f87806af8d0df69cdb4f562,Medium,https://www.geeksforgeeks.org/problems/first-negative-integer-in-every-window-of-size-k3345/1
+babbar,Stack & Queue,321,Check if all levels of two trees are anagrams or not.,source:56f62c566900cb772ba9c14f,Easy,https://www.geeksforgeeks.org/problems/check-if-all-levels-of-two-trees-are-anagrams-or-not/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Stack & Queue,322,Sum of minimum and maximum elements of all subarrays of size “k”.,source:de071e88917314dde307a490,Medium,https://www.geeksforgeeks.org/dsa/sum-minimum-maximum-elements-subarrays-size-k/
+babbar,Stack & Queue,323,Minimum sum of squares of character counts in a given string after removing “k” characters.,source:20ec2afeeee5cf4ad27cd6df,Medium,https://www.geeksforgeeks.org/problems/game-with-string4100/1
+babbar,Stack & Queue,324,Queue based approach or first non-repeating character in a stream.,source:2a285ceed78617fe56daacab,Medium,https://www.geeksforgeeks.org/problems/first-non-repeating-character-in-a-stream1216/1
+babbar,Stack & Queue,325,Next Smaller Element,source:b4b7fe1776d99addc2fa5050,Medium,https://www.geeksforgeeks.org/dsa/next-smaller-element/
+babbar,Binary Trees,326,Level order traversal,source:bc64e7ea31cc01d78a87c837,Medium,https://www.geeksforgeeks.org/problems/level-order-traversal/1
+babbar,Binary Trees,327,Reverse Level Order traversal,source:ee1243e07cf03f1ad078bc81,Easy,https://www.geeksforgeeks.org/problems/reverse-level-order-traversal/1
+babbar,Binary Trees,328,Height of a tree,source:9ffb2eb53959cee9e2b2fc20,Easy,https://www.geeksforgeeks.org/problems/height-of-binary-tree/1
+babbar,Binary Trees,329,Diameter of a tree,source:1c7e123a589570f6e03af676,Medium,https://www.geeksforgeeks.org/problems/diameter-of-binary-tree/1
+babbar,Binary Trees,330,Mirror of a tree,source:50d52fb1bf82b94c16baf019,Easy,https://www.geeksforgeeks.org/problems/mirror-tree/1
+babbar,Binary Trees,331,Inorder Traversal of a tree both using recursion and Iteration,source:9fc476174e8ced17ffba224f,Medium,https://www.geeksforgeeks.org/?s=Inorder%20Traversal%20of%20a%20tree%20both%20using%20recursion%20and%20Iteration
+babbar,Binary Trees,332,Preorder Traversal of a tree both using recursion and Iteration,source:66b8b9f56a8cfcb864e444ed,Medium,https://www.geeksforgeeks.org/dsa/iterative-preorder-traversal/
+babbar,Binary Trees,333,Postorder Traversal of a tree both using recursion and Iteration,source:b0a906db9b3f761ccf864d19,Medium,https://www.geeksforgeeks.org/?s=Postorder%20Traversal%20of%20a%20tree%20both%20using%20recursion%20and%20Iteration
+babbar,Binary Trees,334,Left View of a tree,source:fb47a09cce453fb29a10df92,Medium,https://www.geeksforgeeks.org/problems/left-view-of-binary-tree/1
+babbar,Binary Trees,335,Right View of Tree,source:b614692410fdee482ef5baa6,Medium,https://www.geeksforgeeks.org/problems/right-view-of-binary-tree/1
+babbar,Binary Trees,336,Top View of a tree,source:49bd4ac0aae552734b50dece,Medium,https://www.geeksforgeeks.org/problems/top-view-of-binary-tree/1
+babbar,Binary Trees,337,Bottom View of a tree,source:6d57afc257e60a61157c040b,Medium,https://www.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1
+babbar,Binary Trees,338,Zig-Zag traversal of a binary tree,source:04e09693890d1c5aa88b7a1d,Medium,https://www.geeksforgeeks.org/problems/zigzag-tree-traversal/1
+babbar,Binary Trees,339,Check if a tree is balanced or not,source:1804783456198b100de9ba16,Easy,https://www.geeksforgeeks.org/problems/check-for-balanced-tree/1
+babbar,Binary Trees,340,Diagonal Traversal of a Binary tree,source:abc8d96a01af560fdf1cb846,Medium,https://www.geeksforgeeks.org/problems/diagonal-traversal-of-binary-tree/1
+babbar,Binary Trees,341,Boundary traversal of a Binary tree,source:aa37a4578f48abfe4d0834de,Medium,https://www.geeksforgeeks.org/problems/boundary-traversal-of-binary-tree/1
+babbar,Binary Trees,342,Construct Binary Tree from String with Bracket Representation,source:f1d248ceccf1e98259f0d745,Medium,https://www.geeksforgeeks.org/problems/construct-binary-tree-from-string-with-bracket-representation/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Binary Trees,343,Convert Binary tree into Doubly Linked List,source:9533060719638e37d1e11d76,Medium,https://www.geeksforgeeks.org/problems/binary-tree-to-dll/1
+babbar,Binary Trees,344,Convert Binary tree into Sum tree,source:ddd3f9e3c08365a8ea4e433b,Medium,https://www.geeksforgeeks.org/problems/transform-to-sum-tree/1
+babbar,Binary Trees,345,Construct Binary tree from Inorder and preorder traversal,leetcode:construct-binary-tree-from-preorder-and-inorder-traversal,Medium,https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal
+babbar,Binary Trees,346,Find minimum swaps required to convert a Binary tree into BST,source:3814fcc28c86c7fb748038d1,Easy,https://www.geeksforgeeks.org/problems/minimum-swap-required-to-convert-binary-tree-to-binary-search-tree/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Binary Trees,347,Check if Binary tree is Sum tree or not,source:f536ef90951c734b3c4864f7,Easy,https://www.geeksforgeeks.org/problems/sum-tree/1
+babbar,Binary Trees,348,Check if all leaf nodes are at same level or not,source:5dcf68b01a5cfb10a6c8709e,Easy,https://www.geeksforgeeks.org/problems/leaf-at-same-level/1
+babbar,Binary Trees,349,Check if a Binary Tree contains duplicate subtrees of size 2 or more,source:3543f9a3dfc3f9ae439d0c5a,Easy,https://www.geeksforgeeks.org/problems/duplicate-subtree-in-binary-tree/1
+babbar,Binary Trees,350,Check if 2 trees are mirror or not,source:f0fb7daae4cb3016246b28ed,Easy,https://www.geeksforgeeks.org/problems/check-mirror-in-n-ary-tree1528/1
+babbar,Binary Trees,351,Sum of Nodes on the Longest path from root to leaf node,source:fa9163021efaca910fc0248e,Medium,https://www.geeksforgeeks.org/problems/sum-of-the-longest-bloodline-of-a-tree/1
+babbar,Binary Trees,352,Check if given graph is tree or not.,source:ade8ff16482c537f515c2f64,Easy,"https://www.geeksforgeeks.org/dsa/check-given-graph-tree/#:~:text=Since%20the%20graph%20is%20undirected,graph%20is%20connected%2C%20otherwise%20not."
+babbar,Binary Trees,353,Find Largest subtree sum in a tree,source:67b9370abbe114f6aade3fe5,Medium,https://www.geeksforgeeks.org/problems/largest-subtree-sum-in-a-tree/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Binary Trees,354,Maximum Sum of nodes in Binary tree such that no two are adjacent,source:0a89a4f11810933e4d865339,Medium,https://www.geeksforgeeks.org/problems/maximum-sum-of-non-adjacent-nodes/1
+babbar,Binary Trees,355,"Print all ""K"" Sum paths in a Binary tree",source:91d804af41d60ad7dc9ee6d3,Medium,https://www.geeksforgeeks.org/problems/k-sum-paths/1
+babbar,Binary Trees,356,Find LCA in a Binary tree,source:ccd3e67e4f298bce8c3f340c,Medium,https://www.geeksforgeeks.org/problems/lowest-common-ancestor-in-a-binary-tree/1
+babbar,Binary Trees,357,Find distance between 2 nodes in a Binary tree,source:bb6105ed6fb7af5c6966385b,Medium,https://www.geeksforgeeks.org/problems/min-distance-between-two-given-nodes-of-a-binary-tree/1
+babbar,Binary Trees,358,Kth Ancestor of node in a Binary tree,source:69bb64ef3bcaf9965e0dd980,Medium,https://www.geeksforgeeks.org/problems/kth-ancestor-in-a-tree/1
+babbar,Binary Trees,359,Find all Duplicate subtrees in a Binary tree,source:0e7de949546cef947a2a23a2,Medium,https://www.geeksforgeeks.org/problems/duplicate-subtrees/1
+babbar,Binary Trees,360,Tree Isomorphism Problem,source:fde9750e88e0551882554b71,Medium,https://www.geeksforgeeks.org/problems/check-if-tree-is-isomorphic/1
+babbar,Binary Search Trees,361,Find a value in a BST,source:ff21f7a315b49dc9e25d963e,Medium,https://www.geeksforgeeks.org/dsa/binary-search-tree-set-1-search-and-insertion/
+babbar,Binary Search Trees,362,Deletion of a node in a BST,source:1d8e8c5b12572abc90c2ba15,Medium,https://www.geeksforgeeks.org/problems/delete-a-node-from-bst/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Binary Search Trees,363,Find min and max value in a BST,source:51a61ebd5a6edb43162e4ec8,Easy,https://www.geeksforgeeks.org/problems/minimum-element-in-bst/1
+babbar,Binary Search Trees,364,Find inorder successor and inorder predecessor in a BST,source:49fdc051b4934833bd3c470f,Medium,https://www.geeksforgeeks.org/problems/predecessor-and-successor/1
+babbar,Binary Search Trees,365,Check if a tree is a BST or not,source:029addd1b5638739575b78d5,Easy,https://www.geeksforgeeks.org/problems/check-for-bst/1
+babbar,Binary Search Trees,366,Populate Inorder successor of all nodes,source:325d339bf3aed0d1028e06a0,Medium,https://www.geeksforgeeks.org/problems/populate-inorder-successor-for-all-nodes/1
+babbar,Binary Search Trees,367,Find LCA of 2 nodes in a BST,source:fe989ffaee65cc79721d0e8b,Medium,https://www.geeksforgeeks.org/problems/lowest-common-ancestor-in-a-bst/1
+babbar,Binary Search Trees,368,Construct BST from preorder traversal,source:a63cb4b1c6ea21660f6156d5,Medium,https://www.geeksforgeeks.org/dsa/construct-bst-from-given-preorder-traversa/
+babbar,Binary Search Trees,369,Convert Binary tree into BST,source:8d6ecc02a2cfbfa54e9a37e9,Medium,https://www.geeksforgeeks.org/problems/binary-tree-to-bst/1
+babbar,Binary Search Trees,370,Convert a normal BST into a Balanced BST,source:17f4859d513d4e92b260b157,Medium,https://www.geeksforgeeks.org/problems/normal-bst-to-balanced-bst/1
+babbar,Binary Search Trees,371,Merge two BST,source:d6e427e763096a10d17e622f,Medium,https://www.geeksforgeeks.org/problems/merge-two-bst-s/1
+babbar,Binary Search Trees,372,Find Kth largest element in a BST,source:274af047e8934ec9ac780406,Medium,https://www.geeksforgeeks.org/problems/kth-largest-element-in-bst/1
+babbar,Binary Search Trees,373,Find Kth smallest element in a BST,leetcode:kth-smallest-element-in-a-bst,Medium,https://leetcode.com/problems/kth-smallest-element-in-a-bst
+babbar,Binary Search Trees,374,"Count pairs from 2 BST whose sum is equal to given value ""X""",source:58bb874f98a23ade16b1eeec,Medium,https://www.geeksforgeeks.org/problems/brothers-from-different-root/1
+babbar,Binary Search Trees,375,Find the median of BST in O(n) time and O(1) space,source:3ad23ce6bba32545e60a28ef,Medium,https://www.geeksforgeeks.org/problems/median-of-bst/1
+babbar,Binary Search Trees,376,Count BST nodes that lie in a given range,source:f007bd16b2be22b7ce134209,Medium,https://www.geeksforgeeks.org/problems/count-bst-nodes-that-lie-in-a-given-range/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Binary Search Trees,377,Replace every element with the least greater element on its right,source:a410124160cb0c543f8a271a,Medium,https://www.geeksforgeeks.org/problems/replace-every-element-with-the-least-greater-element-on-its-right/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Binary Search Trees,378,"Given ""n"" appointments, find the conflicting appointments",source:c9ddfc9e79b5aedc3dc6559a,Medium,https://www.geeksforgeeks.org/dsa/given-n-appointments-find-conflicting-appointments/
+babbar,Binary Search Trees,379,Check preorder is valid or not,source:d58e812ddd8b781381223542,Medium,https://www.geeksforgeeks.org/problems/preorder-to-postorder4423/1
+babbar,Binary Search Trees,380,Check whether BST contains Dead end,source:6686118adc188c3340ce89b0,Medium,https://www.geeksforgeeks.org/problems/check-whether-bst-contains-dead-end/1
+babbar,Binary Search Trees,381,Largest BST in a Binary Tree,source:54d71662cca1b66beb558b3f,Medium,https://www.geeksforgeeks.org/problems/largest-bst/1
+babbar,Binary Search Trees,382,Flatten BST to sorted list,source:0da5b99ef589aef4c5806c59,Medium,https://www.geeksforgeeks.org/dsa/flatten-bst-to-sorted-list-increasing-order/
+babbar,Graphs,383,"Create a Graph, print it",source:650dc4c9493d78fe41c436ca,Hard,https://www.geeksforgeeks.org/dsa/graph-and-its-representations/
+babbar,Graphs,384,Implement BFS algorithm,source:ed7a5098b53037ea9f4270ea,Medium,https://www.geeksforgeeks.org/problems/bfs-traversal-of-graph/1
+babbar,Graphs,385,Implement DFS Algo,source:04461011377aef7f5f5758d5,Medium,https://www.geeksforgeeks.org/problems/detect-cycle-in-a-directed-graph/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Graphs,386,Detect Cycle in Directed Graph using BFS/DFS Algo,source:0785c2fa158821465eb40836,Medium,https://www.geeksforgeeks.org/dsa/detect-cycle-in-a-graph/
+babbar,Graphs,387,Detect Cycle in UnDirected Graph using BFS/DFS Algo,source:0af2ac70a919a36a873aae25,Hard,https://www.geeksforgeeks.org/problems/detect-cycle-in-an-undirected-graph/1
+babbar,Graphs,388,Search in a Maze,source:5d8c7f2c5617630494949d28,Medium,https://www.geeksforgeeks.org/problems/rat-in-a-maze-problem/1
+babbar,Graphs,389,Minimum Step by Knight,source:8592c608e9775b83061f053c,Medium,https://www.geeksforgeeks.org/problems/steps-by-knight5927/1
+babbar,Graphs,390,Flood fill algo,source:4835762668f42eb83de6b70d,Medium,https://www.geeksforgeeks.org/problems/flood-fill-algorithm1856/0?category%5B%5D=Matrix&%3Bpage=1&%3BsortBy=accuracy&%3Bquery=category%5B%5DMatrixpage1sortByaccuracy
+babbar,Graphs,391,Clone a graph,source:19dba07c7156479ad6a633ac,Hard,https://www.geeksforgeeks.org/problems/clone-graph/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Graphs,392,Making wired Connections,source:8ce527c61ea8974a9bc46194,Medium,https://www.geeksforgeeks.org/dsa/minimize-count-of-connections-required-to-be-rearranged-to-make-all-the-computers-connected/
+babbar,Graphs,393,Word Ladder,leetcode:word-ladder,Medium,https://leetcode.com/problems/word-ladder
+babbar,Graphs,394,Dijkstra algo,source:19e7e3b630fa05f22c016400,Medium,https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1
+babbar,Graphs,395,Implement Topological Sort,source:b7d2f08d6b9d6a565bc081f7,Hard,https://www.geeksforgeeks.org/problems/topological-sort/1
+babbar,Graphs,396,Minimum time taken by each job to be completed given by a Directed Acyclic Graph,source:9ad9c15c75adabcc3ba8986e,Medium,https://www.geeksforgeeks.org/problems/minimum-time-taken-by-each-job-to-be-completed-given-by-a-directed-acyclic-graph/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Graphs,397,Find whether it is possible to finish all tasks or not from given dependencies,source:d2b79ec641a0cef23dbeb8bc,Medium,https://www.geeksforgeeks.org/dsa/find-whether-it-is-possible-to-finish-all-tasks-or-not-from-given-dependencies/
+babbar,Graphs,398,Find the no. of Islands,source:108421cb4b6a57c84200c94b,Medium,https://www.geeksforgeeks.org/problems/find-the-number-of-islands/1
+babbar,Graphs,399,"Given a sorted Dictionary of an Alien Language, find order of characters",source:2129297aadf63f876ca5bc3b,Hard,https://www.geeksforgeeks.org/problems/alien-dictionary/1
+babbar,Graphs,400,Implement Kruksal’sAlgorithm,source:128be41a98692cfde5b45c03,Medium,https://www.geeksforgeeks.org/dsa/kruskals-minimum-spanning-tree-algorithm-greedy-algo-2/
+babbar,Graphs,401,Implement Prim’s Algorithm,source:e8e5f7c15a7925181097e2e1,Medium,https://www.geeksforgeeks.org/problems/minimum-spanning-tree/1
+babbar,Graphs,402,Total no. of Spanning tree in a graph,source:230f087b9c7e4eb12374a983,Medium,https://www.geeksforgeeks.org/dsa/total-number-spanning-trees-graph/
+babbar,Graphs,403,Implement Bellman Ford Algorithm,source:fd7243f9a653f24f39085cf7,Hard,https://www.geeksforgeeks.org/problems/negative-weight-cycle3504/1
+babbar,Graphs,404,Implement Floyd warshall Algorithm,source:9a496a0b21326bde4d68bb69,Medium,https://www.geeksforgeeks.org/problems/implementing-floyd-warshall2042/1
+babbar,Graphs,405,Travelling Salesman Problem,source:43e45370442579ac3dac06e4,Medium,https://www.geeksforgeeks.org/problems/travelling-salesman-problem2732/1
+babbar,Graphs,406,Graph Colouring Problem,source:e3bb6470dce31226d4436b22,Medium,"https://www.geeksforgeeks.org/dsa/graph-coloring-applications/#:~:text=Graph%20coloring%20problem%20is%20to,are%20colored%20using%20same%20color."
+babbar,Graphs,407,Snake and Ladders Problem,source:033ac50935f6540eb30eba24,Hard,https://www.geeksforgeeks.org/problems/snake-and-ladder-problem4816/1
+babbar,Graphs,408,Find bridge in a graph,source:28455b2d42a6adc25f5b6650,Medium,https://www.geeksforgeeks.org/problems/bridge-edge-in-graph/1
+babbar,Graphs,409,Count Strongly connected Components(Kosaraju Algo),source:bf8def2f7f526ec85cc08c23,Medium,https://www.geeksforgeeks.org/problems/strongly-connected-components-kosarajus-algo/1
+babbar,Graphs,410,Check whether a graph is Bipartite or Not,source:0e9bf7dc199f1d34f13ea184,Medium,https://www.geeksforgeeks.org/problems/bipartite-graph/1
+babbar,Graphs,411,Detect Negative cycle in a graph,source:fbcbec590d1576d0ec194189,Hard,https://www.geeksforgeeks.org/problems/negative-weight-cycle3504/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Graphs,412,Longest path in a Directed Acyclic Graph,source:f2617af35c3d0ce1325d2811,Medium,https://www.geeksforgeeks.org/dsa/find-longest-path-directed-acyclic-graph/
+babbar,Graphs,413,Journey to the Moon,source:28cb9cac110ceaaadbb1719a,Medium,https://www.hackerrank.com/challenges/journey-to-the-moon/problem
+babbar,Graphs,414,Cheapest Flights Within K Stops,leetcode:cheapest-flights-within-k-stops,Medium,https://leetcode.com/problems/cheapest-flights-within-k-stops
+babbar,Graphs,415,Oliver and the Game,source:f0a6821e08aa80e9e4b4c822,Hard,https://www.hackerearth.com/practice/algorithms/graphs/topological-sort/practice-problems/algorithm/oliver-and-the-game-3/
+babbar,Graphs,416,Water Jug problem using BFS,source:8c3f5270e62ebca3b492233f,Medium,https://www.geeksforgeeks.org/problems/two-water-jug-problem3402/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Graphs,417,Find if there is a path of more thank length from a source,source:33dd8e45c679b3f47bb2f0ab,Medium,https://www.geeksforgeeks.org/dsa/find-if-there-is-a-path-of-more-than-k-length-from-a-source/
+babbar,Graphs,418,M-Colouring Problem,source:01eb3e60b242140c68676496,Medium,https://www.geeksforgeeks.org/problems/m-coloring-problem-1587115620/1
+babbar,Graphs,419,Minimum edges to reverse to make path from source to destination,source:57352079a869796fdaa17784,Easy,https://www.geeksforgeeks.org/dsa/minimum-edges-reverse-make-path-source-destination/
+babbar,Graphs,420,Paths to travel each nodes using each edge(Seven Bridges),source:3623a83597e289b67a8ac6c9,Medium,https://www.geeksforgeeks.org/dsa/paths-travel-nodes-using-edgeseven-bridges-konigsberg/
+babbar,Graphs,421,Vertex Cover Problem,source:1e4afbb4103eda3f13ec20b8,Medium,https://www.geeksforgeeks.org/problems/vertex-cover/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Graphs,422,Chinese Postman or Route Inspection,source:9dad760cab87fa915f3d0a9e,Medium,https://www.geeksforgeeks.org/dsa/chinese-postman-route-inspection-set-1-introduction/
+babbar,Graphs,423,Number of Triangles in a Directed and Undirected Graph,source:044c7e7ca1b5ed2f93f049b7,Hard,https://www.geeksforgeeks.org/problems/number-of-triangles/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Graphs,424,Minimise the cashflow among a given set of friends who have borrowed money from each other,source:842ce80e1b13c87a3fd10800,Medium,https://www.geeksforgeeks.org/problems/minimize-cash-flow/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Graphs,425,Two Clique Problem,source:689f46fed55178145c59d9f9,Medium,https://www.geeksforgeeks.org/dsa/two-clique-problem-check-graph-can-divided-two-cliques/
+babbar,Heap,426,Implement a Maxheap/MinHeap using arrays and recursion.,source:86be2033b7a291cae6e1a968,Medium,https://www.geeksforgeeks.org/dsa/building-heap-from-array/
+babbar,Heap,427,Sort an Array using heap. (HeapSort),source:44e013eefced7444fa8bb93e,Medium,https://www.geeksforgeeks.org/problems/heap-sort/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Heap,428,Maximum of all subarrays of size k.,source:8c0ab794b094dafa46322207,Medium,https://www.geeksforgeeks.org/dsa/sliding-window-maximum-maximum-of-all-subarrays-of-size-k/
+babbar,Heap,429,“K” largest element in an array,source:7a0b852c7a8c8825a627d566,Medium,https://www.geeksforgeeks.org/problems/k-largest-elements4206/1
+babbar,Heap,430,Kth smallest and largest element in an unsorted array,source:75b3988bc8fdb9cecbc0085c,Medium,https://www.geeksforgeeks.org/problems/kth-smallest-element5635/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Heap,431,Merge “K” sorted arrays.,exercise:merge-k-arrays,Medium,https://www.geeksforgeeks.org/problems/merge-k-sorted-arrays/1
+babbar,Heap,432,Merge 2 Binary Max Heaps,source:af6b7d48b3af60767e224e02,Medium,https://www.geeksforgeeks.org/problems/merge-two-binary-max-heap0144/1
+babbar,Heap,433,Kth largest sum continuous subarrays,source:e9d1fafb834d00c699f52f66,Medium,https://www.geeksforgeeks.org/dsa/k-th-largest-sum-contiguous-subarray/
+babbar,Heap,434,Leetcode- reorganize strings,source:0c0ed4d941946ebdc5ec8cd8,Medium,https://www.geeksforgeeks.org/dsa/rearrange-characters-string-no-two-adjacent/
+babbar,Heap,435,Merge “K” Sorted Linked Lists,leetcode:merge-k-sorted-lists,Medium,https://leetcode.com/problems/merge-k-sorted-lists
+babbar,Heap,436,Smallest range in “K” Lists,source:dee87eb39a8c0f94bf3536ef,Medium,https://www.geeksforgeeks.org/problems/find-smallest-range-containing-elements-from-k-lists/1
+babbar,Heap,437,Median in a stream of Integers,source:eb2af8bfd9a6063dc142079b,Medium,https://www.geeksforgeeks.org/problems/find-median-in-a-stream-1587115620/1
+babbar,Heap,438,Check if a Binary Tree is Heap,source:48d9c5563161ec883e5989f7,Easy,https://www.geeksforgeeks.org/problems/is-binary-tree-heap/1
+babbar,Heap,439,Connect “n” ropes with minimum cost,source:487e209b50105540ffd3cb46,Medium,https://www.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1
+babbar,Heap,440,Convert BST to Min Heap,source:859478e14804a3c76461a8bd,Medium,https://www.geeksforgeeks.org/dsa/convert-bst-min-heap/
+babbar,Heap,441,Convert min heap to max heap,source:944e40fe590477fa4536cf51,Medium,https://www.geeksforgeeks.org/problems/convert-min-heap-to-max-heap-1666385109/1?utm_source=geeksforgeeks&utm_medium=ml_article_practice_tab&utm_campaign=article_practice_tab
+babbar,Heap,442,Rearrange characters in a string such that no two adjacent are same.,source:1da48e4a283ab40a01f33e67,Medium,https://www.geeksforgeeks.org/problems/rearrange-characters4649/1
+babbar,Heap,443,Minimum sum of two numbers formed from digits of an array,source:07694a9d327b72555c099158,Medium,https://www.geeksforgeeks.org/problems/minimum-sum4058/1
+babbar,Trie,444,Construct a trie from scratch,source:3da3c4109398a00eab5701af,Medium,https://www.geeksforgeeks.org/dsa/trie-insert-and-search/
+babbar,Trie,445,Find shortest unique prefix for every word in a given list,source:2caf332fb78fe5df74b75a79,Hard,https://www.geeksforgeeks.org/problems/shortest-unique-prefix-for-every-word/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Trie,446,Word Break Problem | (Trie solution),source:b1add297f7420c6eabaf637c,Medium,https://www.geeksforgeeks.org/problems/word-break-trie--141631/1?utm_source=gfg&utm_medium=article&utm_campaign=bottom_sticky_on_article
+babbar,Trie,447,"Given a sequence of words, print all anagrams together",source:3004bb76942b6afa24361405,Medium,https://www.geeksforgeeks.org/problems/print-anagrams-together/1
+babbar,Trie,448,Implement a Phone Directory,source:51fdc8006467d8282937cd73,Medium,https://www.geeksforgeeks.org/problems/phone-directory4628/1
+babbar,Trie,449,Print unique rows in a given boolean matrix,source:133f4f6dfd846fe02f854c23,Medium,https://www.geeksforgeeks.org/problems/unique-rows-in-boolean-matrix/1
+patterns,Two Pointers,1,Two Sum II - Input Array is Sorted,leetcode:two-sum-ii-input-array-is-sorted,Medium,https://leetcode.com/problems/two-sum-ii-input-array-is-sorted
+patterns,Two Pointers,2,Dutch National Flag: Sort Colors,leetcode:sort-colors,Medium,https://leetcode.com/problems/sort-colors
+patterns,Two Pointers,3,Next Permutation,leetcode:next-permutation,Medium,https://leetcode.com/problems/next-permutation
+patterns,Two Pointers,4,Bag of Tokens,leetcode:bag-of-tokens,Medium,https://leetcode.com/problems/bag-of-tokens
+patterns,Two Pointers,5,Container with most water,leetcode:container-with-most-water,Medium,https://leetcode.com/problems/container-with-most-water
+patterns,Two Pointers,6,Trapping Rain Water,leetcode:trapping-rain-water,Medium,https://leetcode.com/problems/trapping-rain-water
+patterns,Sliding Window,7,Maximum Sum Subarray of Size K,leetcode:maximum-sum-of-distinct-subarrays-with-length-k,Medium,https://leetcode.com/problems/maximum-sum-of-distinct-subarrays-with-length-k
+patterns,Sliding Window,8,Number of Subarrays having Average Greater or Equal to Threshold,leetcode:number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold,Medium,https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold
+patterns,Sliding Window,9,Repeated DNA sequences,leetcode:repeated-dna-sequences,Medium,https://leetcode.com/problems/repeated-dna-sequences
+patterns,Sliding Window,10,Permutation in String,leetcode:permutation-in-string,Medium,https://leetcode.com/problems/permutation-in-string
+patterns,Sliding Window,11,Sliding Subarray Beauty,leetcode:sliding-subarray-beauty,Medium,https://leetcode.com/problems/sliding-subarray-beauty
+patterns,Sliding Window,12,Sliding Window Maximum,leetcode:sliding-window-maximum,Medium,https://leetcode.com/problems/sliding-window-maximum
+patterns,Sliding Window,13,Longest Substring Without Repeating Characters,leetcode:longest-substring-without-repeating-characters,Medium,https://leetcode.com/problems/longest-substring-without-repeating-characters
+patterns,Sliding Window,14,Minimum Size Subarray Sum,leetcode:minimum-size-subarray-sum,Medium,https://leetcode.com/problems/minimum-size-subarray-sum
+patterns,Sliding Window,15,Subarray Product Less Than K,leetcode:subarray-product-less-than-k,Medium,https://leetcode.com/problems/subarray-product-less-than-k
+patterns,Sliding Window,16,Max Consecutive Ones,leetcode:max-consecutive-ones-iii,Medium,https://leetcode.com/problems/max-consecutive-ones-iii
+patterns,Sliding Window,17,Fruits Into Baskets,leetcode:fruit-into-baskets,Medium,https://leetcode.com/problems/fruit-into-baskets
+patterns,Sliding Window,18,Count Number of Nice Subarrays,leetcode:count-number-of-nice-subarrays,Medium,https://leetcode.com/problems/count-number-of-nice-subarrays
+patterns,Sliding Window,19,Minimum Window Substring: Minimum Window Substring,leetcode:minimum-window-substring,Medium,https://leetcode.com/problems/minimum-window-substring
+patterns,Fast & Slow Pointers,20,Linked List Cycle II,leetcode:linked-list-cycle-ii,Medium,https://leetcode.com/problems/linked-list-cycle-ii
+patterns,Fast & Slow Pointers,21,Remove nth Node from the End of List,leetcode:remove-nth-node-from-end-of-list,Medium,https://leetcode.com/problems/remove-nth-node-from-end-of-list
+patterns,Fast & Slow Pointers,22,Find the Duplicate Number,leetcode:find-the-duplicate-number,Medium,https://leetcode.com/problems/find-the-duplicate-number
+patterns,Fast & Slow Pointers,23,Palindrome Linked List,leetcode:palindrome-linked-list,Medium,https://leetcode.com/problems/palindrome-linked-list
+patterns,Merge Intervals,24,Basic Merge: Merge Intervals,leetcode:merge-intervals,Medium,https://leetcode.com/problems/merge-intervals
+patterns,Merge Intervals,25,Interval Insertion: Insert Interval,leetcode:insert-interval,Medium,https://leetcode.com/problems/insert-interval
+patterns,Merge Intervals,26,My Calendar ii,leetcode:my-calendar-ii,Medium,https://leetcode.com/problems/my-calendar-ii
+patterns,Merge Intervals,27,Minimum Number of Arrows to Burst Balloons,leetcode:minimum-number-of-arrows-to-burst-balloons,Medium,https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons
+patterns,Merge Intervals,28,Non-overlapping Intervals,leetcode:non-overlapping-intervals,Medium,https://leetcode.com/problems/non-overlapping-intervals
+patterns,Cyclic Sort,29,Missing Number,leetcode:missing-number,Medium,https://leetcode.com/problems/missing-number
+patterns,Cyclic Sort,30,Find Missing Numbers,leetcode:find-all-numbers-disappeared-in-an-array,Medium,https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array
+patterns,Cyclic Sort,31,Set Mismatch,leetcode:set-mismatch,Medium,https://leetcode.com/problems/set-mismatch
+patterns,Cyclic Sort,32,First Missing Positive,leetcode:first-missing-positive,Medium,https://leetcode.com/problems/first-missing-positive
+patterns,Binary Search,33,Search in Rotated Sorted Array,leetcode:search-in-rotated-sorted-array-ii,Medium,https://leetcode.com/problems/search-in-rotated-sorted-array-ii
+patterns,Binary Search,34,Find Minimum in Rotated Sorted Array,leetcode:find-minimum-in-rotated-sorted-array,Medium,https://leetcode.com/problems/find-minimum-in-rotated-sorted-array
+patterns,Binary Search,35,Find Peak Element,leetcode:find-peak-element,Medium,https://leetcode.com/problems/find-peak-element
+patterns,Binary Search,36,Single element in a sorted array,leetcode:single-element-in-a-sorted-array,Medium,https://leetcode.com/problems/single-element-in-a-sorted-array
+patterns,Binary Search,37,Minimum Time to Arrive on Time,leetcode:minimum-speed-to-arrive-on-time,Medium,https://leetcode.com/problems/minimum-speed-to-arrive-on-time
+patterns,Binary Search,38,Capacity to Ship Packages within 'd' Days,leetcode:capacity-to-ship-packages-within-d-days,Medium,https://leetcode.com/problems/capacity-to-ship-packages-within-d-days
+patterns,Binary Search,39,Koko Eating Bananas,leetcode:koko-eating-bananas,Medium,https://leetcode.com/problems/koko-eating-bananas
+patterns,Binary Search,40,Find in Mountain Array,leetcode:find-in-mountain-array,Medium,https://leetcode.com/problems/find-in-mountain-array
+patterns,Binary Search,41,Median of Two Sorted Arrays,leetcode:median-of-two-sorted-arrays,Medium,https://leetcode.com/problems/median-of-two-sorted-arrays
+patterns,Backtracking,42,Permutation ii,leetcode:permutations-ii,Medium,https://leetcode.com/problems/permutations-ii
+patterns,Backtracking,43,Combination Sum,leetcode:combination-sum,Medium,https://leetcode.com/problems/combination-sum
+patterns,Backtracking,44,Generate Parenthesis,leetcode:generate-parentheses,Medium,https://leetcode.com/problems/generate-parentheses
+patterns,Backtracking,45,N-Queens,leetcode:n-queens,Medium,https://leetcode.com/problems/n-queens
+patterns,Backtracking,46,Sudoku Solver,leetcode:sudoku-solver,Medium,https://leetcode.com/problems/sudoku-solver
+patterns,Backtracking,47,Palindrome Partitioning,leetcode:palindrome-partitioning,Medium,https://leetcode.com/problems/palindrome-partitioning
+patterns,Backtracking,48,Word Search: Word Search,leetcode:word-search,Medium,https://leetcode.com/problems/word-search
+patterns,Depth-First Search (DFS),49,Number of Closed Islands,leetcode:number-of-closed-islands,Medium,https://leetcode.com/problems/number-of-closed-islands
+patterns,Depth-First Search (DFS),50,Coloring a Border,leetcode:coloring-a-border,Medium,https://leetcode.com/problems/coloring-a-border
+patterns,Depth-First Search (DFS),51,DFS from boundary: Number of Enclaves,leetcode:number-of-enclaves,Medium,https://leetcode.com/problems/number-of-enclaves
+patterns,Depth-First Search (DFS),52,Shortest time: Time Needed to Inform all Employees,leetcode:time-needed-to-inform-all-employees,Medium,https://leetcode.com/problems/time-needed-to-inform-all-employees
+patterns,Depth-First Search (DFS),53,Cyclic Find: Find Eventual Safe States,leetcode:find-eventual-safe-states,Medium,https://leetcode.com/problems/find-eventual-safe-states
+patterns,Breadth-First Search (BFS),54,Shortest Path in Binary Matrix,leetcode:shortest-path-in-binary-matrix,Medium,https://leetcode.com/problems/shortest-path-in-binary-matrix
+patterns,Breadth-First Search (BFS),55,Rotten Oranges,leetcode:rotting-oranges,Medium,https://leetcode.com/problems/rotting-oranges
+patterns,Breadth-First Search (BFS),56,As Far From Land as Possible,leetcode:as-far-from-land-as-possible,Medium,https://leetcode.com/problems/as-far-from-land-as-possible
+patterns,Breadth-First Search (BFS),57,Word Ladder: Word Ladder,leetcode:word-ladder,Medium,https://leetcode.com/problems/word-ladder
+patterns,Greedy Algorithms,58,Jump Game ii,leetcode:jump-game-ii,Medium,https://leetcode.com/problems/jump-game-ii
+patterns,Greedy Algorithms,59,Gas Station,leetcode:gas-station,Medium,https://leetcode.com/problems/gas-station
+patterns,Greedy Algorithms,60,Boats to Save People,leetcode:boats-to-save-people,Medium,https://leetcode.com/problems/boats-to-save-people
+patterns,Greedy Algorithms,61,Wiggle Subsequence,leetcode:wiggle-subsequence,Medium,https://leetcode.com/problems/wiggle-subsequence
+patterns,Greedy Algorithms,62,Car Pooling,leetcode:car-pooling,Medium,https://leetcode.com/problems/car-pooling
+patterns,Greedy Algorithms,63,Candy,leetcode:candy,Medium,https://leetcode.com/problems/candy
+patterns,Heap / Priority Queue,64,Top K Frequent Elements,leetcode:top-k-frequent-elements,Medium,https://leetcode.com/problems/top-k-frequent-elements
+patterns,Heap / Priority Queue,65,Kth Largest Element,leetcode:kth-largest-element-in-an-array,Medium,https://leetcode.com/problems/kth-largest-element-in-an-array
+patterns,Heap / Priority Queue,66,Ugly Number ii,leetcode:ugly-number-ii,Medium,https://leetcode.com/problems/ugly-number-ii
+patterns,Heap / Priority Queue,67,K Closest Points to Origin,leetcode:k-closest-points-to-origin,Medium,https://leetcode.com/problems/k-closest-points-to-origin
+patterns,Heap / Priority Queue,68,Find K Pairs with Smallest Sums,leetcode:find-k-pairs-with-smallest-sums,Medium,https://leetcode.com/problems/find-k-pairs-with-smallest-sums
+patterns,Heap / Priority Queue,69,Kth Smallest Element in a Sorted Matrix,leetcode:kth-smallest-element-in-a-sorted-matrix,Medium,https://leetcode.com/problems/kth-smallest-element-in-a-sorted-matrix
+patterns,Heap / Priority Queue,70,Merge K Sorted Lists,leetcode:merge-k-sorted-lists,Medium,https://leetcode.com/problems/merge-k-sorted-lists
+patterns,Heap / Priority Queue,71,Smallest Range: Smallest Range Covering Elements from K Lists,leetcode:smallest-range-covering-elements-from-k-lists,Medium,https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists
+patterns,Heap / Priority Queue,72,Find Median from Data Stream,leetcode:find-median-from-data-stream,Medium,https://leetcode.com/problems/find-median-from-data-stream
+patterns,Heap / Priority Queue,73,Sliding Window Median,leetcode:sliding-window-median,Medium,https://leetcode.com/problems/sliding-window-median
+patterns,Heap / Priority Queue,74,IPO,leetcode:ipo,Medium,https://leetcode.com/problems/ipo
+patterns,Monotonic Stack / Queue,75,Next Greater Element II,leetcode:next-greater-element-ii,Medium,https://leetcode.com/problems/next-greater-element-ii
+patterns,Monotonic Stack / Queue,76,Next Greater Node in Linked List,leetcode:next-greater-node-in-linked-list,Medium,https://leetcode.com/problems/next-greater-node-in-linked-list
+patterns,Monotonic Stack / Queue,77,Daily Temperatures,leetcode:daily-temperatures,Medium,https://leetcode.com/problems/daily-temperatures
+patterns,Monotonic Stack / Queue,78,Online Stock Span,leetcode:online-stock-span,Medium,https://leetcode.com/problems/online-stock-span
+patterns,Monotonic Stack / Queue,79,Maximum Width Ramp,leetcode:maximum-width-ramp,Medium,https://leetcode.com/problems/maximum-width-ramp
+patterns,Monotonic Stack / Queue,80,Largest Rectangle in Histogram,leetcode:largest-rectangle-in-histogram,Medium,https://leetcode.com/problems/largest-rectangle-in-histogram
+patterns,Monotonic Stack / Queue,81,Level order Traversal,leetcode:binary-tree-level-order-traversal,Medium,https://leetcode.com/problems/binary-tree-level-order-traversal
+patterns,Monotonic Stack / Queue,82,Zigzag Level order Traversal,leetcode:binary-tree-zigzag-level-order-traversal,Medium,https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal
+patterns,Monotonic Stack / Queue,83,Even Odd Tree,leetcode:even-odd-tree,Medium,https://leetcode.com/problems/even-odd-tree
+patterns,Monotonic Stack / Queue,84,Reverse odd Levels,leetcode:reverse-odd-levels-of-binary-tree,Medium,https://leetcode.com/problems/reverse-odd-levels-of-binary-tree
+patterns,Monotonic Stack / Queue,85,Deepest Leaves Sum,leetcode:deepest-leaves-sum,Medium,https://leetcode.com/problems/deepest-leaves-sum
+patterns,Monotonic Stack / Queue,86,Add one row to Tree,leetcode:add-one-row-to-tree,Medium,https://leetcode.com/problems/add-one-row-to-tree
+patterns,Monotonic Stack / Queue,87,Maximum width of Binary Tree,leetcode:maximum-width-of-binary-tree,Medium,https://leetcode.com/problems/maximum-width-of-binary-tree
+patterns,Monotonic Stack / Queue,88,All Nodes Distance K in Binary tree,leetcode:all-nodes-distance-k-in-binary-tree,Medium,https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree
+patterns,Monotonic Stack / Queue,89,Construct BT from Preorder and Inorder,leetcode:construct-binary-tree-from-preorder-and-inorder-traversal,Medium,https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal
+patterns,Monotonic Stack / Queue,90,Construct BT from Postorder and Inorder,leetcode:construct-binary-tree-from-inorder-and-postorder-traversal,Medium,https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal
+patterns,Monotonic Stack / Queue,91,Maximum Binary Tree,leetcode:maximum-binary-tree,Medium,https://leetcode.com/problems/maximum-binary-tree
+patterns,Monotonic Stack / Queue,92,Construct BST from Preorder,leetcode:construct-binary-search-tree-from-preorder-traversal,Medium,https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal
+patterns,Monotonic Stack / Queue,93,Maximum Depth of BT,leetcode:maximum-depth-of-binary-tree,Medium,https://leetcode.com/problems/maximum-depth-of-binary-tree
+patterns,Monotonic Stack / Queue,94,Balanced Binary Tree,leetcode:balanced-binary-tree,Medium,https://leetcode.com/problems/balanced-binary-tree
+patterns,Monotonic Stack / Queue,95,Diameter of Binary Tree,leetcode:diameter-of-binary-tree,Medium,https://leetcode.com/problems/diameter-of-binary-tree
+patterns,Monotonic Stack / Queue,96,Minimum Depth of BT,leetcode:minimum-depth-of-binary-tree,Medium,https://leetcode.com/problems/minimum-depth-of-binary-tree
+patterns,Monotonic Stack / Queue,97,Binary Tree Paths,leetcode:binary-tree-paths,Medium,https://leetcode.com/problems/binary-tree-paths
+patterns,Monotonic Stack / Queue,98,Path Sum ii,leetcode:path-sum-ii,Medium,https://leetcode.com/problems/path-sum-ii
+patterns,Monotonic Stack / Queue,99,Sum Root to Leaf numbers,leetcode:sum-root-to-leaf-numbers,Medium,https://leetcode.com/problems/sum-root-to-leaf-numbers
+patterns,Monotonic Stack / Queue,100,Smallest string starting from Leaf,leetcode:smallest-string-starting-from-leaf,Medium,https://leetcode.com/problems/smallest-string-starting-from-leaf
+patterns,Monotonic Stack / Queue,101,Insufficient nodes in root to Leaf,leetcode:insufficient-nodes-in-root-to-leaf-paths,Medium,https://leetcode.com/problems/insufficient-nodes-in-root-to-leaf-paths
+patterns,Monotonic Stack / Queue,102,Pseudo-Palindromic Paths in a Binary Tree,leetcode:pseudo-palindromic-paths-in-a-binary-tree,Medium,https://leetcode.com/problems/pseudo-palindromic-paths-in-a-binary-tree
+patterns,Monotonic Stack / Queue,103,Binary Tree Maximum Path Sum,leetcode:binary-tree-maximum-path-sum,Medium,https://leetcode.com/problems/binary-tree-maximum-path-sum
+patterns,Monotonic Stack / Queue,104,LCA of Binary Tree,leetcode:lowest-common-ancestor-of-a-binary-tree,Medium,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree
+patterns,Monotonic Stack / Queue,105,Maximum difference between node and ancestor,leetcode:maximum-difference-between-node-and-ancestor,Medium,https://leetcode.com/problems/maximum-difference-between-node-and-ancestor
+patterns,Monotonic Stack / Queue,106,LCA of deepest leaves,leetcode:lowest-common-ancestor-of-deepest-leaves,Medium,https://leetcode.com/problems/lowest-common-ancestor-of-deepest-leaves
+patterns,Monotonic Stack / Queue,107,Kth Ancestor of a Tree Node,leetcode:kth-ancestor-of-a-tree-node,Medium,https://leetcode.com/problems/kth-ancestor-of-a-tree-node
+patterns,Monotonic Stack / Queue,108,Validate BST,leetcode:validate-binary-search-tree,Medium,https://leetcode.com/problems/validate-binary-search-tree
+patterns,Monotonic Stack / Queue,109,Range Sum of BST,leetcode:range-sum-of-bst,Medium,https://leetcode.com/problems/range-sum-of-bst
+patterns,Monotonic Stack / Queue,110,Minimum Absolute Difference in BST,leetcode:minimum-absolute-difference-in-bst,Medium,https://leetcode.com/problems/minimum-absolute-difference-in-bst
+patterns,Monotonic Stack / Queue,111,Insert into a BST,leetcode:insert-into-a-binary-search-tree,Medium,https://leetcode.com/problems/insert-into-a-binary-search-tree
+patterns,Monotonic Stack / Queue,112,LCA of BST,leetcode:lowest-common-ancestor-of-a-binary-search-tree,Medium,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree
+patterns,Monotonic Stack / Queue,113,House Robber ii,leetcode:house-robber-ii,Medium,https://leetcode.com/problems/house-robber-ii
+patterns,Monotonic Stack / Queue,114,Target Sum,leetcode:target-sum,Medium,https://leetcode.com/problems/target-sum
+patterns,Monotonic Stack / Queue,115,Partition Equal Subset Sum,leetcode:partition-equal-subset-sum,Medium,https://leetcode.com/problems/partition-equal-subset-sum
+patterns,Monotonic Stack / Queue,116,Ones and Zeroes,leetcode:ones-and-zeroes,Medium,https://leetcode.com/problems/ones-and-zeroes
+patterns,Monotonic Stack / Queue,117,Last Stone Weight ii,leetcode:last-stone-weight-ii,Medium,https://leetcode.com/problems/last-stone-weight-ii
+patterns,Monotonic Stack / Queue,118,Coin Change,leetcode:coin-change,Medium,https://leetcode.com/problems/coin-change
+patterns,Monotonic Stack / Queue,119,Coin Change II,leetcode:coin-change-ii,Medium,https://leetcode.com/problems/coin-change-ii
+patterns,Monotonic Stack / Queue,120,Perfect Squares,leetcode:perfect-squares,Medium,https://leetcode.com/problems/perfect-squares
+patterns,Monotonic Stack / Queue,121,Minimum Cost For Tickets,leetcode:minimum-cost-for-tickets,Medium,https://leetcode.com/problems/minimum-cost-for-tickets
+patterns,Monotonic Stack / Queue,122,Longest Increasing Subsequence,leetcode:longest-increasing-subsequence,Medium,https://leetcode.com/problems/longest-increasing-subsequence
+patterns,Monotonic Stack / Queue,123,Largest Divisible Subset,leetcode:largest-divisible-subset,Medium,https://leetcode.com/problems/largest-divisible-subset
+patterns,Monotonic Stack / Queue,124,Maximum Length of Pair Chain,leetcode:maximum-length-of-pair-chain,Medium,https://leetcode.com/problems/maximum-length-of-pair-chain
+patterns,Monotonic Stack / Queue,125,Number of LIS,leetcode:number-of-longest-increasing-subsequence,Medium,https://leetcode.com/problems/number-of-longest-increasing-subsequence
+patterns,Monotonic Stack / Queue,126,Longest String Chain,leetcode:longest-string-chain,Medium,https://leetcode.com/problems/longest-string-chain
+patterns,Monotonic Stack / Queue,127,Unique Paths ii,leetcode:unique-paths-ii,Medium,https://leetcode.com/problems/unique-paths-ii
+patterns,Monotonic Stack / Queue,128,Minimum Path Sum,leetcode:minimum-path-sum,Medium,https://leetcode.com/problems/minimum-path-sum
+patterns,Monotonic Stack / Queue,129,Triangle,leetcode:triangle,Medium,https://leetcode.com/problems/triangle
+patterns,Monotonic Stack / Queue,130,Minimum Falling Path Sum,leetcode:minimum-falling-path-sum,Medium,https://leetcode.com/problems/minimum-falling-path-sum
+patterns,Monotonic Stack / Queue,131,Maximal Square,leetcode:maximal-square,Medium,https://leetcode.com/problems/maximal-square
+patterns,Monotonic Stack / Queue,132,Cherry Pickup,leetcode:cherry-pickup,Medium,https://leetcode.com/problems/cherry-pickup
+patterns,Monotonic Stack / Queue,133,Dungeon Game: Dungeon Game,leetcode:dungeon-game,Medium,https://leetcode.com/problems/dungeon-game
+patterns,Monotonic Stack / Queue,134,Longest Common Subsequence,leetcode:longest-common-subsequence,Medium,https://leetcode.com/problems/longest-common-subsequence
+patterns,Monotonic Stack / Queue,135,Longest Palindromic Subsequence,leetcode:longest-palindromic-subsequence,Medium,https://leetcode.com/problems/longest-palindromic-subsequence
+patterns,Monotonic Stack / Queue,136,Palindromic Substrings,leetcode:palindromic-substrings,Medium,https://leetcode.com/problems/palindromic-substrings
+patterns,Monotonic Stack / Queue,137,Longest Palindromic Substrings,leetcode:longest-palindromic-substring,Medium,https://leetcode.com/problems/longest-palindromic-substring
+patterns,Monotonic Stack / Queue,138,Edit Distance,leetcode:edit-distance,Medium,https://leetcode.com/problems/edit-distance
+patterns,Monotonic Stack / Queue,139,Minimum ASCII Delete Sum for Two Strings,leetcode:minimum-ascii-delete-sum-for-two-strings,Medium,https://leetcode.com/problems/minimum-ascii-delete-sum-for-two-strings
+patterns,Monotonic Stack / Queue,140,Distinct Subsequences,leetcode:distinct-subsequences,Medium,https://leetcode.com/problems/distinct-subsequences
+patterns,Monotonic Stack / Queue,141,Shortest Common Supersequence,leetcode:shortest-common-supersequence,Medium,https://leetcode.com/problems/shortest-common-supersequence
+patterns,Monotonic Stack / Queue,142,Wildcard Matching,leetcode:wildcard-matching,Medium,https://leetcode.com/problems/wildcard-matching
+patterns,Monotonic Stack / Queue,143,Buy and Sell Stocks ii,leetcode:best-time-to-buy-and-sell-stock-ii,Medium,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii
+patterns,Monotonic Stack / Queue,144,Buy and Sell Stocks iii,leetcode:best-time-to-buy-and-sell-stock-iii,Medium,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii
+patterns,Monotonic Stack / Queue,145,Buy and Sell Stocks iv,leetcode:best-time-to-buy-and-sell-stock-iv,Medium,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv
+patterns,Monotonic Stack / Queue,146,Buy and Sell Stocks with Cooldown,leetcode:best-time-to-buy-and-sell-stock-with-cooldown,Medium,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown
+patterns,Monotonic Stack / Queue,147,Buy and Sell Stocks with Transaction fee,leetcode:best-time-to-buy-and-sell-stock-with-transaction-fee,Medium,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-transaction-fee
+patterns,Monotonic Stack / Queue,148,Partition array for Maximum Sum,leetcode:partition-array-for-maximum-sum,Medium,https://leetcode.com/problems/partition-array-for-maximum-sum
+patterns,Monotonic Stack / Queue,149,Burst Balloons,leetcode:burst-balloons,Medium,https://leetcode.com/problems/burst-balloons
+patterns,Monotonic Stack / Queue,150,Minimum Cost to Cut a Stick,leetcode:minimum-cost-to-cut-a-stick,Medium,https://leetcode.com/problems/minimum-cost-to-cut-a-stick
+patterns,Monotonic Stack / Queue,151,Palindrome Partitioning ii,leetcode:palindrome-partitioning-ii,Medium,https://leetcode.com/problems/palindrome-partitioning-ii
+patterns,Monotonic Stack / Queue,152,Course Schedule,leetcode:course-schedule,Medium,https://leetcode.com/problems/course-schedule
+patterns,Monotonic Stack / Queue,153,Course Schedule II,leetcode:course-schedule-ii,Medium,https://leetcode.com/problems/course-schedule-ii
+patterns,Monotonic Stack / Queue,154,Strange Printer ii,leetcode:strange-printer-ii,Medium,https://leetcode.com/problems/strange-printer-ii
+patterns,Monotonic Stack / Queue,155,Sequence Reconstruction,leetcode:sequence-reconstruction,Medium,https://leetcode.com/problems/sequence-reconstruction
+patterns,Monotonic Stack / Queue,156,Alien Dictionary,leetcode:alien-dictionary,Medium,https://leetcode.com/problems/alien-dictionary
+patterns,Monotonic Stack / Queue,157,Number of Operations to Make Network Connected,leetcode:number-of-operations-to-make-network-connected,Medium,https://leetcode.com/problems/number-of-operations-to-make-network-connected
+patterns,Monotonic Stack / Queue,158,Redundant Connection,leetcode:redundant-connection,Medium,https://leetcode.com/problems/redundant-connection
+patterns,Monotonic Stack / Queue,159,Accounts Merge,leetcode:accounts-merge,Medium,https://leetcode.com/problems/accounts-merge
+patterns,Monotonic Stack / Queue,160,Satisfiability of Equality Equations,leetcode:satisfiability-of-equality-equations,Medium,https://leetcode.com/problems/satisfiability-of-equality-equations
+patterns,Monotonic Stack / Queue,161,Kruskal's Algorithm: Minimum Cost to connect all Points,leetcode:min-cost-to-connect-all-points,Medium,https://leetcode.com/problems/min-cost-to-connect-all-points
+patterns,Monotonic Stack / Queue,162,Dijkstra's Algorithm: Cheapest Flights Within K Stops,leetcode:cheapest-flights-within-k-stops,Medium,https://leetcode.com/problems/cheapest-flights-within-k-stops
+patterns,Monotonic Stack / Queue,163,Floyd-Warshall: Find the City with Smallest Number of Neighbours at a Threshold Distance,leetcode:find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance,Medium,https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance
+patterns,Monotonic Stack / Queue,164,Bellman Ford: Network Delay time,leetcode:network-delay-time,Medium,https://leetcode.com/problems/network-delay-time
+patterns,Prefix Sum,165,Find the middle index in array,leetcode:find-the-middle-index-in-array,Medium,https://leetcode.com/problems/find-the-middle-index-in-array
+patterns,Prefix Sum,166,Product of array except self,leetcode:product-of-array-except-self,Medium,https://leetcode.com/problems/product-of-array-except-self
+patterns,Prefix Sum,167,Maximum product subarray,leetcode:maximum-product-subarray,Medium,https://leetcode.com/problems/maximum-product-subarray
+patterns,Prefix Sum,168,Number of ways to split array,leetcode:number-of-ways-to-split-array,Medium,https://leetcode.com/problems/number-of-ways-to-split-array
+patterns,Prefix Sum,169,Range Sum Query 2D,leetcode:range-sum-query-2d-immutable,Medium,https://leetcode.com/problems/range-sum-query-2d-immutable
+patterns,Bit Manipulation,170,Single Number ||,leetcode:single-number-ii,Medium,https://leetcode.com/problems/single-number-ii
+patterns,Bit Manipulation,171,Single Number III,leetcode:single-number-iii,Medium,https://leetcode.com/problems/single-number-iii
+patterns,Bit Manipulation,172,Find the Original array of Prefix XOR,leetcode:find-the-original-array-of-prefix-xor,Medium,https://leetcode.com/problems/find-the-original-array-of-prefix-xor
+patterns,Bit Manipulation,173,XOR Queries of a Subarray,leetcode:xor-queries-of-a-subarray,Medium,https://leetcode.com/problems/xor-queries-of-a-subarray
+patterns,Matrix Manipulation,174,Rotate Image,leetcode:rotate-image,Medium,https://leetcode.com/problems/rotate-image
+patterns,Matrix Manipulation,175,Spiral Matrix,leetcode:spiral-matrix,Medium,https://leetcode.com/problems/spiral-matrix
+patterns,Matrix Manipulation,176,Set Matrix Zeroes,leetcode:set-matrix-zeroes,Medium,https://leetcode.com/problems/set-matrix-zeroes
+patterns,Matrix Manipulation,177,Game of Life,leetcode:game-of-life,Medium,https://leetcode.com/problems/game-of-life
+patterns,Reversal of Linked List,178,Reverse Linked List,leetcode:reverse-linked-list,Medium,https://leetcode.com/problems/reverse-linked-list
+patterns,Reversal of Linked List,179,Reverse Nodes in k-Group,leetcode:reverse-nodes-in-k-group,Medium,https://leetcode.com/problems/reverse-nodes-in-k-group
+patterns,Reversal of Linked List,180,Swap Nodes in Pairs,leetcode:swap-nodes-in-pairs,Medium,https://leetcode.com/problems/swap-nodes-in-pairs
+patterns,Uncategorized,181,Design Twitter,leetcode:design-twitter,Medium,https://leetcode.com/problems/design-twitter
+patterns,Uncategorized,182,Design Browser History,leetcode:design-browser-history,Medium,https://leetcode.com/problems/design-browser-history
+patterns,Uncategorized,183,Design Circular Deque,leetcode:design-circular-deque,Medium,https://leetcode.com/problems/design-circular-deque
+patterns,Uncategorized,184,Snapshot Array,leetcode:snapshot-array,Medium,https://leetcode.com/problems/snapshot-array
+patterns,Uncategorized,185,LRU Cache,leetcode:lru-cache,Medium,https://leetcode.com/problems/lru-cache
+patterns,Uncategorized,186,LFU Cache,leetcode:lfu-cache,Medium,https://leetcode.com/problems/lfu-cache
+patterns,Uncategorized,187,Solved all Two Pointers problems in 100 days,guide:1,Reading,https://leetcode.com/discuss/study-guide/1688903/Solved-all-two-pointers-problems-in-100-days
+patterns,Uncategorized,188,Sliding Window Technique and Question Bank,guide:2,Reading,https://leetcode.com/discuss/study-guide/1773891/Sliding-Window-Technique-and-Question-Bank
+patterns,Uncategorized,189,C++ Maximum Sliding Window Cheatsheet Template!,guide:3,Reading,https://leetcode.com/problems/frequency-of-the-most-frequent-element/solutions/1175088/C++-Maximum-Sliding-Window-Cheatsheet-Template/
+patterns,Uncategorized,190,Greedy for Beginners: Problems & Sample Solutions,guide:4,Reading,https://leetcode.com/discuss/general-discussion/669996/greedy-for-beginners-problems-sample-solutions
+patterns,Uncategorized,191,Top Greedy Questions,guide:5,Reading,https://leetcode.com/discuss/interview-question/3972722/Top-Greedy-Questions-helpful-for-OA-and-Interviews
+patterns,Uncategorized,192,Become Master In Linked List,guide:6,Reading,https://leetcode.com/discuss/study-guide/1800120/become-master-in-linked-list
+patterns,Uncategorized,193,Tree Question Pattern | 2021 Placement,guide:7,Reading,https://leetcode.com/discuss/study-guide/1337373/Tree-question-pattern-oror2021-placement
+patterns,Uncategorized,194,Master Tree Patterns,guide:8,Reading,https://leetcode.com/discuss/study-guide/5020529/Master-Tree-Patterns/
+patterns,Uncategorized,195,5 Variations of Binary Search,guide:9,Reading,https://leetcode.com/discuss/interview-question/1322500/5-variations-of-Binary-search-(A-Self-Note)
+patterns,Uncategorized,196,Binary Search for Beginners: Problems & Patterns,guide:10,Reading,https://leetcode.com/discuss/general-discussion/691825/Binary-Search-for-Beginners-Problems-or-Patterns-or-Sample-solutions
+patterns,Uncategorized,197,Dynamic Programming Patterns,guide:11,Reading,https://leetcode.com/discuss/general-discussion/458695/Dynamic-Programming-Patterns
+patterns,Uncategorized,198,DP for Beginners: Problems & Patterns,guide:12,Reading,https://leetcode.com/discuss/general-discussion/662866/DP-for-Beginners-Problems-or-Patterns-or-Sample-Solutions
+patterns,Uncategorized,199,Graph For Beginners,guide:13,Reading,https://leetcode.com/discuss/general-discussion/655708/graph-for-beginners-problems-pattern-sample-solutions/
+patterns,Uncategorized,200,Become Master In Graph,guide:14,Reading,https://leetcode.com/discuss/study-guide/2360573/become-master-in-graph
+patterns,Uncategorized,201,Graph algorithms + problems to practice,guide:15,Reading,https://leetcode.com/discuss/study-guide/1326900/graph-algorithms-problems-to-practice
+patterns,Uncategorized,202,Bit Manipulation Problem solving,guide:16,Reading,https://leetcode.com/problems/sum-of-two-integers/solutions/84278/A-summary:-how-to-use-bit-manipulation-to-solve-problems-easily-and-efficiently/
+patterns,Uncategorized,203,All Types of Patterns for Bits Manipulations and How to use it,guide:17,Reading,https://leetcode.com/discuss/interview-question/3695233/all-types-of-patterns-for-bits-manipulations-and-how-to-use-it

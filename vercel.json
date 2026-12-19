@@ -1,0 +1,33 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "services",
+  "services": {
+    "web": {
+      "root": "practice/experience",
+      "framework": "sveltekit",
+      "installCommand": "npm ci",
+      "buildCommand": "npm run build:vercel",
+      "bindings": [
+        {
+          "type": "service",
+          "service": "gateway",
+          "format": "url",
+          "env": "REVISIT_GATEWAY_URL"
+        }
+      ]
+    },
+    "gateway": {
+      "root": "practice/service",
+      "framework": "go",
+      "entrypoint": "cmd/api/main.go"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "web"
+      }
+    }
+  ]
+}
