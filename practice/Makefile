@@ -66,7 +66,8 @@ vercel-check: check api
 	cd contracts && npm ci && npm audit --audit-level=low
 	node contracts/validate-vercel.mjs
 	cd experience && npm audit --audit-level=low && npm run build:vercel
-	node assurance/vercel.mjs
+	# Match the function runtime, which cannot require ES modules from CommonJS.
+	node --no-experimental-require-module assurance/vercel.mjs
 
 production-check: api
 	node ops/vercel-env.mjs

@@ -12,8 +12,27 @@ const meta = JSON.parse(readFileSync(resolve(root, ".vc-config.json")));
 assert.equal(meta.runtime, "nodejs24.x");
 const origin = "https://release-check.example";
 const paths = [];
+const problem = "11111111-1111-4111-8111-111111111111";
+const chapter = "22222222-2222-4222-8222-222222222222";
 const server = createServer((req, res) => {
   paths.push([req.method, req.url]);
+  if (req.url === "/binding/v1/exercises/" + problem || req.url === "/binding/v1/exercises/" + chapter) {
+    const design = req.url.endsWith(chapter);
+    res.writeHead(200, { "content-type": "application/json" });
+    res.end(JSON.stringify({
+      item: {
+        id: design ? chapter : problem, kind: design ? "design" : "coding",
+        title: design ? "Scaling a service" : "Two Sum", chapter: design ? 1 : 0,
+        difficulty: design ? "" : "Easy", topics: [], due: "", solved: false,
+      },
+      url: design ? "" : "https://leetcode.com/problems/two-sum/",
+      body: design ? "## Load balancing\n\n**Example**<script>unsafeExample()</script>" : "",
+      recommendations: [], importedNotes: [], note: "", noteVersion: 0,
+      progress: { version: 0, solved: false, streak: 0, due: "", last: "" },
+      today: "2026-12-19",
+    }));
+    return;
+  }
   if (req.url === "/binding/v1/figures/" + "a".repeat(64)) {
     res.writeHead(200, { "content-type": "image/png" });
     res.end(Buffer.from([137, 80, 78, 71]));
@@ -46,8 +65,21 @@ try {
   const image = await get("/figures/" + "a".repeat(64));
   assert.equal(image.status, 200);
   assert.equal((await image.arrayBuffer()).byteLength, 4);
-  assert.deepEqual(paths, [["GET", "/binding/v1/figures/" + "a".repeat(64)]]);
-  console.log("Verified Vercel function, public routes, private binding and security headers.");
+  const coding = await get("/practice/" + problem);
+  assert.equal(coding.status, 200);
+  assert.match(await coding.text(), /Open on LeetCode/);
+  const design = await get("/practice/" + chapter);
+  assert.equal(design.status, 200);
+  const reading = await design.text();
+  assert.match(reading, /<h2>Load balancing<\/h2>/);
+  assert.match(reading, /<strong>Example<\/strong>/);
+  assert.doesNotMatch(reading, /unsafeExample/);
+  assert.deepEqual(paths, [
+    ["GET", "/binding/v1/figures/" + "a".repeat(64)],
+    ["GET", "/binding/v1/exercises/" + problem],
+    ["GET", "/binding/v1/exercises/" + chapter],
+  ]);
+  console.log("Verified Vercel function, public routes, both detail pages, sanitized reading, private binding and security headers.");
 } finally {
   server.close();
 }
