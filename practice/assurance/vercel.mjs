@@ -37,8 +37,8 @@ try {
   const login = await get("/sign-in");
   assert.equal(login.status, 200);
   const html = await login.text();
-  assert.match(html, /Sign in to dsaconsole/);
-  assert.match(html, /<title>Sign in · dsaconsole<\/title>/);
+  assert.match(html, /Sign in to Dsaconsole/);
+  assert.match(html, /<title>Sign in · Dsaconsole<\/title>/);
   assert.match(login.headers.get("cache-control"), /no-store/);
   assert.match(login.headers.get("content-security-policy"), /frame-ancestors 'none'/);
   assert.equal(login.headers.get("set-cookie"), null);

@@ -1,1 +1,1 @@
-export const brandName = "dsaconsole";
+export const brandName = "Dsaconsole";

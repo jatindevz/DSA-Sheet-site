@@ -15,10 +15,10 @@ async function signIn(page: Page, email: string, path = "/sheets") {
   await page.goto(path);
   await page.getByRole("link", { name: "Sign in", exact: true }).click();
   await expect(
-    page.getByRole("banner").getByRole("link", { name: "dsaconsole", exact: true }),
+    page.getByRole("banner").getByRole("link", { name: "Dsaconsole", exact: true }),
   ).toHaveAttribute("href", "/");
   await expect(
-    page.getByRole("heading", { name: "Sign in to dsaconsole" }),
+    page.getByRole("heading", { name: "Sign in to Dsaconsole" }),
   ).toBeVisible();
   await page.getByLabel("Email address").fill(email);
   await page.getByRole("button", { name: "Email me a sign-in link" }).click();
