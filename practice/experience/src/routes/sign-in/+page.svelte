@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { brandName } from "#lib/design/brand.ts";
   import { page } from "$app/state";
   import { enhance } from "$app/forms";
   import ArrowRight from "@lucide/svelte/icons/arrow-right";
@@ -9,7 +10,7 @@
   let sending = $state(false);
 </script>
 
-<svelte:head><title>Sign in · Revisit</title></svelte:head>
+<svelte:head><title>Sign in · {brandName}</title></svelte:head>
 <div class="welcome">
   <section>
     <p class="eyebrow">Daily practice</p>
@@ -34,7 +35,7 @@
         class="text-link">Use another email or resend</a
       >
     {:else}
-      <h2>Sign in to Revisit</h2>
+      <h2>Sign in to {brandName}</h2>
       <p class="muted">
         Open the email link in this browser to sync across devices. Any guest
         progress, notes and reviews here will merge into your account.

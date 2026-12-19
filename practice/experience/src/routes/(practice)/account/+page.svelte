@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { brandName } from "#lib/design/brand.ts";
   import ArrowLeft from "@lucide/svelte/icons/arrow-left";
   import { tracks } from "#lib/areas/dates.ts";
   import { enhance } from "$app/forms";
@@ -15,7 +16,7 @@
   let saving = $state(false);
 </script>
 
-<svelte:head><title>Your plan · Revisit</title></svelte:head>
+<svelte:head><title>Your plan · {brandName}</title></svelte:head>
 <div class="narrow stack">
   <a class="text-link back" href="/today"><ArrowLeft size={18} />Today</a>
   <h1>Your daily plan</h1>

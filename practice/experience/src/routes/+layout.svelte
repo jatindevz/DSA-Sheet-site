@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { brandName } from "#lib/design/brand.ts";
   import "#lib/design/base.css";
   import { page } from "$app/state";
   import BookOpen from "@lucide/svelte/icons/book-open";
@@ -24,7 +25,7 @@
 <header>
   <div class="bar wrap">
     <a href="/" class="brand"
-      ><img src="/mark.svg" alt="" width="36" height="36" />Revisit</a
+      ><img src="/mark.svg" alt="" width="36" height="36" />{brandName}</a
     >
     <nav aria-label="Main">
       {#each links as link}

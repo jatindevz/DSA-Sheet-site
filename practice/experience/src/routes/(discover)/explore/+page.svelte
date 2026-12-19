@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { brandName } from "#lib/design/brand.ts";
   import { page } from "$app/state";
   import Search from "@lucide/svelte/icons/search";
   import ExerciseRow from "#lib/design/ExerciseRow.svelte";
@@ -13,7 +14,7 @@
   ];
 </script>
 
-<svelte:head><title>Explore · Revisit</title></svelte:head>
+<svelte:head><title>Explore · {brandName}</title></svelte:head>
 <div class="page-head">
   <h1>Explore</h1>
   <p>Find a coding problem or work through a system design chapter.</p>

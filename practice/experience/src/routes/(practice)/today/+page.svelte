@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { brandName } from "#lib/design/brand.ts";
   import {
     exerciseURL,
     sheetNames,
@@ -44,7 +45,7 @@
   );
 </script>
 
-<svelte:head><title>Today’s practice · Revisit</title></svelte:head>
+<svelte:head><title>Today’s practice · {brandName}</title></svelte:head>
 <section class="hero">
   <div>
     <div class="eyebrow">

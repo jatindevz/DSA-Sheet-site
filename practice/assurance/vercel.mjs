@@ -36,7 +36,9 @@ try {
   assert.equal(new URL(first.headers.get("location"), origin).pathname, "/sheets");
   const login = await get("/sign-in");
   assert.equal(login.status, 200);
-  assert.match(await login.text(), /Sign in to Revisit/);
+  const html = await login.text();
+  assert.match(html, /Sign in to dsaconsole/);
+  assert.match(html, /<title>Sign in · dsaconsole<\/title>/);
   assert.match(login.headers.get("cache-control"), /no-store/);
   assert.match(login.headers.get("content-security-policy"), /frame-ancestors 'none'/);
   assert.equal(login.headers.get("set-cookie"), null);

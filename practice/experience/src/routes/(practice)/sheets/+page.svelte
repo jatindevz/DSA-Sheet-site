@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { brandName } from "#lib/design/brand.ts";
   import BookOpen from "@lucide/svelte/icons/book-open";
   import Bookmark from "@lucide/svelte/icons/bookmark";
   import Layers from "@lucide/svelte/icons/layers";
@@ -30,7 +31,7 @@
 
 <svelte:head
   ><title
-    >{data.available ? data.sheet.name : "Practice sheets"} · Revisit</title
+    >{data.available ? data.sheet.name : "Practice sheets"} · {brandName}</title
   ></svelte:head
 >
 {#if data.available}

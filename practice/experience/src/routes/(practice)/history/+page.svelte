@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { brandName } from "#lib/design/brand.ts";
   import { page } from "$app/state";
   import { calendar } from "#lib/areas/dates.ts";
   import Pagination from "#lib/design/Pagination.svelte";
@@ -15,7 +16,7 @@
   };
 </script>
 
-<svelte:head><title>History · Revisit</title></svelte:head>
+<svelte:head><title>History · {brandName}</title></svelte:head>
 <div class="page-head">
   <h1>Practice history</h1>
   <p>Review your results and the dates scheduled after each session.</p>

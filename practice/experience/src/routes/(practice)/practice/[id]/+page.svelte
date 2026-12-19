@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { brandName } from "#lib/design/brand.ts";
   import { reviewDays } from "#lib/areas/agenda/intervals.ts";
   import Recommendations from "#lib/design/Recommendations.svelte";
   import { exerciseURL } from "#lib/areas/sheets/navigation.ts";
@@ -50,7 +51,7 @@
   });
 </script>
 
-<svelte:head><title>{data.item.title} · Revisit</title></svelte:head>
+<svelte:head><title>{data.item.title} · {brandName}</title></svelte:head>
 {#key data.item.id}
   <a class="text-link back" href={data.back}
     ><ArrowLeft size={17} />
