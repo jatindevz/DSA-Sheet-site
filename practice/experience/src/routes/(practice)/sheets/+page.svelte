@@ -1,4 +1,5 @@
 <script lang="ts">
+  import RowIcon from "#lib/design/RowIcon.svelte";
   import { brandName } from "#lib/design/brand.ts";
   import BookOpen from "@lucide/svelte/icons/book-open";
   import Bookmark from "@lucide/svelte/icons/bookmark";
@@ -8,9 +9,7 @@
   import ChevronRight from "@lucide/svelte/icons/chevron-right";
   import Check from "@lucide/svelte/icons/check";
   import Search from "@lucide/svelte/icons/search";
-  import NotebookPen from "@lucide/svelte/icons/notebook-pen";
   import Repeat2 from "@lucide/svelte/icons/repeat-2";
-  import Link2 from "@lucide/svelte/icons/link-2";
   import CalendarDays from "@lucide/svelte/icons/calendar-days";
   import { enhance } from "$app/forms";
   import { goto } from "$app/navigation";
@@ -263,7 +262,9 @@
               <a {href}>{row.title}</a>
               {#if data.topic === "*"}<small>{row.section}</small>{/if}
               {#if row.shared.length}<span class="shared"
-                  ><Link2 size={13} />{row.shared.join(" · ")}</span
+                  ><RowIcon name="shared" size={13} />{row.shared.join(
+                    " · ",
+                  )}</span
                 >{/if}
             </div>
             <span class={"badge level " + row.difficulty}>{row.difficulty}</span
@@ -284,7 +285,8 @@
               href={href + "#notes"}
               class="icon-button note"
               class:has-note={row.note}
-              aria-label={"Notes for " + row.title}><NotebookPen size={18} /></a
+              aria-label={"Notes for " + row.title}
+              ><RowIcon name="note" size={18} /></a
             >
           </div>
         {:else}

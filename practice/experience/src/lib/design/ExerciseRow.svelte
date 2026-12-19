@@ -1,8 +1,5 @@
 <script lang="ts">
-  import CodeXml from "@lucide/svelte/icons/code-xml";
-  import Network from "@lucide/svelte/icons/network";
-  import ChevronRight from "@lucide/svelte/icons/chevron-right";
-  import Repeat2 from "@lucide/svelte/icons/repeat-2";
+  import RowIcon from "#lib/design/RowIcon.svelte";
   import type { components } from "#lib/server/schema.d.ts";
   import { calendar } from "#lib/areas/dates.ts";
   let {
@@ -23,8 +20,9 @@
       >{String(index + 1).padStart(2, "0")}</span
     >{/if}
   {#if item.kind === "coding"}<span class="tile blue"
-      ><CodeXml size={23} /></span
-    >{:else}<span class="tile violet"><Network size={22} /></span>{/if}
+      ><RowIcon name="code" size={23} /></span
+    >{:else}<span class="tile violet"><RowIcon name="design" size={22} /></span
+    >{/if}
   <div class="title">
     <h3>{item.title}</h3>
     <div class="tags">
@@ -37,17 +35,19 @@
     </div>
   </div>
   {#if today}<span class="status" class:review={item.due !== ""}
-      >{#if item.due}<Repeat2 size={15} />{item.due < today
+      >{#if item.due}<RowIcon name="repeat" size={15} />{item.due < today
           ? "Due " + calendar(item.due)
           : item.solved
             ? "Review"
             : "Retry"}{:else}New{/if}</span
     >{/if}
-  <ChevronRight size={19} color="var(--muted)" strokeWidth={1.65} />
+  <RowIcon name="next" size={19} />
 </a>
 
 <style>
   .item {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 68px;
     display: flex;
     align-items: center;
     gap: 18px;
@@ -56,6 +56,9 @@
     min-height: 105px;
     padding: 18px 4px;
     border-bottom: 1px solid var(--line);
+  }
+  .item > :global(svg) {
+    color: var(--muted);
   }
   .item:hover h3 {
     color: var(--blue);

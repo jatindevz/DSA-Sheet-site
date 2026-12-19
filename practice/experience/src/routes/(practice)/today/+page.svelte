@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { navigating } from "$app/state";
   import { brandName } from "#lib/design/brand.ts";
   import {
     exerciseURL,
@@ -28,6 +29,9 @@
       (data.due ? (data.reviewQueue?.first ?? data.extra[0]) : null),
   );
   let fresh = $derived(data.fresh);
+  // Direct loads include the full native disclosure for no-JS users.
+  // A client-side visit can wait to mount hidden rows until the first open.
+  let backlogMounted = $state(navigating.from === null);
   let extraCount = $derived(data.due - data.planned.length);
   let extraLabel = $derived(
     extraCount + (extraCount === 1 ? " review" : " reviews"),
@@ -35,13 +39,11 @@
   let extraOffset = $derived(
     data.page === 1 ? data.planned.length : 25 * (data.page - 1),
   );
-  let week = $derived(
-    Array.from({ length: 7 }, (_, i) =>
-      shift(
-        data.today,
-        i - ((new Date(data.today + "T00:00:00Z").getUTCDay() + 6) % 7),
-      ),
-    ),
+  const mondayOffset = $derived(
+    (new Date(data.today + "T00:00:00Z").getUTCDay() + 6) % 7,
+  );
+  const week = $derived(
+    Array.from({ length: 7 }, (_, i) => shift(data.today, i - mondayOffset)),
   );
 </script>
 
@@ -70,7 +72,11 @@
           {/if}
         {/if}
       </p>
-      <a class="button" href={exerciseURL(firstDue.id, "/today")}>
+      <a
+        class="button"
+        data-sveltekit-preload-code="viewport"
+        href={exerciseURL(firstDue.id, "/today")}
+      >
         {data.planned.length ? "Start review" : "Review one more"}
         <ArrowRight size={19} />
       </a>
@@ -79,7 +85,10 @@
         {fresh.length} new {fresh.length === 1 ? "exercise" : "exercises"}
         {data.done ? "left" : "in your plan"}
       </p>
-      <a class="button" href={"/practice/" + fresh[0].id}
+      <a
+        class="button"
+        data-sveltekit-preload-code="viewport"
+        href={"/practice/" + fresh[0].id}
         >{data.done ? "Continue session" : "Start session"}
         <ArrowRight size={19} /></a
       >
@@ -120,21 +129,29 @@
         {/each}
         {#if extraCount > 0}
           {#key data.page}
-            <details class="backlog" open={data.expanded}>
+            <details
+              class="backlog"
+              open={data.expanded}
+              ontoggle={(event) => {
+                if (event.currentTarget.open) backlogMounted = true;
+              }}
+            >
               <summary>
                 <span class="show">View remaining {extraLabel}</span>
                 <span class="hide">Hide remaining {extraLabel}</span>
                 <ChevronDown size={18} />
               </summary>
-              {#each data.extra as item, i (item.id)}
-                <ExerciseRow
-                  {item}
-                  index={extraOffset + i}
-                  today={data.today}
-                  href={exerciseURL(item.id, "/today?page=" + data.page)}
-                />
-              {/each}
-              <Pagination current={data.page} total={data.due} />
+              {#if data.expanded || backlogMounted}
+                {#each data.extra as item, i (item.id)}
+                  <ExerciseRow
+                    {item}
+                    index={extraOffset + i}
+                    today={data.today}
+                    href={exerciseURL(item.id, "/today?page=" + data.page)}
+                  />
+                {/each}
+                <Pagination current={data.page} total={data.due} />
+              {/if}
             </details>
           {/key}
         {/if}
@@ -184,8 +201,10 @@
     <aside class="panel">
       <div class="between">
         <h2>Daily plan</h2>
-        <a href="/account" class="text-link small"
-          ><SlidersHorizontal size={16} /> Edit plan</a
+        <a
+          href="/account"
+          data-sveltekit-preload-code="viewport"
+          class="text-link small"><SlidersHorizontal size={16} /> Edit plan</a
         >
       </div>
       <div class="between progress">
@@ -199,13 +218,14 @@
       <div class="week">
         {#each week as day}
           {@const active = data.active.includes(day)}
+          {@const label = calendar(day)}
           <div
             class:now={day === data.today}
             class:active
-            title={calendar(day) + (active ? " · Practiced" : "")}
+            title={label + (active ? " · Practiced" : "")}
           >
             <span>{calendar(day, { weekday: "narrow" })}</span><b
-              aria-label={calendar(day) + (active ? " practiced" : "")}
+              aria-label={label + (active ? " practiced" : "")}
               >{#if active}<Check size={15} />{:else}{+day.slice(-2)}{/if}</b
             >
           </div>

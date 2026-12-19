@@ -1,9 +1,9 @@
 <script lang="ts">
+  import RowIcon from "#lib/design/RowIcon.svelte";
   import { brandName } from "#lib/design/brand.ts";
   import { page } from "$app/state";
   import { calendar } from "#lib/areas/dates.ts";
   import Pagination from "#lib/design/Pagination.svelte";
-  import ChevronRight from "@lucide/svelte/icons/chevron-right";
   import type { PageProps } from "./$types";
   let { data }: PageProps = $props();
   const labels: Record<string, string> = {
@@ -14,6 +14,7 @@
     unaided: "Unaided",
     restart: "Restarted",
   };
+  const returnTo = $derived(encodeURIComponent("/history" + page.url.search));
 </script>
 
 <svelte:head><title>History · {brandName}</title></svelte:head>
@@ -28,13 +29,7 @@
 </div>
 <h2>Activity</h2>
 {#each data.events as entry}
-  <a
-    class="entry"
-    href={"/practice/" +
-      entry.id +
-      "?from=" +
-      encodeURIComponent("/history" + page.url.search)}
-  >
+  <a class="entry" href={"/practice/" + entry.id + "?from=" + returnTo}>
     <span class="muted small"
       >{calendar(entry.day, {
         day: "numeric",
@@ -52,7 +47,7 @@
     >
     <span class="muted small"
       >{entry.due ? "Next " + calendar(entry.due) : "In maintenance"}</span
-    ><ChevronRight size={17} />
+    ><RowIcon name="next" size={17} />
   </a>
 {:else}
   <section class="empty">
@@ -86,6 +81,8 @@
     padding-bottom: 14px;
   }
   .entry {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 30px;
     grid-template-columns: 105px 1fr 105px 120px auto;
     border-bottom: 1px solid var(--line);
     padding: 22px 0;
@@ -100,6 +97,7 @@
   }
   @media (max-width: 680px) {
     .entry {
+      contain-intrinsic-block-size: auto 66px;
       grid-template-columns: 1fr auto;
       gap: 8px;
     }

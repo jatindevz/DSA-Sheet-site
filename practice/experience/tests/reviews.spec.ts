@@ -213,11 +213,15 @@ test("a goal of three keeps seventeen of twenty reviews optional as the plan is 
 }) => {
   test.setTimeout(210000);
   await seedReviews(page, 20, "3");
+  await page.goto("/sheets");
+  await page.waitForLoadState("networkidle");
+  await page.locator('header nav a[href="/today"]').click();
   const visible = page.locator(".session .item:visible");
   const more = page.getByText("View remaining 17 reviews", { exact: true });
   const summary = page.locator(".backlog summary");
   await expect(visible).toHaveCount(3);
   await expect(more).toBeVisible();
+  await expect(page.locator(".backlog .item")).toHaveCount(0);
   await expect(page.locator("#new-practice")).toHaveCount(0);
   await expect(page.locator("#due .count")).toHaveText("3");
   await expect(page.locator('nav a[href="/today"] .due')).toHaveText("20");

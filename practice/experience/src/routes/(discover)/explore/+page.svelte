@@ -12,6 +12,7 @@
     ["coding", "Coding"],
     ["design", "System design"],
   ];
+  const returnTo = $derived(encodeURIComponent("/explore" + page.url.search));
 </script>
 
 <svelte:head><title>Explore · {brandName}</title></svelte:head>
@@ -78,13 +79,7 @@
     >{/if}
 </div>
 {#each data.items as item (item.id)}
-  <ExerciseRow
-    {item}
-    href={"/practice/" +
-      item.id +
-      "?from=" +
-      encodeURIComponent("/explore" + page.url.search)}
-  />
+  <ExerciseRow {item} href={"/practice/" + item.id + "?from=" + returnTo} />
 {:else}
   <div class="empty">
     <h2>No exercises found</h2>

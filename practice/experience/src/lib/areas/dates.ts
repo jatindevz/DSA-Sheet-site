@@ -1,12 +1,22 @@
+// Formatters are independent of the learner. Only the fixed display formats
+// used in the UI are stored here, never a date or a learner's settings.
+const formats = new Map<string, Intl.DateTimeFormat>();
+
 export function calendar(
   day: string,
   options: Intl.DateTimeFormatOptions = { month: "short", day: "numeric" },
 ) {
   if (!day) return "";
-  return new Date(day + "T12:00:00Z").toLocaleDateString("en-US", {
-    ...options,
-    timeZone: "UTC",
-  });
+  const key = JSON.stringify(options);
+  let formatter = formats.get(key);
+  if (!formatter) {
+    formatter = new Intl.DateTimeFormat("en-US", {
+      ...options,
+      timeZone: "UTC",
+    });
+    formats.set(key, formatter);
+  }
+  return formatter.format(new Date(day + "T12:00:00Z"));
 }
 export function shift(day: string, offset: number) {
   const d = new Date(day + "T12:00:00Z");

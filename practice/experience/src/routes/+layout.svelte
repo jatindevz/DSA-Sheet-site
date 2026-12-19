@@ -1,6 +1,7 @@
 <script lang="ts">
   import { brandName } from "#lib/design/brand.ts";
   import "#lib/design/base.css";
+  import RowIcons from "#lib/design/RowIcons.svelte";
   import { page } from "$app/state";
   import BookOpen from "@lucide/svelte/icons/book-open";
   import CalendarDays from "@lucide/svelte/icons/calendar-days";
@@ -22,12 +23,17 @@
 </script>
 
 <a class="skip" href="#content">Skip to content</a>
+<RowIcons />
 <header>
   <div class="bar wrap">
     <a href="/" class="brand"
       ><img src="/mark.svg" alt="" width="36" height="36" />{brandName}</a
     >
-    <nav aria-label="Main">
+    <nav
+      aria-label="Main"
+      data-sveltekit-preload-code="viewport"
+      data-sveltekit-preload-data="hover"
+    >
       {#each links as link}
         {@const due = link.href === "/today" ? (data.reviewQueue?.due ?? 0) : 0}
         <a
@@ -47,6 +53,7 @@
     {#if data.member || data.local}<a
         class="account"
         href="/account"
+        data-sveltekit-preload-data="hover"
         aria-label="Account and practice plan"
         ><span>{data.local ? "L" : "R"}</span><ChevronDown size={16} /></a
       >
@@ -61,7 +68,9 @@
     {/if}
   </div>
 </header>
-<main id="content" class="wrap">{@render children()}</main>
+<main id="content" class="wrap" data-sveltekit-preload-data="hover">
+  {@render children()}
+</main>
 
 <style>
   .skip {
