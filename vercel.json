@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
     "web": {
-      "root": "practice/experience",
+      "root": "apps/web",
       "framework": "sveltekit",
       "installCommand": "npm ci",
       "buildCommand": "npm run build:vercel",
@@ -16,7 +16,7 @@
       ]
     },
     "gateway": {
-      "root": "practice/service",
+      "root": "apps/api",
       "framework": "go",
       "entrypoint": "cmd/api/main.go"
     }

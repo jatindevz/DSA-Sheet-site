@@ -1,62 +1,39 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Local credentials, catalog sources and private developer tooling
+.env*
+*.pem
+*.key
+*.p12
+.local/
+**/supabase/.temp/
+.vercel/
+local-*
+/codejeet/
 
-# dependencies
-node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
+# Dependencies and build output
+node_modules/
+.svelte-kit/
+build/
+*.tsbuildinfo
+/apps/api/api
+/apps/api/catalog
+/apps/api/setup
 
-# testing
-/coverage
+# Tests, logs and editor files
+coverage/
+test-results/
+playwright-report/
+*.log
+*.log.*
+.DS_Store
+.claude/
+.z-ai-config
+/skills/
+/prompt
 
-# next.js
+# Older local checkouts
 /.next/
 /out/
-
-# production
-/build
-
-# misc
-.DS_Store
-*.pem
-
-# debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
-
-# env files (can opt-in for committing if needed)
-.env*
-.env
-.env.local
-
-# vercel
-.vercel
-
-
-# typescript
-*.tsbuildinfo
 next-env.d.ts
-local-*
-.claude
-.z-ai-config
-*.log
-dev.log
-dev.out.log
-test
-prompt
-
-server.log
-# Skills directory
-/skills/
-
-# Reference-only checkout. Revisit deploys from practice/.
-/codejeet/
-/practice/.local/
-**/.env.*
-**/supabase/.temp/
+/.pnp
+.pnp.*
+.yarn/

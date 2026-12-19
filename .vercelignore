@@ -1,4 +1,7 @@
 codejeet/
+.local/
+.env
+.env.*
 **/.env
 **/.env.*
 **/.local/
@@ -11,9 +14,9 @@ codejeet/
 **/*.log
 **/supabase/.temp/
 local-*/
-practice/ops/
-practice/database/
-practice/assurance/
-practice/experience/auth-tests/
-practice/experience/tests/
+ops/
+database/
+scripts/
+apps/web/auth-tests/
+apps/web/tests/
 docs/
