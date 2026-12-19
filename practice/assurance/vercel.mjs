@@ -2,12 +2,18 @@
 // negative routing cases. No hosted credentials or remote database needed.
 import assert from "node:assert/strict";
 import { createServer } from "node:http";
-import { readFileSync } from "node:fs";
+import { cpSync, mkdtempSync, readFileSync, realpathSync, rmSync } from "node:fs";
 import { once } from "node:events";
+import { tmpdir } from "node:os";
 import { resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const root = fileURLToPath(new URL("../experience/.vercel/output/functions/index.func/", import.meta.url));
+// Running inside the checkout lets Node silently resolve missing dependencies
+// from experience/node_modules. Only the function's own files ship to Vercel.
+const packaged = fileURLToPath(new URL("../experience/.vercel/output/functions/index.func/", import.meta.url));
+const root = mkdtempSync(resolve(tmpdir(), "dsaconsole-function-"));
+process.on("exit", () => rmSync(root, { recursive: true, force: true }));
+cpSync(realpathSync(packaged), root, { recursive: true, dereference: true });
 const meta = JSON.parse(readFileSync(resolve(root, ".vc-config.json")));
 assert.equal(meta.runtime, "nodejs24.x");
 const origin = "https://release-check.example";
