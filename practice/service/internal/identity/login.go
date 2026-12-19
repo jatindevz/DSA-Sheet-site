@@ -109,23 +109,50 @@ func NewGuest(ctx context.Context, tx pgx.Tx) (string, error) {
 	return (Principal{issuer: "guest", subject: token()}).NewSession(ctx, tx, "")
 }
 
+func (p *Provider) sessionIssuer(guest bool) string {
+	if guest {
+		return "guest"
+	}
+	if p.Local {
+		return "local"
+	}
+	return p.issuer
+}
+
+const validSession = `s.digest=$1 AND s.owner_id=a.id AND a.issuer=$2
+ AND (CASE WHEN a.issuer='guest' THEN s.created > now()-interval '90 days'
+ ELSE s.seen > now()-interval '7 days' AND s.created > now()-interval '30 days' END)`
+
+// Concurrent reads can share a session. KEY SHARE still orders them against
+// sign-out and guest retirement. Scope RLS in the same statement as validation.
+func (p *Provider) ReadSession(ctx context.Context, tx pgx.Tx, secret string, guest bool) (string, error) {
+	if len(secret) != 43 {
+		return "", pgx.ErrNoRows
+	}
+	key := sha256.Sum256([]byte(secret))
+	var id string
+	err := tx.QueryRow(ctx, `SELECT set_config('app.owner',s.owner_id::text,true)
+ FROM sessions s JOIN accounts a ON a.id=s.owner_id WHERE `+validSession+
+		" FOR KEY SHARE OF s", key[:], p.sessionIssuer(guest)).Scan(&id)
+	return id, err
+}
+
+// Delay the exclusive update until just before commit. Concurrent reads can
+// finish out of order, so never move the idle-expiry clock backwards.
+func TouchSession(ctx context.Context, tx pgx.Tx, secret string) error {
+	key := sha256.Sum256([]byte(secret))
+	_, err := tx.Exec(ctx, "UPDATE sessions SET seen=now() WHERE digest=$1 AND seen<now()", key[:])
+	return err
+}
+
 func (p *Provider) Session(ctx context.Context, tx pgx.Tx, secret string, logout, guest bool) (string, error) {
 	if len(secret) != 43 {
 		return "", pgx.ErrNoRows
 	}
 	key := sha256.Sum256([]byte(secret))
 	var id string
-	issuer := p.issuer
-	if guest {
-		issuer = "guest"
-	} else if p.Local {
-		issuer = "local"
-	}
-	q := `UPDATE sessions s SET seen=now() FROM accounts a
- WHERE s.digest=$1 AND s.owner_id=a.id AND a.issuer=$2
- AND (CASE WHEN a.issuer='guest' THEN s.created > now()-interval '90 days'
- ELSE s.seen > now()-interval '7 days' AND s.created > now()-interval '30 days' END)
- RETURNING s.owner_id::text`
+	issuer := p.sessionIssuer(guest)
+	q := `UPDATE sessions s SET seen=greatest(s.seen,now()) FROM accounts a WHERE ` + validSession + ` RETURNING s.owner_id::text`
 	if logout {
 		q = "DELETE FROM sessions s USING accounts a WHERE s.digest=$1 AND s.owner_id=a.id AND a.issuer=$2 RETURNING s.owner_id::text"
 	}

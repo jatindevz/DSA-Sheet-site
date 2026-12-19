@@ -79,7 +79,11 @@ export const load: PageServerLoad = async ({ locals, url }) => {
 export const actions: Actions = {
   follow: async ({ request, locals }) => {
     const f = await request.formData();
-    const { plan } = read(await locals.api.GET("/v1/me/agenda"));
+    const { plan } = read(
+      await locals.api.GET("/v1/me/sheets", {
+        params: { query: { summary: true } },
+      }),
+    );
     const result = await locals.api.PUT("/v1/me/plan", {
       body: {
         ...plan,

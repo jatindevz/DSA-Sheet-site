@@ -3,6 +3,7 @@ import createClient from "openapi-fetch";
 import type { components, paths } from "./schema";
 import { env } from "node:process";
 import { building } from "$app/env";
+import { publicJSON, publicRead } from "./public-reads";
 
 export const supabase = env.AUTH_MODE === "supabase";
 const test = supabase && env.APP_ORIGIN === "http://127.0.0.1:5175";
@@ -101,6 +102,9 @@ export function practiceClient(cookies: Cookies, url: URL) {
       const guest = !local && !account;
       const name = guest ? guestCookie : cookie;
       let token = cookies.get(name);
+      if (publicRead(request, baseUrl, !!token)) {
+        return publicJSON(request.url, gatewayFetch);
+      }
       if (!token && request.method !== "GET") {
         starting ??= begin();
         token = await starting;

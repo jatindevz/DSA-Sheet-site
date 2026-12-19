@@ -6,6 +6,3 @@ SELECT png FROM figures WHERE digest=$1;
 
 -- name: Companies :many
 SELECT DISTINCT company FROM observations ORDER BY company;
-
--- name: Content :one
-SELECT body, url FROM exercises WHERE id=$1 AND active;

@@ -13,7 +13,7 @@ import type { Actions, PageServerLoad } from "./$types";
 
 export const load: PageServerLoad = async ({ locals, url, cookies }) => {
   const [library, facets, session] = await Promise.all([
-    locals.api.GET("/v1/me/sheets"),
+    locals.api.GET("/v1/me/sheets", { params: { query: { summary: true } } }),
     locals.api.GET("/v1/facets"),
     supabase && locals.member
       ? gatewayFetch(baseUrl + "/session", {

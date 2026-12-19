@@ -5,7 +5,6 @@ import (
 	"errors"
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgtype"
-	"practice.local/service/internal/library/catalogdb"
 	"slices"
 	"strings"
 	"time"
@@ -34,13 +33,18 @@ type Plan struct {
 	Zone       string `json:"zone"`
 }
 
-func (s Store) Plan() (Plan, time.Time, error) {
+func (s Store) plan(lock bool) (Plan, time.Time, error) {
 	// Public reads have no owner context. Forced row-level security hides
 	// every learner's results, while the catalog and initial plan stay usable.
 	p := Plan{Track: "mixed", Daily: 3, Zone: "Asia/Kolkata"}
 	if s.Owner != "" {
-		err := s.Tx.QueryRow(s.Ctx, "SELECT track,topic,difficulty,daily,zone,coalesce(sheet,'') FROM plans WHERE owner_id=$1 FOR UPDATE", s.Owner).Scan(&p.Track, &p.Topic, &p.Difficulty, &p.Daily, &p.Zone, &p.Sheet)
-		if err != nil {
+		q := "SELECT track,topic,difficulty,daily,zone,coalesce(sheet,'') FROM plans WHERE owner_id=$1"
+		if lock {
+			q += " FOR UPDATE"
+		}
+		err := s.Tx.QueryRow(s.Ctx, q, s.Owner).Scan(&p.Track, &p.Topic, &p.Difficulty, &p.Daily, &p.Zone, &p.Sheet)
+		// A first-time learner has no stored plan until the first write.
+		if err != nil && (lock || !errors.Is(err, pgx.ErrNoRows)) {
 			return p, time.Time{}, err
 		}
 	}
@@ -100,6 +104,26 @@ func (s Store) items(sql string, args ...any) ([]Item, error) {
 	}
 	return pgx.CollectRows(rows, pgx.RowToStructByPos[Item])
 }
+
+// Fetch the summary and ordered page in one network round trip. Always
+// consume both results before the transaction can be reused.
+func pageRows[T any](s Store, batch *pgx.Batch, totals ...any) ([]T, error) {
+	results := s.Tx.SendBatch(s.Ctx, batch)
+	defer results.Close()
+	if err := results.QueryRow().Scan(totals...); err != nil {
+		return nil, err
+	}
+	rows, err := results.Query()
+	if err != nil {
+		return nil, err
+	}
+	page, err := pgx.CollectRows(rows, pgx.RowToStructByPos[T])
+	if err != nil {
+		return nil, err
+	}
+	return page, results.Close()
+}
+
 func (s Store) Explore(q, kind, topic, level, company string, page int) (any, error) {
 	if len(q) > 250 || page < 1 || page > 10000 {
 		return nil, Fault{422, "Invalid search or page number."}
@@ -109,53 +133,57 @@ func (s Store) Explore(q, kind, topic, level, company string, page int) (any, er
  AND ($2='' OR e.kind=$2) AND ($3='' OR $3=ANY(e.topics)) AND ($4='' OR e.difficulty=$4)
  AND ($5='' OR EXISTS(SELECT 1 FROM observations o WHERE o.company=$5 AND o.item=e.id)) `
 	var total int
-	err := s.Tx.QueryRow(s.Ctx, "SELECT count(*)"+join+filter, args...).Scan(&total)
-	if err != nil {
-		return nil, err
-	}
-	items, err := s.items(filter+"ORDER BY e.kind,e.chapter,e.priority DESC,e.title,e.id LIMIT 25 OFFSET $6", append(args, 25*(page-1))...)
+	// Counts do not depend on progress. Batch the page and count even for empty pages.
+	batch := &pgx.Batch{}
+	batch.Queue("SELECT count(*) FROM exercises e WHERE e.active "+filter, args...)
+	batch.Queue("SELECT "+cols+join+filter+"ORDER BY e.kind,e.chapter,e.priority DESC,e.title,e.id LIMIT 25 OFFSET $6", append(args, 25*(page-1))...)
+	items, err := pageRows[Item](s, batch, &total)
 	return map[string]any{"total": total, "items": items}, err
 }
 func (s Store) Agenda() (any, error) {
-	p, now, err := s.Plan()
+	p, now, err := s.plan(false)
 	if err != nil {
 		return nil, err
 	}
 	today := now.Format(Date)
 	var done, due int
 	var next string
-	err = s.Tx.QueryRow(s.Ctx, `SELECT (SELECT count(DISTINCT item) FROM attempts WHERE day=$1::text::date),
- count(*) FILTER(WHERE due<=$1::text::date),coalesce(min(due) FILTER(WHERE due>$1::text::date)::text,'')
- FROM practice_state JOIN exercises ON item=id WHERE active`, today).Scan(&done, &due, &next)
-	if err != nil {
-		return nil, err
-	}
-	rows, err := s.Tx.Query(s.Ctx, `SELECT DISTINCT day::text FROM attempts WHERE day BETWEEN $1::text::date-6 AND $1::text::date ORDER BY 1`, today)
-	if err != nil {
-		return nil, err
-	}
-	active, err := pgx.CollectRows(rows, pgx.RowTo[string])
-	if err != nil {
-		return nil, err
+	active := []string{}
+	if s.Owner != "" {
+		err = s.Tx.QueryRow(s.Ctx, `SELECT (SELECT count(DISTINCT item) FROM attempts WHERE day=$1::text::date),
+ count(*) FILTER(WHERE due<=$1::text::date),coalesce(min(due) FILTER(WHERE due>$1::text::date)::text,''),
+ ARRAY(SELECT DISTINCT day::text FROM attempts WHERE day BETWEEN $1::text::date-6 AND $1::text::date ORDER BY 1)
+ FROM practice_state JOIN exercises ON item=id WHERE active`, today).Scan(&done, &due, &next, &active)
+		if err != nil {
+			return nil, err
+		}
 	}
 	left := max(0, p.Daily-done)
-	queue, err := s.items(" AND p.due<=$1::text::date ORDER BY p.due,e.title,e.id LIMIT $2", today, left)
-	if err != nil {
-		return nil, err
+	queue := []Item{}
+	if due > 0 && left > 0 {
+		queue, err = s.items(" AND p.due<=$1::text::date ORDER BY p.due,e.title,e.id LIMIT $2", today, left)
+		if err != nil {
+			return nil, err
+		}
 	}
 	if n := left - len(queue); n > 0 {
 		// Alternate one design chapter with every two coding problems, filling
 		// gaps from either track. Filters never hide an existing review.
-		coding, err := s.newCoding(p, n)
+		var coding, design []Item
+		if p.Track != "design" {
+			coding, err = s.newCoding(p, n)
+		}
 		if err != nil {
 			return nil, err
 		}
-		design, err := s.items(" AND e.kind='design' AND $1!='coding' AND p.item IS NULL ORDER BY chapter,e.id LIMIT $2", p.Track, n)
+		if p.Track != "coding" {
+			design, err = s.items(" AND e.kind='design' AND p.item IS NULL ORDER BY chapter,e.id LIMIT $1", n)
+		}
 		if err != nil {
 			return nil, err
 		}
 		var prior, codeToday, designToday int
-		if p.Track == "mixed" {
+		if p.Track == "mixed" && s.Owner != "" {
 			err = s.Tx.QueryRow(s.Ctx, `SELECT count(*) FILTER(WHERE day<$1::text::date),
 			count(*) FILTER(WHERE day=$1::text::date AND kind='coding'),
 			count(*) FILTER(WHERE day=$1::text::date AND kind='design')
@@ -198,41 +226,37 @@ func (s Store) Detail(id string) (any, error) {
 	if key.Scan(id) != nil {
 		return nil, pgx.ErrNoRows
 	}
-	it, err := s.items(" AND e.id=$1", key)
-	if err != nil {
-		return nil, err
-	}
-	if len(it) == 0 {
-		return nil, pgx.ErrNoRows
-	}
-	content, err := catalogdb.New(s.Tx).Content(s.Ctx, key)
-	if err != nil {
-		return nil, err
-	}
-	p, err := s.progress(id)
-	if err != nil {
-		return nil, err
-	}
-	var note string
-	imported := []string{}
+	// A single snapshot keeps the exercise, progress and notes consistent.
+	// Both private joins remain under the transaction's forced owner RLS.
+	var it Item
+	var p Progress
+	var body, url, note string
+	var imported []string
 	var version int
-	err = s.Tx.QueryRow(s.Ctx, "SELECT body,version,imported_notes FROM annotations WHERE item=$1", key).Scan(&note, &version, &imported)
-	if err != nil && !errors.Is(err, pgx.ErrNoRows) {
+	err := s.Tx.QueryRow(s.Ctx, `SELECT `+cols+`,e.body,e.url,coalesce(p.version,0),
+ coalesce(p.streak,0),coalesce(p.last_day::text,''),coalesce(n.body,''),
+ coalesce(n.version,0),coalesce(n.imported_notes,'{}'::text[])
+ FROM exercises e LEFT JOIN practice_state p ON p.item=e.id
+ LEFT JOIN annotations n ON n.item=e.id WHERE e.active AND e.id=$1`, key).Scan(
+		&it.ID, &it.Title, &it.Kind, &it.Difficulty, &it.Topics, &it.Chapter, &it.Due, &it.Solved,
+		&body, &url, &p.Version, &p.Streak, &p.Last, &note, &version, &imported)
+	if err != nil {
 		return nil, err
 	}
+	p.Due, p.Solved = it.Due, it.Solved
 	today := ""
 	if s.Owner != "" {
-		_, now, err := s.Plan()
+		_, now, err := s.plan(false)
 		if err != nil {
 			return nil, err
 		}
 		today = now.Format(Date)
 	}
-	suggestions, err := s.recommendations(it[0])
+	suggestions, err := s.recommendations(it)
 	if err != nil {
 		return nil, err
 	}
-	return map[string]any{"item": it[0], "recommendations": suggestions, "body": content.Body, "url": content.Url, "progress": p, "note": note, "importedNotes": imported, "noteVersion": version, "today": today}, nil
+	return map[string]any{"item": it, "recommendations": suggestions, "body": body, "url": url, "progress": p, "note": note, "importedNotes": imported, "noteVersion": version, "today": today}, nil
 }
 
 type Note struct {
@@ -271,7 +295,7 @@ func (s Store) Record(r Result, review bool) (any, error) {
 	if key.Scan(r.ID) != nil || key.Scan(r.Request) != nil || r.Version < 0 || review != slices.Contains([]string{"again", "help", "unaided"}, r.Outcome) {
 		return nil, Fault{422, "Invalid practice submission."}
 	}
-	plan, now, err := s.Plan()
+	plan, now, err := s.plan(true)
 	if err != nil {
 		return nil, err
 	}
@@ -330,14 +354,13 @@ func (s Store) History(page int) (any, error) {
 		return nil, Fault{422, "Invalid page."}
 	}
 	var solved, reviews, unaided, total int
-	err := s.Tx.QueryRow(s.Ctx, `SELECT count(DISTINCT item) FILTER(WHERE outcome='solved'),count(*) FILTER(WHERE outcome IN ('again','help','unaided')),count(*) FILTER(WHERE outcome='unaided'),count(*) FROM attempts`).Scan(&solved, &reviews, &unaided, &total)
-	if err != nil {
-		return nil, err
+	events := []Event{}
+	var err error
+	if s.Owner != "" {
+		batch := &pgx.Batch{}
+		batch.Queue(`SELECT count(DISTINCT item) FILTER(WHERE outcome='solved'),count(*) FILTER(WHERE outcome IN ('again','help','unaided')),count(*) FILTER(WHERE outcome='unaided'),count(*) FROM attempts`)
+		batch.Queue(`SELECT item::text,title,kind,day::text,outcome,coalesce(next_due::text,'') FROM attempts JOIN exercises ON id=item ORDER BY at_time DESC,request_id LIMIT 25 OFFSET $1`, (page-1)*25)
+		events, err = pageRows[Event](s, batch, &solved, &reviews, &unaided, &total)
 	}
-	rows, err := s.Tx.Query(s.Ctx, `SELECT item::text,title,kind,day::text,outcome,coalesce(next_due::text,'') FROM attempts JOIN exercises ON id=item ORDER BY at_time DESC,request_id LIMIT 25 OFFSET $1`, (page-1)*25)
-	if err != nil {
-		return nil, err
-	}
-	events, err := pgx.CollectRows(rows, pgx.RowToStructByPos[Event])
 	return map[string]any{"events": events, "solved": solved, "reviews": reviews, "unaided": unaided, "total": total}, err
 }

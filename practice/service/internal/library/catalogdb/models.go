@@ -9,16 +9,18 @@ import (
 )
 
 type Account struct {
-	ID      pgtype.UUID
-	Issuer  string
-	Subject string
+	ID             pgtype.UUID
+	Issuer         string
+	Subject        string
+	SupabaseUserID pgtype.UUID
 }
 
 type Annotation struct {
-	OwnerID pgtype.UUID
-	Item    pgtype.UUID
-	Version int32
-	Body    string
+	OwnerID       pgtype.UUID
+	Item          pgtype.UUID
+	Version       int32
+	Body          string
+	ImportedNotes []string
 }
 
 type Attempt struct {
@@ -106,8 +108,9 @@ type PracticeState struct {
 }
 
 type Session struct {
-	Digest  []byte
-	OwnerID pgtype.UUID
-	Created pgtype.Timestamptz
-	Seen    pgtype.Timestamptz
+	Digest     []byte
+	OwnerID    pgtype.UUID
+	Created    pgtype.Timestamptz
+	Seen       pgtype.Timestamptz
+	LoginEmail pgtype.Text
 }

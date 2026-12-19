@@ -18,12 +18,14 @@ const meta = JSON.parse(readFileSync(resolve(root, ".vc-config.json")));
 assert.equal(meta.runtime, "nodejs24.x");
 const origin = "https://release-check.example";
 const paths = [];
+const detailAuth = [];
 const problem = "11111111-1111-4111-8111-111111111111";
 const chapter = "22222222-2222-4222-8222-222222222222";
 const server = createServer((req, res) => {
   paths.push([req.method, req.url]);
   if (req.url === "/binding/v1/exercises/" + problem || req.url === "/binding/v1/exercises/" + chapter) {
     const design = req.url.endsWith(chapter);
+    detailAuth.push(req.headers.authorization);
     res.writeHead(200, { "content-type": "application/json" });
     res.end(JSON.stringify({
       item: {
@@ -33,7 +35,8 @@ const server = createServer((req, res) => {
       },
       url: design ? "" : "https://leetcode.com/problems/two-sum/",
       body: design ? "## Load balancing\n\n**Example**<script>unsafeExample()</script>" : "",
-      recommendations: [], importedNotes: [], note: "", noteVersion: 0,
+      recommendations: [], importedNotes: [],
+      note: req.headers.authorization ? "private fixture" : "", noteVersion: 0,
       progress: { version: 0, solved: false, streak: 0, due: "", last: "" },
       today: "2026-12-19",
     }));
@@ -85,6 +88,17 @@ try {
     ["GET", "/binding/v1/exercises/" + problem],
     ["GET", "/binding/v1/exercises/" + chapter],
   ]);
+  // An anonymous cache hit must never replace a personalized read, and a
+  // personalized response must never enter the anonymous cache.
+  for (const cookie of ["__Host-revisit_guest=visitor", "__Host-revisit=member"]) {
+    const page = await app.fetch(new Request(origin + "/practice/" + problem, { headers: { cookie } }));
+    assert.equal(page.status, 200);
+    assert.match(await page.text(), /private fixture/);
+  }
+  const publicPage = await get("/practice/" + problem);
+  assert.equal(publicPage.status, 200);
+  assert.doesNotMatch(await publicPage.text(), /private fixture/);
+  assert.deepEqual(detailAuth, [undefined, undefined, "Guest visitor", "Bearer member"]);
   console.log("Verified Vercel function, public routes, both detail pages, sanitized reading, private binding and security headers.");
 } finally {
   server.close();

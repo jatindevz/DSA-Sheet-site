@@ -78,6 +78,14 @@ func TestPracticeBoundary(t *testing.T) {
 		return check(200, "GET", "/v1/me/sheets?sheet="+code, "", token)
 	}
 	slots := func(code, token string) []any { return sheetView(code, token)["entries"].([]any) }
+	summary := check(200, "GET", "/v1/me/sheets?summary=true", "", a)
+	if len(summary["sheets"].([]any)) != 4 || len(summary["entries"].([]any)) != 0 {
+		t.Fatal("account summary should omit problem rows")
+	}
+	empty := check(200, "GET", "/v1/exercises?kind=design&page=100", "", a)
+	if empty["total"] != float64(16) || len(empty["items"].([]any)) != 0 {
+		t.Fatal("pagination must preserve the count beyond the last page")
+	}
 	for code, n := range map[string]int{"revision": 50, "striver": 359, "babbar": 449, "patterns": 203} {
 		if got := len(slots(code, a)); got != n {
 			t.Fatalf("%s placements %d", code, got)
@@ -138,6 +146,18 @@ func TestPracticeBoundary(t *testing.T) {
 	if check(200, "GET", detail, "", a)["note"] != "mine" {
 		t.Fatal("note lost")
 	}
+	// The session check and scope must survive overlapping reads, including
+	// concurrent requests for a different learner and anonymous visitors.
+	var reads sync.WaitGroup
+	for _, token := range []string{a, a, b, guest, ""} {
+		reads.Go(func() {
+			status, data := call("GET", detail, "", token)
+			if status != 200 || (data["note"] == "mine") != (token == a) {
+				t.Error("concurrent detail read failed or crossed owner boundaries")
+			}
+		})
+	}
+	reads.Wait()
 	for _, who := range []string{b, guest, ""} {
 		if check(200, "GET", detail, "", who)["note"] != "" {
 			t.Fatal("note leaked")

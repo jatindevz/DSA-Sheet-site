@@ -15,6 +15,8 @@ export interface paths {
             parameters: {
                 query?: {
                     sheet?: string;
+                    /** @description Omit placement rows */
+                    summary?: boolean;
                 };
                 header?: never;
                 path?: never;

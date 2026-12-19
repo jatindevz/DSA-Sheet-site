@@ -142,7 +142,10 @@ func (a api) routes() http.Handler {
 		return map[string]string{"url": url, "secret": v}, nil
 	})
 	handle("DELETE /session", true, func(s practice.Store, r *http.Request) (any, error) { return true, nil })
-	handle("GET /v1/me/sheets", false, func(s practice.Store, r *http.Request) (any, error) { return s.Sheets(r.URL.Query().Get("sheet")) })
+	handle("GET /v1/me/sheets", false, func(s practice.Store, r *http.Request) (any, error) {
+		q := r.URL.Query()
+		return s.Sheets(q.Get("sheet"), q.Get("summary") == "true")
+	})
 	handle("GET /v1/me/reviews", false, func(s practice.Store, r *http.Request) (any, error) { return s.Reviews(page(r)) })
 	handle("GET /v1/me/agenda", false, func(s practice.Store, r *http.Request) (any, error) { return s.Agenda() })
 	handle("GET /v1/me/history", false, func(s practice.Store, r *http.Request) (any, error) { return s.History(page(r)) })
@@ -202,6 +205,7 @@ func (a api) run(ctx context.Context, r *http.Request, private bool, fn endpoint
 	defer tx.Rollback(ctx)
 	store := practice.Store{Ctx: ctx, Tx: tx, Now: a.now()}
 	auth := r.Header.Get("Authorization")
+	var refresh string
 	if private || auth != "" {
 		secret, member := strings.CutPrefix(auth, "Bearer ")
 		guest := false
@@ -211,7 +215,14 @@ func (a api) run(ctx context.Context, r *http.Request, private bool, fn endpoint
 		if !member && !guest {
 			return nil, practice.Fault{Code: 401, Message: "Invalid session."}
 		}
-		store.Owner, err = a.auth.Session(ctx, tx, secret, r.Method == "DELETE", guest)
+		if r.Method == http.MethodGet || r.Method == http.MethodHead {
+			store.Owner, err = a.auth.ReadSession(ctx, tx, secret, guest)
+			if !guest { // Guest expiry is based on creation time alone.
+				refresh = secret
+			}
+		} else {
+			store.Owner, err = a.auth.Session(ctx, tx, secret, r.Method == "DELETE", guest)
+		}
 		if err == pgx.ErrNoRows {
 			return nil, practice.Fault{Code: 401, Message: "Session expired. Reload the page and try again."}
 		}
@@ -222,6 +233,11 @@ func (a api) run(ctx context.Context, r *http.Request, private bool, fn endpoint
 	res, err := fn(store, r)
 	if err != nil {
 		return nil, err
+	}
+	if refresh != "" {
+		if err := identity.TouchSession(ctx, tx, refresh); err != nil {
+			return nil, err
+		}
 	}
 	return res, tx.Commit(ctx)
 }

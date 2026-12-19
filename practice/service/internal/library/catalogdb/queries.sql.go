@@ -7,8 +7,6 @@ package catalogdb
 
 import (
 	"context"
-
-	"github.com/jackc/pgx/v5/pgtype"
 )
 
 const companies = `-- name: Companies :many
@@ -33,22 +31,6 @@ func (q *Queries) Companies(ctx context.Context) ([]string, error) {
 		return nil, err
 	}
 	return items, nil
-}
-
-const content = `-- name: Content :one
-SELECT body, url FROM exercises WHERE id=$1 AND active
-`
-
-type ContentRow struct {
-	Body string
-	Url  string
-}
-
-func (q *Queries) Content(ctx context.Context, id pgtype.UUID) (ContentRow, error) {
-	row := q.db.QueryRow(ctx, content, id)
-	var i ContentRow
-	err := row.Scan(&i.Body, &i.Url)
-	return i, err
 }
 
 const figure = `-- name: Figure :one
